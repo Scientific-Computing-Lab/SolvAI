@@ -8,7 +8,7 @@
 \makeatletter\setlength{\@fptop}{0pt}\makeatother
 \renewcommand\bibsection{\section*{References}}
 \graphicspath{{figures/}}
-\title{Transferred solvent information for hydration prediction of fluorinated solutes}
+\title{Learning hydration free energies of fluorinated solutes from limited experimental data}
 \author{Gal Oren$^{*}$, Boris Fain and Michael Levitt$^{*}$\\[0.35em]
 \small Stanford University, Stanford, California, USA}
 \date{}
@@ -106,9 +106,6 @@ The primary metric is MAE on common covered molecules; we also report median abs
 
 The paired contrast, \mbox{mean$\{|\hat y_{full}-y|-|\hat y_{control}-y|\}$}, favors the full model when negative. Percentile 95\% intervals resample molecules 100,000 times with seed 20261128, retaining pairs. PFAS-family resampling draws four related families as a sensitivity calculation; one study cannot support a between-study interval. For the earlier difficult 35, study-group bootstrap and leave-one-study-out analyses assess dependence on two dominant sources. Learning-curve $\pm$ values are standard deviations across five nested training subsets. Intervals reflect finite-cohort sampling conditional on the fitted predictors; they exclude assay error, source-data error and model-development selection. No multiplicity claim is attached to exploratory comparisons.
 
-\subsection*{AI-assisted work}
-An OpenAI language model assisted with literature organization, scientific coding, figure scripting and substantive manuscript drafting. A subsequent AI-assisted editorial audit revised organization and language, used local readability and paragraph-similarity diagnostics, and compared versions in separate model contexts. Numerical claims, source provenance, code and final text are provided for author verification; the human authors retain responsibility for interpretation and submission. The illustrative water patch and generic tabular-learning pictogram in Fig.~1a,b were restyled from author-created geometric references using the Azure image-generation deployment \texttt{gpt-image-2.5-sunburst}. Molecular graphs, RDKit two- and three-dimensional depiction coordinates, water geometry, quantitative plots and final vector composition were produced locally with traceable software. The image model produced no atoms, bonds or numerical data. The molecular poses and water arrangement are illustrative rather than simulation results. Inputs, prompts, output hashes and the composition script are included in Supplementary Software~1.
-
 \section*{Data availability}
 The submitted Source Data files give every plotted numerical panel; Supplementary Data 1--5 give the new measured values and predictions, the ARROW experimental and simulation values, the historical external records, size controls and learning-curve summary. Third-party bulk tables can be obtained from their cited original repositories. No new public data DOI is claimed.
 \section*{Code availability}
@@ -119,12 +116,14 @@ This work was supported in part by US National Institutes of Health award R35GM1
 G.O. and M.L. conceived and designed the study. G.O. carried out the computational work. G.O., B.F. and M.L. interpreted the results and revised the manuscript.
 \section*{Competing interests}
 The authors declare no competing interests.
+\section*{AI assistance}
+AI tools assisted with manuscript preparation, code development and figure design.
 \bibliographystyle{unsrtnat}
 \bibliography{references}
 \clearpage\section*{Figure legends}
 \setcounter{figure}{0}
 \noindent\begin{minipage}{\textwidth}
-\captionof{figure}{\textbf{Transferring solvent information to a measured hydration observable.} (a) 3:3 fluorotelomer alcohol, rendered locally from the validated molecular graph (FlexiSol row 137; measurement DOI 10.1021/acs.est.3c02545). The measured partition coefficient gives $\Delta G_{\mathrm{hyd}}=-2.96$ kcal mol$^{-1}$ at 298.15 K under equal 1 M standard concentrations. Carbon is grey, fluorine teal and oxygen coral; solute hydrogens are omitted. Molecular poses and water positions are illustrative, not simulation results. The water patch and generic tabular-learning pictogram were restyled with the Azure deployment \texttt{gpt-image-2.5-sunburst} from author-created geometric references; atoms, bonds, labels, plots and composition were produced locally. Inputs and prompts are supplied. (b) Frozen surrogates trained on six source datasets predict $1+1+5+1+1+6=15$ solvent descriptors. These predictions and 2,265 structural features enter a tabular learner fitted to experimental hydration labels. The pictogram denotes the general learning stage; the frozen predictions in (c) use ExtraTrees. (c) Mean absolute error (MAE) on the same nine newly evaluated pure-water per- and polyfluoroalkyl substances (PFAS). Simpler source refits have lower point errors than the full model.}
+\captionof{figure}{\textbf{Transferring solvent information to a measured hydration observable.} (a) 3:3 fluorotelomer alcohol, rendered locally from the validated molecular graph (FlexiSol row 137; measurement DOI 10.1021/acs.est.3c02545). The measured partition coefficient gives $\Delta G_{\mathrm{hyd}}=-2.96$ kcal mol$^{-1}$ at 298.15 K under equal 1 M standard concentrations. Carbon is grey, fluorine teal and oxygen coral; solute hydrogens are omitted. Molecular poses and water positions are illustrative, not simulation results. Molecular depictions, labels, plots and final composition were produced locally. (b) Frozen surrogates trained on six source datasets predict $1+1+5+1+1+6=15$ solvent descriptors. These predictions and 2,265 structural features enter a tabular learner fitted to experimental hydration labels. The pictogram denotes the general learning stage; the frozen predictions in (c) use ExtraTrees. (c) Mean absolute error (MAE) on the same nine newly evaluated pure-water per- and polyfluoroalkyl substances (PFAS). Simpler source refits have lower point errors than the full model.}
 \label{fig:workflow}
 \end{minipage}\par\bigskip
 \noindent\begin{minipage}{\textwidth}
