@@ -341,9 +341,7 @@
 
      <g style="fill: #171717" transform="translate(282.41854 108.874724) rotate(-90)">
       <text>
-       <tspan style="font: 7px 'Liberation Sans'" x="0 5.831055 10.5 15.168945 17.11377 19.444824 22.944824 26.444824 30.337891 31.893066 33.837891 39.668945 43.562012 50.953818" y="-0.0390625">MAE (kcal mol)</tspan>
-       <tspan style="font: 4.9px 'Liberation Sans'" x="45.181992 48.043516" y="-2.6312499999999996">−1</tspan>
-      </text>
+       <tspan style="font: 7px 'Liberation Sans'" x="0" y="-0.0390625">M</tspan><tspan style="font: 7px 'Liberation Sans'" x="5.831055" y="-0.0390625">A</tspan><tspan style="font: 7px 'Liberation Sans'" x="10.5" y="-0.0390625">E</tspan><tspan style="font: 7px 'Liberation Sans'" x="15.168945" y="-0.0390625"> </tspan><tspan style="font: 7px 'Liberation Sans'" x="17.11377" y="-0.0390625">(</tspan><tspan style="font: 7px 'Liberation Sans'" x="19.444824" y="-0.0390625">k</tspan><tspan style="font: 7px 'Liberation Sans'" x="22.944824" y="-0.0390625">c</tspan><tspan style="font: 7px 'Liberation Sans'" x="26.444824" y="-0.0390625">a</tspan><tspan style="font: 7px 'Liberation Sans'" x="30.337891" y="-0.0390625">l</tspan><tspan style="font: 7px 'Liberation Sans'" x="31.893066" y="-0.0390625"> </tspan><tspan style="font: 7px 'Liberation Sans'" x="33.837891" y="-0.0390625">m</tspan><tspan style="font: 7px 'Liberation Sans'" x="39.668945" y="-0.0390625">o</tspan><tspan style="font: 7px 'Liberation Sans'" x="43.562012" y="-0.0390625">l</tspan><tspan style="font: 7px 'Liberation Sans'" x="50.953818" y="-0.0390625">)</tspan><tspan style="font: 4.9px 'Liberation Sans'" x="45.181992" y="-2.6312499999999996">−</tspan><tspan style="font: 4.9px 'Liberation Sans'" x="48.043516" y="-2.6312499999999996">1</tspan></text>
      </g>
     </g>
    </g>
@@ -679,9 +677,7 @@
 
      <g style="fill: #171717" transform="translate(22.72406 260.457205) rotate(-90)">
       <text>
-       <tspan style="font: 7px 'Liberation Sans'" x="0 2.331055 5.831055 9.331055 13.224121 14.779297 16.724121 22.555176 26.448242 33.840049" y="-0.0390625">(kcal mol)</tspan>
-       <tspan style="font: 4.9px 'Liberation Sans'" x="28.068223 30.929746" y="-2.6312499999999996">−1</tspan>
-      </text>
+       <tspan style="font: 7px 'Liberation Sans'" x="0" y="-0.0390625">(</tspan><tspan style="font: 7px 'Liberation Sans'" x="2.331055" y="-0.0390625">k</tspan><tspan style="font: 7px 'Liberation Sans'" x="5.831055" y="-0.0390625">c</tspan><tspan style="font: 7px 'Liberation Sans'" x="9.331055" y="-0.0390625">a</tspan><tspan style="font: 7px 'Liberation Sans'" x="13.224121" y="-0.0390625">l</tspan><tspan style="font: 7px 'Liberation Sans'" x="14.779297" y="-0.0390625"> </tspan><tspan style="font: 7px 'Liberation Sans'" x="16.724121" y="-0.0390625">m</tspan><tspan style="font: 7px 'Liberation Sans'" x="22.555176" y="-0.0390625">o</tspan><tspan style="font: 7px 'Liberation Sans'" x="26.448242" y="-0.0390625">l</tspan><tspan style="font: 7px 'Liberation Sans'" x="33.840049" y="-0.0390625">)</tspan><tspan style="font: 4.9px 'Liberation Sans'" x="28.068223" y="-2.6312499999999996">−</tspan><tspan style="font: 4.9px 'Liberation Sans'" x="30.929746" y="-2.6312499999999996">1</tspan></text>
      </g>
     </g>
    </g>
