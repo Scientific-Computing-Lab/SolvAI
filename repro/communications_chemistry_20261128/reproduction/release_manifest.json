@@ -1,34 +1,34 @@
 {
   "date": "2026-11-28",
-  "source_commit": "9d2182a2cc8485e1fe137eacc15504c0e4978221",
+  "source_commit": "22df6e869632beb0338270977f283525711c33b6",
   "original_commit": "ae0d5182640e4145fa509a11aaee2652dffe81d4",
   "status": "author review; two original rounding decisions pending; not submitted",
   "artwork_variant": "hybrid",
   "files": [
     {
       "path": "upload/01_manuscript.pdf",
-      "bytes": 241894,
-      "sha256": "e91da329d16ee61451401408ba31a6b5bcf23e58fa8f652c1555c589b22ca1ea"
+      "bytes": 228556,
+      "sha256": "e6b027cb92f6af3af0306f7300c4d9833f444123f276e15a1e6ca3562e7d73ed"
     },
     {
       "path": "upload/01_manuscript_source.zip",
-      "bytes": 1153293,
-      "sha256": "52f1e3c831af62b587d169d98500a41a34bc382703f3cc9a52f6183d650851a7"
+      "bytes": 1152392,
+      "sha256": "d1813bfce878f2634ebb0bb76a9d8a093bc36b042eef98e4bc0b195ca48b9084"
     },
     {
       "path": "upload/02_supplementary_information.pdf",
-      "bytes": 289668,
-      "sha256": "d9e033802200bb990518350fb0b93d98692336071f3e8051b55c47e1cdc5ee76"
+      "bytes": 290166,
+      "sha256": "a6ae1b54c29d620e7d3cb3101e49afc4767dfa437a0538dc545b29c0ee5c4bca"
     },
     {
       "path": "upload/03_transfer_cover_letter.pdf",
-      "bytes": 51719,
-      "sha256": "adf6fd71959ba2c2d6a864daec1dd28d64044b1a006d547870eca69cb53073e5"
+      "bytes": 51893,
+      "sha256": "357a642cf0162e8caf1d0875fbab3f390adbc30b7fc0cacd353889fa7ca1e783"
     },
     {
       "path": "upload/04_point_by_point_response.pdf",
-      "bytes": 141092,
-      "sha256": "a8ad7904bb0c03a12be9737c4594eb853e2cfc887d4d84ed59453bfbe12e23f9"
+      "bytes": 141583,
+      "sha256": "d4dd139264066e20ef2547d07bbb812073d03c689aec0066780e2c3c44b6a638"
     },
     {
       "path": "upload/figures/Figure_1_overview.pdf",

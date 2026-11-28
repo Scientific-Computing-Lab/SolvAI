@@ -1,6 +1,6 @@
 # Current Communications Chemistry manuscript
 
-**Transferred solvent information for hydration prediction of fluorinated solutes** — Gal Oren, Boris Fain and Michael Levitt. Editorial source revision: `9d2182a2cc8485e1fe137eacc15504c0e4978221`.
+**Learning hydration free energies of fluorinated solutes from limited experimental data** — Gal Oren, Boris Fain and Michael Levitt. Editorial source revision: `22df6e869632beb0338270977f283525711c33b6`.
 
 | Build root | Output | Purpose |
 |---|---|---|
@@ -13,6 +13,6 @@
 
 Run `make commschem-paper` from the repository root. Fresh PDFs are written to `build/communications_chemistry/`, preserving the deposited PDFs and their verified hashes. The reading and journal-order sources carry the same scientific content and full legends. Figure PDF plates and editable SVG masters are in `figures/`. The bibliography and molecule table are local inputs.
 
-The [complete release packages](../../release/communications_chemistry_20261128/README.md) provide both hybrid and deterministic artwork variants, numerical data and supplementary software. The ordinary reading copy retains the requested hybrid illustrations; atoms, bonds, molecular depictions, labels and numerical plots are built with scientific/local software. Generation of illustrative components is disclosed in the caption and Methods. The model is not called to rebuild figures from deposited assets.
+The [complete release packages](../../release/communications_chemistry_20261128/README.md) provide both hybrid and deterministic artwork variants, numerical data and supplementary software. The ordinary reading copy retains the requested hybrid illustrations; atoms, bonds, molecular depictions, labels and numerical plots are built with scientific/local software. The article ends with one general AI-assistance statement; detailed illustration provenance is retained with the reproduction assets. The model is not called to rebuild figures from deposited assets.
 
 Status and the two retained original numerical-presentation issues are recorded in the release notes. This directory supersedes the older combined manuscript at `paper/main.tex` for the Communications Chemistry submission.

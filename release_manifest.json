@@ -178,16 +178,16 @@
       "sha256": "594cede65e42376dd1d7770ac09b5116a2c6989a7f31f9ee5c07bc307a7fb1c3"
     },
     "README.md": {
-      "bytes": 6085,
-      "sha256": "fecb0af728c83d68138512bc0688c96de03b22333602cb8a606b4d4b31c32aa9"
+      "bytes": 6099,
+      "sha256": "030626229e1ba6fb69d681a12398a4543d9f5093e07f600a7ff3f536dd82a98b"
     },
     "assets/readme/solvai-hero.svg": {
       "bytes": 4581,
       "sha256": "d3366a34f919f508cc999e58d8d06e2ddebb2b5452b39f535047d4b11526893a"
     },
     "CITATION.cff": {
-      "bytes": 578,
-      "sha256": "c580d1dda7edbf40f7d298dbaf578093ece307758314d6e36b5439df4296b333"
+      "bytes": 585,
+      "sha256": "08510eceb030a78b218c7f9f2680414e82651a1576ca69586341be8b3101601f"
     },
     "pyproject.toml": {
       "bytes": 1103,
@@ -922,16 +922,16 @@
       "sha256": "1948d3275aea625464c1a3a1515f3926ee4650028e62d827f1f06e3e1987751f"
     },
     "paper/communications_chemistry_revision/README.md": {
-      "bytes": 2292,
-      "sha256": "657786fc563c483bc22ecd686b632d10d303d50a35e3557fd966df1172d3842b"
+      "bytes": 2354,
+      "sha256": "0dcd1bd96dad14c06289875d6f37a01f52a507297aaf131dcd3c17dd23acd2b0"
     },
     "paper/communications_chemistry_revision/figure_proofs.pdf": {
-      "bytes": 637258,
-      "sha256": "3f5196036848b7352b94649971ef6b11c39aaaaa6321c13a2c914841cfe30c73"
+      "bytes": 625916,
+      "sha256": "02b8253036d12e63cc75122be9af743c6e5400bc48c8431fa8d6aee85481c1a8"
     },
     "paper/communications_chemistry_revision/figure_proofs.tex": {
-      "bytes": 6497,
-      "sha256": "e9c8cd33612230239a5b8006ca92a3ec7a448619a99521f3e520762d27f44c03"
+      "bytes": 6309,
+      "sha256": "6750707bb54ab036a658936890870a75c7689c32c5be9a6dbddd6625f86c3e32"
     },
     "paper/communications_chemistry_revision/figures/Figure_1_overview.pdf": {
       "bytes": 436574,
@@ -990,48 +990,48 @@
       "sha256": "d80504b04e498b75b4b032eb67872fb3866031af41de168824b43ab377d9b55a"
     },
     "paper/communications_chemistry_revision/letters/cover_letter.pdf": {
-      "bytes": 51719,
-      "sha256": "adf6fd71959ba2c2d6a864daec1dd28d64044b1a006d547870eca69cb53073e5"
+      "bytes": 51893,
+      "sha256": "357a642cf0162e8caf1d0875fbab3f390adbc30b7fc0cacd353889fa7ca1e783"
     },
     "paper/communications_chemistry_revision/letters/cover_letter.tex": {
-      "bytes": 2548,
-      "sha256": "c2abae1a412948c7e473431f796167594d5d4671d7710c66ec6c1754150ae67a"
+      "bytes": 2555,
+      "sha256": "30ed31dee22c60d16253c8f1c8ad518d5be43781fc87bc52c171eef2d5dfbd80"
     },
     "paper/communications_chemistry_revision/letters/reviewer_response.pdf": {
-      "bytes": 141092,
-      "sha256": "a8ad7904bb0c03a12be9737c4594eb853e2cfc887d4d84ed59453bfbe12e23f9"
+      "bytes": 141583,
+      "sha256": "d4dd139264066e20ef2547d07bbb812073d03c689aec0066780e2c3c44b6a638"
     },
     "paper/communications_chemistry_revision/letters/reviewer_response.tex": {
-      "bytes": 11621,
-      "sha256": "db519d034266381f82a9c929e5d84bbb418a664920cd5f2a967909fd6b09ed77"
+      "bytes": 11628,
+      "sha256": "ac722f2cdda6bfb86be276a2ef5ec88bafe2355a2dd901c9ea4c8031ee51b586"
     },
     "paper/communications_chemistry_revision/main.pdf": {
-      "bytes": 793563,
-      "sha256": "3c9bd2873ae114ddb385614f955791438fcd4fe6625f7ab8158890654ca93511"
+      "bytes": 780100,
+      "sha256": "af1fc40f4d82b328e640e0c033ae9d547c252ed21c3183b02ceb7fb79620e994"
     },
     "paper/communications_chemistry_revision/main.tex": {
-      "bytes": 31846,
-      "sha256": "542d1c61dcf42acbcb42681ba1a168985a4f22d5e5dd562882fe57f54e40be84"
+      "bytes": 30583,
+      "sha256": "7c070f049d4e46179fa1ce86ca2acc91a4a350cfe8eaa905ac8eff7f693d2d39"
     },
     "paper/communications_chemistry_revision/manuscript_submission.pdf": {
-      "bytes": 241894,
-      "sha256": "e91da329d16ee61451401408ba31a6b5bcf23e58fa8f652c1555c589b22ca1ea"
+      "bytes": 228556,
+      "sha256": "e6b027cb92f6af3af0306f7300c4d9833f444123f276e15a1e6ca3562e7d73ed"
     },
     "paper/communications_chemistry_revision/manuscript_submission.tex": {
-      "bytes": 31731,
-      "sha256": "adbe1e38808ab82d689c5ca7723e27af6c4768bbd78cdf54c534cbc5e595913a"
+      "bytes": 30468,
+      "sha256": "ef26d543702f1196886515b017cbba4483ac6cf6f52b42bf5854531ebfb427a5"
     },
     "paper/communications_chemistry_revision/references.bib": {
       "bytes": 20440,
       "sha256": "9935a8959b48dbb1342d4db894ef96b502b35935ce617d771b31b7f827853b06"
     },
     "paper/communications_chemistry_revision/supplementary_information.pdf": {
-      "bytes": 289668,
-      "sha256": "16bfa8e6587a56dcfc375ab956a39f11081e598ae1691d78d190b78f69e69a47"
+      "bytes": 290166,
+      "sha256": "6343212bc915ed8c653643b382eb3b101579e48f6f1affe18ab70fbf0703e85b"
     },
     "paper/communications_chemistry_revision/supplementary_information.tex": {
-      "bytes": 29260,
-      "sha256": "10795a6d8fd170dbbd81bdab1486d6990d91782dadd95f51dba60b9018968d32"
+      "bytes": 29267,
+      "sha256": "051c6546929ad12816a3a31fae5305d5505a3a978d58ead8a72d40e876232264"
     },
     "paper/communications_chemistry_revision/tables/new13.tex": {
       "bytes": 917,
@@ -1039,23 +1039,35 @@
     },
     "release/communications_chemistry_20261128/README.md": {
       "bytes": 2875,
-      "sha256": "6e8c6ea10f467410cb7df410b14aa5b331f364b8f53a2738d0b03910db32bf78"
+      "sha256": "5b3378ad07518203dec80eda74a38f7a11834603cd8d8e9632aa985e48d51f3b"
     },
     "release/communications_chemistry_20261128/SolvAI_editorial_revision_deterministic.zip": {
-      "bytes": 2862616,
-      "sha256": "1f4b56a4541dfad110e7d4c6e4d11bb9280cea330ecf18cccb6c9a5ce51649a9"
+      "bytes": 2862848,
+      "sha256": "5a9151c2130343b279008961ff7a875e3eb150067af409f2ebb9b43f3678b019"
     },
     "release/communications_chemistry_20261128/SolvAI_editorial_revision_hybrid.zip": {
-      "bytes": 9103376,
-      "sha256": "dd90333ad360634be60648fd0f4d8826d96750e66679ecc6d7997567864413b9"
+      "bytes": 9090354,
+      "sha256": "cdaf840d5073862feca5ee8d7d4d16171bb8d40833e2de2a48d8064dcede3423"
     },
     "reports/communications_chemistry_20261128/README.md": {
-      "bytes": 3204,
-      "sha256": "a2ddc2e7f57ef1f8638af22ff5fe95f8d6eb801c605e5734c5efd66eaf7985ac"
+      "bytes": 3639,
+      "sha256": "2ec9fe375c394a2be2ff69ecd37452b1ad47414c186362bd5548a2a0024ea159"
     },
     "reports/communications_chemistry_20261128/archive_verification.json": {
       "bytes": 1966,
-      "sha256": "6e9f03dd54ad91773f51cec1ecd0a7beed33fb07f6e885caca398e4dfb0f748e"
+      "sha256": "0df6d7f271a51d7d67f609f6e6f81dc652e838d874050945f9f3f425c96a32da"
+    },
+    "reports/communications_chemistry_20261128/author_requested_changes.json": {
+      "bytes": 796,
+      "sha256": "5246b4167e647ed71aea353fc2a83dad6cd60b0eb03172354016aef44337d462"
+    },
+    "reports/communications_chemistry_20261128/author_requested_metrics.json": {
+      "bytes": 5225,
+      "sha256": "e550b5fa5649134ee79bdedd66b3cb321b44c3911f89992ffa33f08c47b12391"
+    },
+    "reports/communications_chemistry_20261128/author_requested_verification.md": {
+      "bytes": 1430,
+      "sha256": "4bd3137e097e41120c8e72fc26e691abea13d308b241a55d3a9ee4311304f06b"
     },
     "reports/communications_chemistry_20261128/before_after_metrics.csv": {
       "bytes": 59553,
@@ -1071,7 +1083,7 @@
     },
     "reports/communications_chemistry_20261128/editorial_provenance.json": {
       "bytes": 310,
-      "sha256": "3b33c83be34e13eea231e53bc849164fce9ab16c5fd052243972846bd3bd06c8"
+      "sha256": "4dff14d8199d08108b0052faf50da5d8211dc3c4af786382ccc1a6ec54056def"
     },
     "reports/communications_chemistry_20261128/editorial_rulebook.md": {
       "bytes": 9852,
@@ -1082,8 +1094,8 @@
       "sha256": "8aeb3bc7b3ee76896002dd1f83ccd9627d5a4dc5ae8bfd54ac9e60c7e600d2ab"
     },
     "reports/communications_chemistry_20261128/repository_verification.json": {
-      "bytes": 1447,
-      "sha256": "dd3d480e3a062aea5f0883a5a2584ae3c0c4a2dcb564de4ee2b01e548c595d47"
+      "bytes": 1571,
+      "sha256": "3642fd8409ead1a198aff0531b23a8852cedceda5f6a1f94791c5befa6ef3f51"
     },
     "reports/communications_chemistry_20261128/source_access_log.md": {
       "bytes": 3613,
@@ -1319,7 +1331,7 @@
     },
     "repro/communications_chemistry_20261128/reproduction/release_manifest.json": {
       "bytes": 6185,
-      "sha256": "ebb96b81f40484f0f24f5e8684fc2cae80b1d4f3c68642e6733d42e6b448e1cc"
+      "sha256": "8cdcf62fd44b5fcc9ab499a8a61038a5a2899e501ddc8256d77a7377e587677e"
     },
     "repro/communications_chemistry_20261128/reproduction/results/frozen-claim-ledger.json": {
       "bytes": 5746,

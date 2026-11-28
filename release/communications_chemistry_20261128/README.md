@@ -7,7 +7,7 @@ Prepared for author review; not submitted. These ZIPs are the exact archives ind
 
 Each archive has 33 upload files, a SHA-256 release manifest and an upload guide. It includes the journal-order PDF; source ZIP (also builds the illustrated reading copy); SI; draft cover letter and response; seven figure plates; 15 Source Data CSVs; five Supplementary Data CSVs; and supplementary software. Select one complete variant so artwork, captions and disclosure agree.
 
-The source and manifests identify the editorial source commit `9d2182a2cc8485e1fe137eacc15504c0e4978221`. Later repository-integration commits add distribution files and documentation; they do not change the scientific text. The original experiment code base remains `055a5f104dfe692d1c6194dc4c869f2db70ac0f2`.
+The source and manifests identify the editorial source commit `22df6e869632beb0338270977f283525711c33b6`. Later repository-integration commits add distribution files and documentation; they do not change the scientific text. The original experiment code base remains `055a5f104dfe692d1c6194dc4c869f2db70ac0f2`.
 
 ## Author decisions retained
 

@@ -2,7 +2,7 @@
 
 SolvAI transfers information from six solvent datasets into 15 predicted descriptors, then combines them with molecular structural features to predict hydration free energy. The released predictor starts from a SMILES string and performs no new solvent simulation for the query.
 
-The current manuscript is **Transferred solvent information for hydration prediction of fluorinated solutes**, prepared for Communications Chemistry and independently audited on 28 November 2026.
+The current manuscript is **Learning hydration free energies of fluorinated solutes from limited experimental data**, prepared for Communications Chemistry and independently audited on 28 November 2026.
 
 [Read the manuscript](paper/communications_chemistry_revision/main.pdf) · [Supplementary Information](paper/communications_chemistry_revision/supplementary_information.pdf) · [Figures with captions](paper/communications_chemistry_revision/figure_proofs.pdf) · [Submission packages](release/communications_chemistry_20261128/README.md)
 
@@ -67,6 +67,6 @@ The current package is prepared for author review and has not been submitted. Tw
 
 ## Citation and license
 
-Gal Oren, Boris Fain and Michael Levitt. *Transferred solvent information for hydration prediction of fluorinated solutes.* Current manuscript and software citation metadata: [paper](paper/communications_chemistry_revision/main.pdf), [CITATION.cff](CITATION.cff).
+Gal Oren, Boris Fain and Michael Levitt. *Learning hydration free energies of fluorinated solutes from limited experimental data.* Current manuscript and software citation metadata: [paper](paper/communications_chemistry_revision/main.pdf), [CITATION.cff](CITATION.cff).
 
 The code is [MIT licensed](LICENSE). Third-party data, fonts and model weights retain their original terms; see [data provenance](repro/DATA_PROVENANCE.md) and the current reproduction guide. Bulk third-party source tables and licensed fitted contexts are not redistributed.
