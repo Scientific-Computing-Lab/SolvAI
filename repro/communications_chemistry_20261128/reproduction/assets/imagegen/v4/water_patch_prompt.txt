@@ -1,0 +1,6 @@
+Use case: sketch-to-render
+Asset type: a small illustrative background component in a scientific figure, composed later with scientifically validated molecular graphics.
+Input image 1: author-created edit target. Preserve its single elliptical water patch, its extent and location, and its empty white surround.
+Primary request: restyle only the flat elliptical patch into a restrained, translucent pale-blue liquid-water patch seen obliquely. Use subtle soft refraction and a very shallow rippled surface. No container. No deep slab. Keep the centre visually quiet so local ball-and-stick molecules can be composited above it. This is an illustrative environment, not a scientific simulation or measurement.
+Style: polished scientific editorial three-dimensional illustration with clean precise edges, a very light contact shadow, neutral studio lighting and minimal visual texture. Pale blue-grey palette, white background. No glow, no dramatic highlights, no saturated cyan.
+Constraints: preserve the original single patch geometry and whitespace. Do not draw any molecules, atoms, bonds, spheres, particles, arrows, text, labels, scales or additional objects. Do not add boxes or frames. The only generated component is the water material and lighting on the supplied shape.

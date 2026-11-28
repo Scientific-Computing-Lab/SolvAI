@@ -1,0 +1,5 @@
+subset,n,paired_mean_difference
+All low-similarity rows,35,-1.5261846676345803
+Exclude speciation alerts,28,-0.924250445748818
+Exclude PFAS study,22,-1.1377981959642645
+Exclude PFBHA study,23,-1.5076126435249015

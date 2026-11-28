@@ -103,6 +103,25 @@ for pattern in (
     "repro/response_sources/*.py", "repro/response_sources/*.md",
 ):
     TARGETS.extend(str(path.relative_to(ROOT)) for path in sorted(ROOT.glob(pattern)))
+# Current Communications Chemistry revision and its verified distribution payload.
+# Earlier artifacts remain hashed for historical reproducibility.
+for directory in (
+    "paper/communications_chemistry_revision",
+    "release/communications_chemistry_20261128",
+    "reports/communications_chemistry_20261128",
+    "repro/communications_chemistry_20261128",
+):
+    for path in sorted((ROOT / directory).rglob("*")):
+        if not path.is_file() or "__pycache__" in path.parts:
+            continue
+        if path.suffix in {".aux", ".bbl", ".bcf", ".blg", ".fdb_latexmk", ".fls", ".log", ".out", ".toc"}:
+            continue
+        relative = str(path.relative_to(ROOT))
+        if relative.startswith(("repro/communications_chemistry_20261128/reproduction/figures/",
+                                "repro/communications_chemistry_20261128/reproduction/source_data/")):
+            continue
+        TARGETS.append(relative)
+TARGETS += ["Makefile", ".gitattributes", ".gitignore", "scripts/verify_commschem_release.py", "scripts/build_release_manifest.py"]
 TARGETS = list(dict.fromkeys(TARGETS))
 
 

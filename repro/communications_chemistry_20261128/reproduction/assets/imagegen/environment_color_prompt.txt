@@ -1,0 +1,3 @@
+Use case: precise-object-edit
+Input image 1 is the edit target: our conceptual gas and water environment artwork.
+Change only the color of the eight LARGE oxygen spheres in the eight water glyphs on the right: recolor those spheres from dark teal to muted terracotta/coral (#D3754F), keeping their shading and material. The two small white hydrogen spheres on each glyph remain white. Preserve the exact two-region composition, eight water glyph positions, all geometry, the pale aqua aqueous background, the empty centers, lighting, boundaries, all whitespace, and the almost-white left gas region. No text, labels, arrows, extra atoms, extra molecules or other new elements.

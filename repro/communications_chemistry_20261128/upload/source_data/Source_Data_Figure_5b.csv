@@ -1,0 +1,16 @@
+stratum,model,n,mae_kcal_mol
+all,Size linear,205,5.09582243956039
+all,Tree structure,205,2.245866061159039
+all,Tree full 15,205,1.7716146308492295
+all,Ridge structure,205,1.6369196915222923
+all,Ridge full 15,205,1.5063343807513168
+within_training_size_range,Size linear,17,2.6505632378823534
+within_training_size_range,Tree structure,17,0.3449856375141178
+within_training_size_range,Tree full 15,17,0.32121571383058833
+within_training_size_range,Ridge structure,17,0.7262928750141178
+within_training_size_range,Ridge full 15,17,0.6316871615923532
+above_training_max_17_heavy_atoms,Size linear,188,5.316936303541914
+above_training_max_17_heavy_atoms,Tree structure,188,2.4177541845737394
+above_training_max_17_heavy_atoms,Tree full 15,188,1.9027677244094259
+above_training_max_17_heavy_atoms,Ridge structure,188,1.719263605781011
+above_training_max_17_heavy_atoms,Ridge full 15,188,1.5854248207816488

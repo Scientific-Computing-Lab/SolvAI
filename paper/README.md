@@ -1,4 +1,10 @@
-# SolvAI journal manuscript
+# Manuscript versions
+
+The current Communications Chemistry manuscript is in [communications_chemistry_revision/](communications_chemistry_revision/README.md). It supplies a 14-page illustrated article, a separate 12-page SI, full-caption proofs and a journal-order submission copy. Build it with `make commschem-paper` from the repository root.
+
+The files described below retain the earlier combined manuscript for historical reproducibility.
+
+## Earlier combined journal manuscript
 
 `main.tex` is the single compilation root. Its output, `main.pdf`, always contains
 the main text, references and all Supplementary Information in that order, with

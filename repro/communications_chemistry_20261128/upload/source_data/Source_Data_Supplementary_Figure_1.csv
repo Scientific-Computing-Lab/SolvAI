@@ -1,0 +1,157 @@
+flexisol_row,name,cohort,measurement_doi,model,prediction_column,measured_kcal_mol,prediction_kcal_mol,absolute_error_kcal_mol
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,-2.96,-4.64597608025,1.6859760802499997
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,-2.96,-2.41673293937,0.5432670606299999
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,-2.96,-3.23900108025,0.27900108025000003
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,-2.96,-3.46189237434,0.5018923743400001
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,-2.96,-4.01752358201,1.05752358201
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,-2.96,-3.26936434083,0.3093643408300002
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,-2.96,-3.38429152337,0.42429152337
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,-2.96,-3.66392630732,0.7039263073200002
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,-2.96,-4.81400713183,1.8540071318300004
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,-2.96,-4.76605180776,1.8060518077600003
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,-2.96,-1.68596480127,1.27403519873
+137,3-3ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,-2.96,-7.800095602294454,4.840095602294454
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,0.85,-2.27580740741,3.12580740741
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,0.85,-1.51319718915,2.36319718915
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,0.85,-1.095251681,1.9452516809999998
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,0.85,-1.37319593078,2.2231959307799998
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,0.85,-2.74140233686,3.59140233686
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,0.85,-1.84635432099,2.69635432099
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,0.85,-2.14697299383,2.99697299383
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,0.85,-2.19227188933,3.0422718893300003
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,0.85,-2.27022191358,3.12022191358
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,0.85,-2.31784854497,3.16784854497
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,0.85,-0.30272484265,1.15272484265
+139,4-2ftma,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,0.85,-10.128919694072657,10.978919694072657
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,-2.69,-4.74353293651,2.0535329365100004
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,-2.69,-1.86830268298,0.8216973170199999
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,-2.69,-2.18195541226,0.5080445877400002
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,-2.69,-2.64452670414,0.04547329585999993
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,-2.69,-3.96097678968,1.2709767896800002
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,-2.69,-3.38231967593,0.6923196759299999
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,-2.69,-3.56377852734,0.8737785273399998
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,-2.69,-3.47179525573,0.7817952557300001
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,-2.69,-4.85587263007,2.1658726300700004
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,-2.69,-4.85650986552,2.1665098655199997
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,-2.69,-2.39103766352,0.2989623364799998
+141,4-4ftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,-2.69,-8.444789674952197,5.754789674952198
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,-0.21,-4.28195910494,4.07195910494
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,-0.21,-1.49689731371,1.28689731371
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,-0.21,-1.76878796958,1.55878796958
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,-0.21,-2.3179876929,2.1079876929
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,-0.21,-3.7014235679,3.4914235679
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,-0.21,-3.09855471781,2.88855471781
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,-0.21,-3.44608526235,3.23608526235
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,-0.21,-3.13286811728,2.92286811728
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,-0.21,-4.33111205908,4.12111205908
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,-0.21,-4.54808313492,4.33808313492
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,-0.21,-1.59962329965,1.38962329965
+142,5-2sftoh,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,-0.21,-7.031166347992351,6.821166347992351
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,3.11,1.20941683642,1.90058316358
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,3.11,2.47303817372,0.6369618262799999
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,3.11,1.43655035472,1.6734496452799998
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,3.11,1.99853589572,1.11146410428
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,3.11,1.93472728483,1.17527271517
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,3.11,2.08640646561,1.0235935343899998
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,3.11,1.5055028567,1.6044971433
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,3.11,1.04222226852,2.0677777314799997
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,3.11,1.07928962191,2.0307103780899998
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,3.11,1.02104651631,2.08895348369
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,3.11,2.96801090259,0.14198909740999976
+143,6-1fti,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,3.11,-1.139435946462715,4.2494359464627145
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,0.96,0.982044135802,0.022044135802000042
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,0.96,2.11946036861,1.15946036861
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,0.96,1.02060757055,0.06060757054999999
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,0.96,1.46081090344,0.5008109034400001
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,0.96,1.8224454623,0.8624454623
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,0.96,1.92709659568,0.96709659568
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,0.96,1.19865156636,0.23865156635999996
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,0.96,0.693887854938,0.266112145062
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,0.96,0.849392399691,0.11060760030899996
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,0.96,0.867193260141,0.09280673985900001
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,0.96,2.62567714443,1.66567714443
+144,6-1fti-7h,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,0.96,-3.2283460803059274,4.188346080305927
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,1.73,-3.4166082672,5.1466082671999995
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,1.73,-1.80966298501,3.5396629850099997
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,1.73,-1.29582475198,3.02582475198
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,1.73,-1.63866421781,3.36866421781
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,1.73,-3.64383433642,5.37383433642
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,1.73,-2.92839671517,4.658396715169999
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,1.73,-2.59569505071,4.325695050709999
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,1.73,-3.21440737654,4.94440737654
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,1.73,-3.61492799824,5.34492799824
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,1.73,-3.62495965608,5.35495965608
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,1.73,-1.99615087026,3.7261508702599997
+145,6-2fta,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,1.73,-10.675406309751434,12.405406309751434
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,-4.12,-10.8324707451,6.7124707451
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,-4.12,-6.21795940256,2.09795940256
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,-4.12,-5.56148171296,1.44148171296
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,-4.12,-5.04680327381,0.92680327381
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,-4.12,-11.8398595238,7.719859523799999
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,-4.12,-11.5962714727,7.4762714727
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,-4.12,-11.1052896605,6.9852896605
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,-4.12,-7.89077266314,3.77077266314
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,-4.12,-10.7875733355,6.667573335499999
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,-4.12,-10.9383188272,6.8183188272
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,-4.12,-12.9947567035,8.874756703500001
+150,etfhxse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,-4.12,-10.540726577437859,6.420726577437859
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Structure,structure_only_prediction,-5.94,-11.0240035273,5.084003527299999
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Full 15,solvai_prediction,-5.94,-6.71777405203,0.7777740520299998
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Computed 10,computed_ten_prediction,-5.94,-6.4167789903,0.4767789902999997
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,CombiSolv,combisolv_only_prediction,-5.94,-6.02531162919,0.08531162918999957
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Abraham,abraham_only_prediction,-5.94,-11.3189142086,5.3789142086
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF corr.,openff_corrected_only_prediction,-5.94,-11.7975960097,5.857596009699999
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,GBn2 corr.,gbn2_corrected_only_prediction,-5.94,-11.461492284,5.521492284
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,SMD,smd_only_prediction,-5.94,-8.29975886243,2.3597588624299997
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,ConfSolv,confsolv_only_prediction,-5.94,-10.9683006173,5.0283006173
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Shuffled,shuffled_full_block_prediction,-5.94,-11.0675777778,5.1275777778
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,OpenFF delta,openff_delta_prediction,-5.94,-12.8485468946,6.9085468946
+152,mefbse,primary_direct_pfas_pure_water,10.1021/acs.est.3c02545,Jazzy,jazzy_prediction,-5.94,-9.230043021032504,3.2900430210325036
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Structure,structure_only_prediction,0.2,0.735104938272,0.5351049382719999
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Full 15,solvai_prediction,0.2,0.707932682981,0.507932682981
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Computed 10,computed_ten_prediction,0.2,0.68629845679,0.48629845679
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,CombiSolv,combisolv_only_prediction,0.2,0.701022376543,0.501022376543
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Abraham,abraham_only_prediction,0.2,0.718845833333,0.5188458333329999
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF corr.,openff_corrected_only_prediction,0.2,0.703104166667,0.503104166667
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,GBn2 corr.,gbn2_corrected_only_prediction,0.2,0.69357191358,0.49357191358
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,SMD,smd_only_prediction,0.2,0.73670003858,0.53670003858
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,ConfSolv,confsolv_only_prediction,0.2,0.719656635802,0.519656635802
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Shuffled,shuffled_full_block_prediction,0.2,0.674622685185,0.474622685185
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF delta,openff_delta_prediction,0.2,0.561913799054,0.36191379905399995
+288,alpha-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Jazzy,jazzy_prediction,0.2,0.22753346080305925,0.02753346080305924
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Structure,structure_only_prediction,0.2,0.71475180776,0.51475180776
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Full 15,solvai_prediction,0.2,0.705656629189,0.5056566291889999
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Computed 10,computed_ten_prediction,0.2,0.695107574074,0.495107574074
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,CombiSolv,combisolv_only_prediction,0.2,0.675266682099,0.47526668209899997
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Abraham,abraham_only_prediction,0.2,0.694908410494,0.494908410494
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF corr.,openff_corrected_only_prediction,0.2,0.911593271605,0.711593271605
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,GBn2 corr.,gbn2_corrected_only_prediction,0.2,0.696917145062,0.49691714506199997
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,SMD,smd_only_prediction,0.2,0.761246512346,0.561246512346
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,ConfSolv,confsolv_only_prediction,0.2,0.697107330247,0.497107330247
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Shuffled,shuffled_full_block_prediction,0.2,0.66693132716,0.46693132716
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF delta,openff_delta_prediction,0.2,2.47584523855,2.2758452385499996
+374,gamma-neoclovene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Jazzy,jazzy_prediction,0.2,0.21742351816443592,0.01742351816443591
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Structure,structure_only_prediction,0.02,0.756153549383,0.7361535493829999
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Full 15,solvai_prediction,0.02,0.751887638889,0.731887638889
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Computed 10,computed_ten_prediction,0.02,0.754720216049,0.734720216049
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,CombiSolv,combisolv_only_prediction,0.02,0.76668441358,0.7466844135799999
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Abraham,abraham_only_prediction,0.02,0.725389506173,0.705389506173
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF corr.,openff_corrected_only_prediction,0.02,0.760230015432,0.740230015432
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,GBn2 corr.,gbn2_corrected_only_prediction,0.02,0.749934845679,0.729934845679
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,SMD,smd_only_prediction,0.02,0.746476157407,0.726476157407
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,ConfSolv,confsolv_only_prediction,0.02,0.751343364198,0.731343364198
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Shuffled,shuffled_full_block_prediction,0.02,0.683077932099,0.663077932099
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,OpenFF delta,openff_delta_prediction,0.02,0.74722772819,0.72722772819
+393,isosativene,secondary_direct_henry,10.1016/j.chemosphere.2015.07.075,Jazzy,jazzy_prediction,0.02,0.15846080305927343,0.13846080305927344
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Structure,structure_only_prediction,-2.57,-4.28292255291,1.7129225529099998
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Full 15,solvai_prediction,-2.57,-4.05331210317,1.4833121031699998
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Computed 10,computed_ten_prediction,-2.57,-4.11194132496,1.5419413249600002
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,CombiSolv,combisolv_only_prediction,-2.57,-4.25842845018,1.6884284501800004
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Abraham,abraham_only_prediction,-2.57,-4.06573853616,1.4957385361599997
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,OpenFF corr.,openff_corrected_only_prediction,-2.57,-4.0897055776,1.5197055776000004
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,GBn2 corr.,gbn2_corrected_only_prediction,-2.57,-3.98562407407,1.4156240740700001
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,SMD,smd_only_prediction,-2.57,-4.16346805556,1.5934680555600003
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,ConfSolv,confsolv_only_prediction,-2.57,-4.20572929894,1.6357292989399999
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Shuffled,shuffled_full_block_prediction,-2.57,-4.14501787919,1.5750178791900002
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,OpenFF delta,openff_delta_prediction,-2.57,-4.71320030322,2.14320030322
+462,trans-nonachlor,secondary_direct_henry,10.1016/j.chemosphere.2005.06.035,Jazzy,jazzy_prediction,-2.57,-4.71142447418738,2.1414244741873802

@@ -1,5 +1,7 @@
 # Submission checklist
 
+> Historical submission documentation. The current Communications Chemistry files, verification status and author decisions are in [the current release guide](../release/communications_chemistry_20261128/README.md).
+
 - [x] Title and abstract are within the intended Nature Communications Article scope.
 - [x] Main and Supplementary PDFs compile from source.
 - [x] Every result is regenerated from frozen machine-readable outputs.

@@ -1,0 +1,49 @@
+{
+  "model": "gpt-image-2.5-sunburst",
+  "mode": "official unmodified imagegen CLI edit",
+  "size": "1536x1024",
+  "quality": "high",
+  "purpose": "Two source-derived non-data illustrations: a water environment patch and a generic tabular-learning chip pictogram. Neither supplies atoms, bonds, model predictions or measurements.",
+  "assets": [
+    {
+      "file": "predictor_chip.png",
+      "sha256": "bde8d6498f599f477c8cea45c70f9c649140224ab00b140fe576dc10d7b5bb55"
+    },
+    {
+      "file": "predictor_chip_prompt.txt",
+      "sha256": "e52b35387320384d0995520d13aa3ef8ce3b664c76fb657b7199016692574148"
+    },
+    {
+      "file": "predictor_chip_source.png",
+      "sha256": "efa1486e6faf53888906abf9a5078b8f216671e386f00179eae281f4ed29cdb0"
+    },
+    {
+      "file": "water_patch.png",
+      "sha256": "57e5adc5695144a13ae69d29e51deb115264e0901aa19e940038abf6c891ab1a"
+    },
+    {
+      "file": "water_patch_prompt.txt",
+      "sha256": "c9ec803fa74e8ebe20f266e99494b8c05347f9e426532c42c9aa24019b93eb41"
+    },
+    {
+      "file": "water_patch_source.png",
+      "sha256": "d87d43e981bd167d38cd90c8a9ebda23234807a836d6b358542296fe83c550d4"
+    }
+  ],
+  "jobs": [
+    {
+      "subject": "water patch",
+      "input": "water_patch_source.png",
+      "prompt": "water_patch_prompt.txt",
+      "output": "water_patch.png",
+      "size": "1536x1024"
+    },
+    {
+      "subject": "generic tabular learner",
+      "input": "predictor_chip_source.png",
+      "prompt": "predictor_chip_prompt.txt",
+      "output": "predictor_chip.png",
+      "size": "1024x1024"
+    }
+  ]
+}

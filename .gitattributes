@@ -1,3 +1,10 @@
 models/final/*.joblib filter=lfs diff=lfs merge=lfs -text
 models/final/*.pt filter=lfs diff=lfs merge=lfs -text
 data/processed/*.parquet filter=lfs diff=lfs merge=lfs -text
+
+# Keep deposited CSV bytes stable, including their native CRLF line endings.
+repro/communications_chemistry_20261128/**/*.csv -text whitespace=cr-at-eol
+reports/communications_chemistry_20261128/*.csv -text whitespace=cr-at-eol
+
+# Preserve the upstream font license verbatim, including its original whitespace.
+repro/communications_chemistry_20261128/reproduction/assets/fonts/LICENSE.txt -whitespace

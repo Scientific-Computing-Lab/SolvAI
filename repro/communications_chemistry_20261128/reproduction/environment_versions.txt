@@ -1,0 +1,5 @@
+Remote execution: Stanford Clark, Ubuntu 22.04.4, source commit 055a5f104dfe692d1c6194dc4c869f2db70ac0f2.
+Experiment source environment: RDKit 2026.03.5; scikit-learn 1.7.2; NumPy 2.4.6; pandas 3.0.5; SciPy 1.17.1; joblib 1.5.3.
+Jazzy separate environment: pinned source commit f088fc0d7a96e101632965ba16245ab304d863e4; reference examples passed.
+Local figure build: Python 3, matplotlib 3.9.4, NumPy 1.26, PDF backend type 42 fonts.
+Full source dependency lock copied from the frozen SolvAI repository as solvai_origin_uv.lock. Where the lock and Clark image differ, the actually executed versions above govern this run.

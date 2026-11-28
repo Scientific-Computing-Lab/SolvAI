@@ -178,36 +178,36 @@
       "sha256": "594cede65e42376dd1d7770ac09b5116a2c6989a7f31f9ee5c07bc307a7fb1c3"
     },
     "README.md": {
-      "bytes": 8282,
-      "sha256": "161c81e077cdd5a8d30812b90bd07116e01960bfbd275d800faecf2c728d2cf7"
+      "bytes": 6085,
+      "sha256": "fecb0af728c83d68138512bc0688c96de03b22333602cb8a606b4d4b31c32aa9"
     },
     "assets/readme/solvai-hero.svg": {
       "bytes": 4581,
       "sha256": "d3366a34f919f508cc999e58d8d06e2ddebb2b5452b39f535047d4b11526893a"
     },
     "CITATION.cff": {
-      "bytes": 571,
-      "sha256": "9b40d6fb8745f9ee915955c9c9f9fc6c08d80dc1e6f4db4ca378efcf180c9b18"
+      "bytes": 578,
+      "sha256": "c580d1dda7edbf40f7d298dbaf578093ece307758314d6e36b5439df4296b333"
     },
     "pyproject.toml": {
       "bytes": 1103,
       "sha256": "acb489aff73b9bb2494816a05845b59ea4e37f63e9f9fa4adcd1031308cd6ba0"
     },
     "paper/README.md": {
-      "bytes": 2006,
-      "sha256": "1bde4a6e69699d3be0415f792a973dc8d4515568107a5c826576b257f770fd22"
+      "bytes": 2462,
+      "sha256": "700084b6dc4eb46ad332fa539859d64a40f03f79fa6a97696479064303f1d40d"
     },
     "paper/main.tex": {
-      "bytes": 63385,
-      "sha256": "60485851b3dc06db111f2d6623114f9ab694dea44da21895f70f58a24332f0a1"
+      "bytes": 52713,
+      "sha256": "a050c38dc904d76a3470f4518176ddb2f9d0353e526b06879f6180f1a7f889bc"
     },
     "paper/references.bib": {
       "bytes": 15909,
       "sha256": "2bfee1ce43906cd3dadc2f12444b3b7763f05247c18cc64257f7edc8a45d41f3"
     },
     "paper/main.pdf": {
-      "bytes": 4948355,
-      "sha256": "30e1597c3719a52d6622238000e812e786e9740e6f4b467abc7efa26eb65be5e"
+      "bytes": 4937275,
+      "sha256": "53a39f6de0a12196aefc18a2b207aac1892ef49503a50525d014a799cefff252"
     },
     "paper/supplementary/supplementary.tex": {
       "bytes": 45400,
@@ -302,12 +302,12 @@
       "sha256": "73455eb67528b4f0ed4375890b753e720b6f43ae1ce4c252832d48a024017905"
     },
     "paper/endpoint_results.tex": {
-      "bytes": 6379,
-      "sha256": "ff3763bc6061c413b4de7c05ea916520e2cc117d65ddac315be89a54d3e8fd37"
+      "bytes": 4126,
+      "sha256": "d85aab992ac7a7f8ad663649cf5f83cb3ac9632939b8c0bdd04d1869d2da7acb"
     },
     "paper/endpoint_size_results.tex": {
-      "bytes": 4532,
-      "sha256": "a2397ff085b3700e87c8923885a899613d5968956906b72cc7fd308eff439059"
+      "bytes": 3418,
+      "sha256": "1debe7b64287aa36881e77c5c9fa73ff23eae0a97119d8e3bc6bec483278b3cc"
     },
     "paper/endpoint_methods.tex": {
       "bytes": 3983,
@@ -317,17 +317,13 @@
       "bytes": 13104,
       "sha256": "1853e8f106aab7fe991c34b7a83c7179fa664fcf4135f97cbd3a6485e7910093"
     },
-    "paper/supplementary/source_architecture_methods.tex": {
-      "bytes": 7551,
-      "sha256": "db3027994178260cc59f6e488a1b9f4f7bdbcba5e25efc491769617bb48339f5"
-    },
-    "paper/supplementary/source_architecture_evidence.json": {
-      "bytes": 3052,
-      "sha256": "6fecb9aa04bdbf39b87fcab1efb40f0b1290a2b34581820d796c4177787e95f7"
-    },
     "paper/figures/journal/F1_overview.pdf": {
       "bytes": 2996084,
       "sha256": "55bf570d031ef376a8876f689814b8a8a7c98ac8c44c642d746d08a2d7c68ece"
+    },
+    "paper/figures/journal/F2_learning_and_evaluation.pdf": {
+      "bytes": 76579,
+      "sha256": "bc0919437b5852899f702f8ffdda60203954a062c94a77279c49ee1aa297549d"
     },
     "paper/figures/journal/F3_endpoint_comparison.pdf": {
       "bytes": 55415,
@@ -356,6 +352,10 @@
     "paper/figures/journal/F1_overview.svg": {
       "bytes": 2975545,
       "sha256": "af60bd523dc230191fb5af2f93e27a8523fc791d82b352261262224c383ae3ea"
+    },
+    "paper/figures/journal/F2_learning_and_evaluation.svg": {
+      "bytes": 46890,
+      "sha256": "adc985657a7810daded348db1ada83f43c7a0c20694d6958834698c523a78a3e"
     },
     "paper/figures/journal/F3_endpoint_comparison.svg": {
       "bytes": 45118,
@@ -920,6 +920,578 @@
     "repro/response_sources/README.md": {
       "bytes": 1475,
       "sha256": "1948d3275aea625464c1a3a1515f3926ee4650028e62d827f1f06e3e1987751f"
+    },
+    "paper/communications_chemistry_revision/README.md": {
+      "bytes": 2292,
+      "sha256": "657786fc563c483bc22ecd686b632d10d303d50a35e3557fd966df1172d3842b"
+    },
+    "paper/communications_chemistry_revision/figure_proofs.pdf": {
+      "bytes": 637258,
+      "sha256": "3f5196036848b7352b94649971ef6b11c39aaaaa6321c13a2c914841cfe30c73"
+    },
+    "paper/communications_chemistry_revision/figure_proofs.tex": {
+      "bytes": 6497,
+      "sha256": "e9c8cd33612230239a5b8006ca92a3ec7a448619a99521f3e520762d27f44c03"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_1_overview.pdf": {
+      "bytes": 436574,
+      "sha256": "70de030b6727239dd7288965e9f0d4f13c577552fef1dff4e113ea5cbfc617de"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_1_overview.svg": {
+      "bytes": 624381,
+      "sha256": "581e80a2f57332c0ac6246f11ac9ec3a4a4dfb5b94b45bd97c1de6ae0feda99c"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_2_independent_transfer.pdf": {
+      "bytes": 44966,
+      "sha256": "d5b5385a9e58077e05809206950843903f4893b3cbc6b0058b1e99ff8a140f72"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_2_independent_transfer.svg": {
+      "bytes": 127704,
+      "sha256": "fafcb9000e2a34c2b74b0a6a49073b35893ad55923ea417154155f9b34b59e5d"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_3_chemical_domain.pdf": {
+      "bytes": 30354,
+      "sha256": "2feb439374f9effe991c3b6464c05e01992b3918458bb2e26a263b3967b6019c"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_3_chemical_domain.svg": {
+      "bytes": 49844,
+      "sha256": "c0493c5935a64427b287c3d57361b8a4841eba18f4635e725e498abd23069318"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_4_label_efficiency.pdf": {
+      "bytes": 26498,
+      "sha256": "05c9acbecba16977bcf8d6e1ab087299214273d6bc96a9d1324f6e79f2d61925"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_4_label_efficiency.svg": {
+      "bytes": 49405,
+      "sha256": "347f38c9f85ccabf28556547191985f47e37fa4ffd2138a9c28d944d02686a9e"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_5_size_boundary.pdf": {
+      "bytes": 24455,
+      "sha256": "1bac78c2f05453d63a8c5552f4b88d890d2e8e4973a9aeb50bdbe41ba192382f"
+    },
+    "paper/communications_chemistry_revision/figures/Figure_5_size_boundary.svg": {
+      "bytes": 66937,
+      "sha256": "478cc5daba12eb1d4c88a7bc923e7dbc2755108591d5e5913d26cd2989a39c59"
+    },
+    "paper/communications_chemistry_revision/figures/Supplementary_Figure_1_control_errors.pdf": {
+      "bytes": 37802,
+      "sha256": "d42a4f74976ac7700bde2d271c96442c72a2db212e89810ba9e5f443355722fc"
+    },
+    "paper/communications_chemistry_revision/figures/Supplementary_Figure_1_control_errors.svg": {
+      "bytes": 134930,
+      "sha256": "7322fbe2acf2b30db8c9644bdd537de9d6756d262e6fc272e04eae2e2f6aa50c"
+    },
+    "paper/communications_chemistry_revision/figures/Supplementary_Figure_2_historical_domain.pdf": {
+      "bytes": 28110,
+      "sha256": "d5e841e9e9457876ca0ba7ab5387e28d357be5f8b0526f3afd26caf01584a039"
+    },
+    "paper/communications_chemistry_revision/figures/Supplementary_Figure_2_historical_domain.svg": {
+      "bytes": 70833,
+      "sha256": "d80504b04e498b75b4b032eb67872fb3866031af41de168824b43ab377d9b55a"
+    },
+    "paper/communications_chemistry_revision/letters/cover_letter.pdf": {
+      "bytes": 51719,
+      "sha256": "adf6fd71959ba2c2d6a864daec1dd28d64044b1a006d547870eca69cb53073e5"
+    },
+    "paper/communications_chemistry_revision/letters/cover_letter.tex": {
+      "bytes": 2548,
+      "sha256": "c2abae1a412948c7e473431f796167594d5d4671d7710c66ec6c1754150ae67a"
+    },
+    "paper/communications_chemistry_revision/letters/reviewer_response.pdf": {
+      "bytes": 141092,
+      "sha256": "a8ad7904bb0c03a12be9737c4594eb853e2cfc887d4d84ed59453bfbe12e23f9"
+    },
+    "paper/communications_chemistry_revision/letters/reviewer_response.tex": {
+      "bytes": 11621,
+      "sha256": "db519d034266381f82a9c929e5d84bbb418a664920cd5f2a967909fd6b09ed77"
+    },
+    "paper/communications_chemistry_revision/main.pdf": {
+      "bytes": 793563,
+      "sha256": "3c9bd2873ae114ddb385614f955791438fcd4fe6625f7ab8158890654ca93511"
+    },
+    "paper/communications_chemistry_revision/main.tex": {
+      "bytes": 31846,
+      "sha256": "542d1c61dcf42acbcb42681ba1a168985a4f22d5e5dd562882fe57f54e40be84"
+    },
+    "paper/communications_chemistry_revision/manuscript_submission.pdf": {
+      "bytes": 241894,
+      "sha256": "e91da329d16ee61451401408ba31a6b5bcf23e58fa8f652c1555c589b22ca1ea"
+    },
+    "paper/communications_chemistry_revision/manuscript_submission.tex": {
+      "bytes": 31731,
+      "sha256": "adbe1e38808ab82d689c5ca7723e27af6c4768bbd78cdf54c534cbc5e595913a"
+    },
+    "paper/communications_chemistry_revision/references.bib": {
+      "bytes": 20440,
+      "sha256": "9935a8959b48dbb1342d4db894ef96b502b35935ce617d771b31b7f827853b06"
+    },
+    "paper/communications_chemistry_revision/supplementary_information.pdf": {
+      "bytes": 289668,
+      "sha256": "16bfa8e6587a56dcfc375ab956a39f11081e598ae1691d78d190b78f69e69a47"
+    },
+    "paper/communications_chemistry_revision/supplementary_information.tex": {
+      "bytes": 29260,
+      "sha256": "10795a6d8fd170dbbd81bdab1486d6990d91782dadd95f51dba60b9018968d32"
+    },
+    "paper/communications_chemistry_revision/tables/new13.tex": {
+      "bytes": 917,
+      "sha256": "8ad0fd15a5f070beb420056803b0aa9abf78b109211e2e1c3dffe4f566601e4a"
+    },
+    "release/communications_chemistry_20261128/README.md": {
+      "bytes": 2875,
+      "sha256": "6e8c6ea10f467410cb7df410b14aa5b331f364b8f53a2738d0b03910db32bf78"
+    },
+    "release/communications_chemistry_20261128/SolvAI_editorial_revision_deterministic.zip": {
+      "bytes": 2862616,
+      "sha256": "1f4b56a4541dfad110e7d4c6e4d11bb9280cea330ecf18cccb6c9a5ce51649a9"
+    },
+    "release/communications_chemistry_20261128/SolvAI_editorial_revision_hybrid.zip": {
+      "bytes": 9103376,
+      "sha256": "dd90333ad360634be60648fd0f4d8826d96750e66679ecc6d7997567864413b9"
+    },
+    "reports/communications_chemistry_20261128/README.md": {
+      "bytes": 3204,
+      "sha256": "a2ddc2e7f57ef1f8638af22ff5fe95f8d6eb801c605e5734c5efd66eaf7985ac"
+    },
+    "reports/communications_chemistry_20261128/archive_verification.json": {
+      "bytes": 1966,
+      "sha256": "6e9f03dd54ad91773f51cec1ecd0a7beed33fb07f6e885caca398e4dfb0f748e"
+    },
+    "reports/communications_chemistry_20261128/before_after_metrics.csv": {
+      "bytes": 59553,
+      "sha256": "6e0797ade89ee8c9cea0f92bd78031c5ffb8d777cfdb95b30b5d5f0ee5747485"
+    },
+    "reports/communications_chemistry_20261128/benchmark_articles.md": {
+      "bytes": 4830,
+      "sha256": "e7d8ae5b50cf9744b6885a1cb117d9f8f12db245ad3756aacdbe8448ebe7970f"
+    },
+    "reports/communications_chemistry_20261128/editorial_metrics.json": {
+      "bytes": 25970,
+      "sha256": "89eb3f4129f251fd36edb393d1ab03e1c28dd46fefd2351cbb76eb32aa9400c9"
+    },
+    "reports/communications_chemistry_20261128/editorial_provenance.json": {
+      "bytes": 310,
+      "sha256": "3b33c83be34e13eea231e53bc849164fce9ab16c5fd052243972846bd3bd06c8"
+    },
+    "reports/communications_chemistry_20261128/editorial_rulebook.md": {
+      "bytes": 9852,
+      "sha256": "5ea286354f3f1651427834d9b62f98d8d8fb5898d5e9faa943905ef91b0b04a2"
+    },
+    "reports/communications_chemistry_20261128/reference_sources.md": {
+      "bytes": 3512,
+      "sha256": "8aeb3bc7b3ee76896002dd1f83ccd9627d5a4dc5ae8bfd54ac9e60c7e600d2ab"
+    },
+    "reports/communications_chemistry_20261128/repository_verification.json": {
+      "bytes": 1447,
+      "sha256": "dd3d480e3a062aea5f0883a5a2584ae3c0c4a2dcb564de4ee2b01e548c595d47"
+    },
+    "reports/communications_chemistry_20261128/source_access_log.md": {
+      "bytes": 3613,
+      "sha256": "cbc1cae1414713b2b32517b1eee80e68768203979d07b6dc45cfea60a3d20961"
+    },
+    "repro/communications_chemistry_20261128/README.md": {
+      "bytes": 2262,
+      "sha256": "12b2e517497bf806fe4e774f09725c14c3afa5cc527b67152466ca4c3f85cf27"
+    },
+    "repro/communications_chemistry_20261128/reproduction/README.md": {
+      "bytes": 10076,
+      "sha256": "a776ad28652c69acb217788e2d6f7ecbe2d8b1e282609488baf82317c443977d"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/3-3-ftoh_rdkit_2d.json": {
+      "bytes": 2756,
+      "sha256": "427c2febd5405cf8f6020c916b8a032b5c7e36000196eeee7cb9a2c4b1996e32"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/fonts/LICENSE.txt": {
+      "bytes": 4414,
+      "sha256": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/fonts/LiberationSans-Bold.ttf": {
+      "bytes": 414456,
+      "sha256": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/fonts/LiberationSans-BoldItalic.ttf": {
+      "bytes": 408996,
+      "sha256": "698da70fc191cc5f33ad4d6d3fe830fe4624b898ea2e3169955928b7c491f1ee"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/fonts/LiberationSans-Italic.ttf": {
+      "bytes": 415816,
+      "sha256": "e5bae5c4cde31f22142753855f4f8fb86da6ff39955ed3c0a11248b0d16948b0"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/fonts/LiberationSans-Regular.ttf": {
+      "bytes": 410712,
+      "sha256": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/environment_blank_prompt.txt": {
+      "bytes": 715,
+      "sha256": "5c21972476d35770685f2f19136752620854ffbd6c1013de58f6846f36c209e2"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/environment_color_prompt.txt": {
+      "bytes": 677,
+      "sha256": "ba9a94161290d719523cc021f5a5f2aedaa23b4f1394dcf255bbe567cf688f10"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/environment_prompt.txt": {
+      "bytes": 1853,
+      "sha256": "c77bd0e4094e29cddeaa361cfcd9e5b424c03eea54eea8f4a6436ddb8249fea0"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/gas_water_environment_blank.png": {
+      "bytes": 955391,
+      "sha256": "49fdfa9afa83e908d3eb1503431b77aefb0a389978dbbdb3e95b8a5c95421d87"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/gas_water_environment_v1.png": {
+      "bytes": 743034,
+      "sha256": "d31a99a1d6bae8d519259d07fc188cc4c740ea1ea5a3738cb4d0a31a42f1c93a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/gas_water_environment_v2.png": {
+      "bytes": 844666,
+      "sha256": "71dd282a20cc4b1c7b980a5db8b4f5d49eaa2d73f0c9ec0b8c0541158e64276a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/provenance.json": {
+      "bytes": 2411,
+      "sha256": "892261fd3bb3c16a57c8711d9a1d518a6a1a0946d7a441ab278fbded2efa4606"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/predictor_chip.png": {
+      "bytes": 573087,
+      "sha256": "bde8d6498f599f477c8cea45c70f9c649140224ab00b140fe576dc10d7b5bb55"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/predictor_chip_prompt.txt": {
+      "bytes": 1122,
+      "sha256": "e52b35387320384d0995520d13aa3ef8ce3b664c76fb657b7199016692574148"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/predictor_chip_source.png": {
+      "bytes": 6399,
+      "sha256": "efa1486e6faf53888906abf9a5078b8f216671e386f00179eae281f4ed29cdb0"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/provenance.json": {
+      "bytes": 1577,
+      "sha256": "1654cc873eb6ba05694a490c193b748247a0fc87285c5ef3c6298e619501d1ff"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/water_patch.png": {
+      "bytes": 605477,
+      "sha256": "57e5adc5695144a13ae69d29e51deb115264e0901aa19e940038abf6c891ab1a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/water_patch_prompt.txt": {
+      "bytes": 1279,
+      "sha256": "c9ec803fa74e8ebe20f266e99494b8c05347f9e426532c42c9aa24019b93eb41"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/imagegen/v4/water_patch_source.png": {
+      "bytes": 11010,
+      "sha256": "d87d43e981bd167d38cd90c8a9ebda23234807a836d6b358542296fe83c550d4"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/historical_01.svg": {
+      "bytes": 7297,
+      "sha256": "b65ee269c0a5f70a40f966520906ea2bbb89a764905352508fa3d3f2c9f490be"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/historical_02.svg": {
+      "bytes": 7585,
+      "sha256": "dc852a3202626a5098c271735c08c7628b8f041b6e30beb148e5e95f3970277e"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/historical_03.svg": {
+      "bytes": 5531,
+      "sha256": "2193ab4115548c0762bbfad2257931550528992c3f9fdc7901865fd3817075b8"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/manifest.json": {
+      "bytes": 7376,
+      "sha256": "25fadef84b0477ef0e0b0dc4b80e5cd4415147ed7614ebc0fa87a698e3af9e2b"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_01.svg": {
+      "bytes": 5559,
+      "sha256": "6a8b54ab9cf7b5f40512a38fbe727af8b061176111ea54ebaf0cf2ff49446332"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_02.svg": {
+      "bytes": 8518,
+      "sha256": "5ad77c1781f9b59cb182dace37b3eb0e0a1136db3088ba00219180afd22cd04e"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_03.svg": {
+      "bytes": 6903,
+      "sha256": "6c31ec8950ddd7d96216a660c6b4e3f0e3fedab6bdf0b04a086bdec7bf7a6498"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_04.svg": {
+      "bytes": 6864,
+      "sha256": "e9f600e1dc478bc9041b48f9a53759b39f0a49f6df7dd731b86734638e1c8b7a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_05.svg": {
+      "bytes": 7203,
+      "sha256": "9c52caf64d5c4b3e4dae262f99103b5894b1b3fe17005095389e64898ffb32bc"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_06.svg": {
+      "bytes": 6817,
+      "sha256": "c1867d380d64acba79a5106dd32e8a4866b8f9a4131c0199d5f2e74cb0cd2d56"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_07.svg": {
+      "bytes": 10269,
+      "sha256": "c284f171b73959e23a4458a23abdc5036232ce6888b71d211979117819abaf74"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_08.svg": {
+      "bytes": 11881,
+      "sha256": "0e1d8a277d69df24d82b294767d5fa5ca986677395c6992ff1077d0b3653979f"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/molecules/primary_09.svg": {
+      "bytes": 9562,
+      "sha256": "731833726ba4d70b0f8aa9a7497f5844a019ecd6a4efe863881554a0f28899af"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/ftoh_depiction_coordinates.json": {
+      "bytes": 2666,
+      "sha256": "fbc010b6a21f99003598cd31c0712cf0a35712dfc3ecfdea75368eaeed08c5ea"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/ftoh_heavy_atoms.png": {
+      "bytes": 50865,
+      "sha256": "5d28ef815220bb57fd896b6cef7489de4deb57d7b2c0efe0f41eef58eece8fa6"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/gas_composite.png": {
+      "bytes": 296020,
+      "sha256": "92e7cb9ebd7ddeb97e49553917cccbbeaf667b0e7efeafec039e1e06e74b6e37"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/gas_water_source.png": {
+      "bytes": 16560,
+      "sha256": "5b41a64b53b1dcc75d0d709b0e3f64ffafdfce7eb4753e245f78361cdc236f50"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/predictor_chip_cutout.png": {
+      "bytes": 483026,
+      "sha256": "524b84e80a31cce8c25b90875204d265df6e2cb6696271d43be7cf8c9cb1a5e8"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/water_composite.png": {
+      "bytes": 367031,
+      "sha256": "db09fc409d5d5b324ea7124671cf21096d8391315247712948e82710a15efc7f"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/water_geometry.png": {
+      "bytes": 3612,
+      "sha256": "7d6f7a8957720968d3cf8aa7c22691b65bf51ddba1ad658ee89bd991d067d274"
+    },
+    "repro/communications_chemistry_20261128/reproduction/assets/source_art/water_patch_cutout.png": {
+      "bytes": 529364,
+      "sha256": "c0798275cf7b5fca36bafc1798b85c0e7d98fa6ea8c62b6f0ef8c0671650a28b"
+    },
+    "repro/communications_chemistry_20261128/reproduction/audit_historical_chemistry.py": {
+      "bytes": 4611,
+      "sha256": "dbef37abf49d6a199e9913c5ab87a4028eab198e218d949258a2e1411c05d849"
+    },
+    "repro/communications_chemistry_20261128/reproduction/build_claim_ledger.py": {
+      "bytes": 7199,
+      "sha256": "a2da6aa3d252100ea31ebfb0fa499be3c289f0c80f450f923c8268daa7d0d1ff"
+    },
+    "repro/communications_chemistry_20261128/reproduction/build_figure_proofs.py": {
+      "bytes": 2221,
+      "sha256": "14a9575c47d20e1d96e96ba5f3a2996cbdf8cb5b75c80d93095aed5e4253b5e1"
+    },
+    "repro/communications_chemistry_20261128/reproduction/compose_illustration_assets.py": {
+      "bytes": 3350,
+      "sha256": "553ee2fdbe38503a3c928cf75a92e74aa4d9828a4fc7a292df403b2586a768ac"
+    },
+    "repro/communications_chemistry_20261128/reproduction/create_molecular_assets.py": {
+      "bytes": 2372,
+      "sha256": "aa77e1e5907eb5a7436b0e937c9e96b9c89db142d448530a1a3d63cdc3faae17"
+    },
+    "repro/communications_chemistry_20261128/reproduction/create_source_art.py": {
+      "bytes": 3301,
+      "sha256": "fe827778efaf6e25a2a4aa063aa9d25ab37d1e2330e4b2fbc8748e0a3c16280b"
+    },
+    "repro/communications_chemistry_20261128/reproduction/environment_versions.txt": {
+      "bytes": 622,
+      "sha256": "be949c9ded24059706a6beb2a071bb1f37154252bbb8ec5c773ae0f926e23036"
+    },
+    "repro/communications_chemistry_20261128/reproduction/figure_environment.txt": {
+      "bytes": 434,
+      "sha256": "48288c9185390694057bf276a5379de7bd91d62ae8f1867374000cc2623b2f0a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/make_publication_figures.py": {
+      "bytes": 22331,
+      "sha256": "71c988a5c6afcbcfd7e8b325e3a7689598f6c0888d0fa1c1c346061d30343590"
+    },
+    "repro/communications_chemistry_20261128/reproduction/make_submission_figures.py": {
+      "bytes": 331,
+      "sha256": "bf1333f337abf1878a97c968da8e0e1b228700f55b970d7c418cbf24043793be"
+    },
+    "repro/communications_chemistry_20261128/reproduction/make_supplementary_figures.py": {
+      "bytes": 8170,
+      "sha256": "2fff049144e8246665f956731c710b6dbfc8c56c4231208873ec6f8cc26ab302"
+    },
+    "repro/communications_chemistry_20261128/reproduction/predict_jazzy.py": {
+      "bytes": 2503,
+      "sha256": "d09a032e1401c2e183264caa866900b593997e67148f264d1bf7584bfcc93fab"
+    },
+    "repro/communications_chemistry_20261128/reproduction/predict_locked_flexisol.py": {
+      "bytes": 4041,
+      "sha256": "059e1ad5a1b4af86c7457df628082b864e112475141a281d86efa7e6919907d3"
+    },
+    "repro/communications_chemistry_20261128/reproduction/recompute_submission.py": {
+      "bytes": 3283,
+      "sha256": "c2d766a5fb077aed7704690ae0f3584b68b4e6aea83dfa5616f0f95158c4c4c0"
+    },
+    "repro/communications_chemistry_20261128/reproduction/release_manifest.json": {
+      "bytes": 6185,
+      "sha256": "ebb96b81f40484f0f24f5e8684fc2cae80b1d4f3c68642e6733d42e6b448e1cc"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/frozen-claim-ledger.json": {
+      "bytes": 5746,
+      "sha256": "eba91900f983adc0031cb9f17b04d2344bdea098b3cb8c19a8804d795cdb8844"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/historical_220_chemistry_rows.csv": {
+      "bytes": 173480,
+      "sha256": "aba162fdbd2955c17ac5f3079f65ab155aaecb945dc397d6a13be4128b6e30dc"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/learning_curve/learning_curve_summary.json": {
+      "bytes": 7868,
+      "sha256": "e76ba2a8e9249f45a16c7cc3674f625513ad16ebddf6966abc0cdc636736e8c2"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/locked_external_results/direct_experimental_matched_rows.csv": {
+      "bytes": 3600,
+      "sha256": "e4a0ce52f03bf92f24461b3a544f07717e18205f4a337f500904f281d8ce1385"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/locked_external_results/direct_experimental_metrics.json": {
+      "bytes": 7425,
+      "sha256": "1dbecf66be0ba9917a96218e6f15310caf5396bd7ae2e8c292d587a0a9715472"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/locked_external_results/matched_control_metrics.json": {
+      "bytes": 6878,
+      "sha256": "e190d73e5283c3a28b28eab7f4d503ce4babb321f72e34804935daf648249ab1"
+    },
+    "repro/communications_chemistry_20261128/reproduction/results/size_controls_metrics.json": {
+      "bytes": 9583,
+      "sha256": "7fe94f2fdd7219b4ac8c07fde46416c025e849f048fa383cceaa29b80e150b3a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/run_external_controls.py": {
+      "bytes": 5225,
+      "sha256": "d7d5898afb21b3250c7bfd0702a2b80f915d9a688c61afd3550e4eb664918466"
+    },
+    "repro/communications_chemistry_20261128/reproduction/run_learning_curve.py": {
+      "bytes": 4650,
+      "sha256": "78020c4e43745f47581d08f39f4fb1954d3835847ab25a82cc30315eb82e9a0a"
+    },
+    "repro/communications_chemistry_20261128/reproduction/run_manifest.json": {
+      "bytes": 3039,
+      "sha256": "1b677f7059e3d5e51b945ca5d61a7ec1f858af29cefdef05b4bd09ec7ee4bec5"
+    },
+    "repro/communications_chemistry_20261128/reproduction/run_size_controls.py": {
+      "bytes": 6661,
+      "sha256": "6b92d848a8fda20f183b56703b5b33def3083fd0dc59dd2fbd55ab57a14b4037"
+    },
+    "repro/communications_chemistry_20261128/reproduction/runbook.sh": {
+      "bytes": 1444,
+      "sha256": "0720c30e2b919a8c852cf83b2b795ed05b8e67b908a7ec86b0c8902cdd9e34d2"
+    },
+    "repro/communications_chemistry_20261128/reproduction/score_controls.py": {
+      "bytes": 2222,
+      "sha256": "a111cd35badb352566f818006244795f672a50ebfb32139205c4564ecc8074fe"
+    },
+    "repro/communications_chemistry_20261128/reproduction/score_learning_curve.py": {
+      "bytes": 3274,
+      "sha256": "0ce46b314bd1fc7de1773f8709b0717a2d40c983bf9598b527bb19b6a694c60d"
+    },
+    "repro/communications_chemistry_20261128/reproduction/score_locked_flexisol.py": {
+      "bytes": 5799,
+      "sha256": "88b1a1b66d5fe1bae5ece1214a77c2b2f3951abfa83ff4c2837e612862472be2"
+    },
+    "repro/communications_chemistry_20261128/reproduction/score_size_controls.py": {
+      "bytes": 2152,
+      "sha256": "1e45949ad9313eeff3b419903b875578ce57c6da4277f335cedf4f2bcfc7adec"
+    },
+    "repro/communications_chemistry_20261128/reproduction/solvai_origin_uv.lock": {
+      "bytes": 161927,
+      "sha256": "a39973ffccea7749dbb8384c22e1909f82c7f4deccde1222054fac1bbe8bbe2c"
+    },
+    "repro/communications_chemistry_20261128/reproduction/submission_claim_ledger.json": {
+      "bytes": 10533,
+      "sha256": "810d4ff2ccb2be5aa3d9c66a0c5c1703754d90e83e70047f4327f9571399ef79"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_1c.csv": {
+      "bytes": 290,
+      "sha256": "64a3db2397071e2c6b4d81a53fce71c59df8464a2b13e5246cbdc2728f4d9095"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_2a.csv": {
+      "bytes": 225,
+      "sha256": "46eeb0925c1a5083c1fbd30b25f1c69f4418537f38b60a679c87a09bc4458f6c"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_2b.csv": {
+      "bytes": 3600,
+      "sha256": "e4a0ce52f03bf92f24461b3a544f07717e18205f4a337f500904f281d8ce1385"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_2cd.csv": {
+      "bytes": 626,
+      "sha256": "1b2f5d770e5ebcb061066a884080d1104b6c11b938e3f596d4ea3583ba20f1a0"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_3a.csv": {
+      "bytes": 432,
+      "sha256": "4e3eb7fa16d7aef1ca6278cb547fa3fd35357e433cb42d89548c165be62e02ec"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_3b.csv": {
+      "bytes": 5481,
+      "sha256": "3ee0754919c4143b576ffe90975bbcadedccd74c051f8878005b75305602f285"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_3c.csv": {
+      "bytes": 1165,
+      "sha256": "7e4f99bda0f847e534893f0c8e3460c0910178970f0b887febd2d2139cdfcc93"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_4ab.csv": {
+      "bytes": 1488,
+      "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_4cd.csv": {
+      "bytes": 2833,
+      "sha256": "3181153222234bef0651d6728a3b131b3063502ea1df4d009ffc1e233723557a"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_5ac.csv": {
+      "bytes": 26699,
+      "sha256": "92d12da88dd5e025136414f07282d6d0601f8dce19375e9cd016d2042f95e685"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Figure_5b.csv": {
+      "bytes": 916,
+      "sha256": "75beb9737835886475956f70efb4e91519e866fa8a8f315267269c927b69949d"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Supplementary_Figure_1.csv": {
+      "bytes": 22331,
+      "sha256": "f9b6cb2c707e184eac7d87fdc7ae96e0a9da2c88c6fcc0d7d731c60a927d2cf5"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Supplementary_Figure_2a.csv": {
+      "bytes": 37545,
+      "sha256": "430658390f7fe7e7c08c8dd66aa65cdf5385a970763338214f52208a88776e21"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Supplementary_Figure_2b.csv": {
+      "bytes": 342,
+      "sha256": "84d492b2f583c9990bfdf95f16dd4d9627817636fee75f7657c9922b2255f1bd"
+    },
+    "repro/communications_chemistry_20261128/upload/source_data/Source_Data_Supplementary_Figure_2c.csv": {
+      "bytes": 217,
+      "sha256": "db8684a579519d0586f382b916583fdaa5f51c58c2155be0c2626f7de1ae6bab"
+    },
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_1_new_water_measurements.csv": {
+      "bytes": 4902,
+      "sha256": "9e0cbedee5583522719037617b1506758aa1827ba655f573f31b258583efec02"
+    },
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_2_ARROW_85.csv": {
+      "bytes": 21316,
+      "sha256": "777021b7a33f1489aea122488b144ab883154bf3d02fca431b86a231f6066461"
+    },
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_3_historical_external_220.csv": {
+      "bytes": 173480,
+      "sha256": "aba162fdbd2955c17ac5f3079f65ab155aaecb945dc397d6a13be4128b6e30dc"
+    },
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_4_size_controls_205.csv": {
+      "bytes": 32409,
+      "sha256": "57f895d3f6a0f335dd028463828b1ddcd7c6645776543d69f26e041934cd17c7"
+    },
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_5_learning_curve_summary.csv": {
+      "bytes": 1488,
+      "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
+    },
+    "Makefile": {
+      "bytes": 2257,
+      "sha256": "17935be806dac4ae1307d683859186bc9cd00a1e79dbde43acedd5a0faa727ac"
+    },
+    ".gitattributes": {
+      "bytes": 575,
+      "sha256": "a117ed69c1d5f392c7f5aaa996182706e13653d6b8db8a78048ae94242789124"
+    },
+    ".gitignore": {
+      "bytes": 2450,
+      "sha256": "8d906ead5de9937f4c9a8f6569acb5ec6e9882315b9d804c1df90c692a91aa65"
+    },
+    "scripts/verify_commschem_release.py": {
+      "bytes": 4607,
+      "sha256": "09d54cf6e3575deeabbce27e7ad5c21b7d9e0a00a86ebc1a2f42a06b7eab3a69"
+    },
+    "scripts/build_release_manifest.py": {
+      "bytes": 7767,
+      "sha256": "c747e5a302a080b5e6490aa24395090db9fa13d8591ab967c58196385cd7e5fe"
     }
   }
 }

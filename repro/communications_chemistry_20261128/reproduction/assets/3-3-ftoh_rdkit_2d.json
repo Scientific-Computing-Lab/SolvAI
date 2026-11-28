@@ -1,0 +1,176 @@
+{
+  "label": "3:3 fluorotelomer alcohol",
+  "source_row": "137",
+  "source_smiles": "C(CC(C(C(F)(F)F)(F)F)(F)F)CO",
+  "canonical_smiles": "OCCCC(F)(F)C(F)(F)C(F)(F)F",
+  "experimental_kcal_mol": -2.96,
+  "original_measurement_doi": "10.1021/acs.est.3c02545",
+  "generator": "RDKit 2022.09.5 Compute2DCoords",
+  "atoms": [
+    {
+      "index": 0,
+      "element": "C",
+      "charge": 0,
+      "x": 2.829611,
+      "y": 0.170347
+    },
+    {
+      "index": 1,
+      "element": "C",
+      "charge": 0,
+      "x": 1.756776,
+      "y": -0.877998
+    },
+    {
+      "index": 2,
+      "element": "C",
+      "charge": 0,
+      "x": 0.312466,
+      "y": -0.473068
+    },
+    {
+      "index": 3,
+      "element": "C",
+      "charge": 0,
+      "x": -1.131844,
+      "y": -0.068139
+    },
+    {
+      "index": 4,
+      "element": "C",
+      "charge": 0,
+      "x": -2.576154,
+      "y": 0.336791
+    },
+    {
+      "index": 5,
+      "element": "F",
+      "charge": 0,
+      "x": -4.020465,
+      "y": 0.741721
+    },
+    {
+      "index": 6,
+      "element": "F",
+      "charge": 0,
+      "x": -2.981084,
+      "y": -1.107519
+    },
+    {
+      "index": 7,
+      "element": "F",
+      "charge": 0,
+      "x": -2.171225,
+      "y": 1.781101
+    },
+    {
+      "index": 8,
+      "element": "F",
+      "charge": 0,
+      "x": -0.726915,
+      "y": 1.376172
+    },
+    {
+      "index": 9,
+      "element": "F",
+      "charge": 0,
+      "x": -1.536774,
+      "y": -1.512449
+    },
+    {
+      "index": 10,
+      "element": "F",
+      "charge": 0,
+      "x": -0.092464,
+      "y": -1.917378
+    },
+    {
+      "index": 11,
+      "element": "F",
+      "charge": 0,
+      "x": 0.717396,
+      "y": 0.971242
+    },
+    {
+      "index": 12,
+      "element": "C",
+      "charge": 0,
+      "x": 4.273921,
+      "y": -0.234583
+    },
+    {
+      "index": 13,
+      "element": "O",
+      "charge": 0,
+      "x": 5.346755,
+      "y": 0.813761
+    }
+  ],
+  "bonds": [
+    {
+      "from": 0,
+      "to": 1,
+      "order": 1
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "order": 1
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "order": 1
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "order": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "order": 1
+    },
+    {
+      "from": 4,
+      "to": 6,
+      "order": 1
+    },
+    {
+      "from": 4,
+      "to": 7,
+      "order": 1
+    },
+    {
+      "from": 3,
+      "to": 8,
+      "order": 1
+    },
+    {
+      "from": 3,
+      "to": 9,
+      "order": 1
+    },
+    {
+      "from": 2,
+      "to": 10,
+      "order": 1
+    },
+    {
+      "from": 2,
+      "to": 11,
+      "order": 1
+    },
+    {
+      "from": 0,
+      "to": 12,
+      "order": 1
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "order": 1
+    }
+  ]
+}

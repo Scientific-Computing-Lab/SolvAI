@@ -1,0 +1,54 @@
+{
+  "created": "2026-11-28",
+  "deployment": "gpt-image-2.5-sunburst",
+  "mode": "imagegen skill CLI edit; no custom SDK runner",
+  "size": "1536x1024",
+  "quality": "high",
+  "purpose": "Restyle an author-created schematic gas/water environment; final selected image contains no atoms, molecular geometry, labels or data.",
+  "scientific_content": "RDKit molecular graph and depiction coordinates; deterministic water glyph geometry; all quantitative plots from deposited tables. Molecular pose and water positions are illustrations, not MD results.",
+  "final_composition": "reproduction/compose_illustration_assets.py and reproduction/make_publication_figures.py",
+  "steps": [
+    {
+      "input": {
+        "path": "reproduction/assets/source_art/gas_water_source.png",
+        "sha256": "5b41a64b53b1dcc75d0d709b0e3f64ffafdfce7eb4753e245f78361cdc236f50"
+      },
+      "prompt": {
+        "path": "reproduction/assets/imagegen/environment_prompt.txt",
+        "sha256": "c77bd0e4094e29cddeaa361cfcd9e5b424c03eea54eea8f4a6436ddb8249fea0"
+      },
+      "output": {
+        "path": "reproduction/assets/imagegen/gas_water_environment_v1.png",
+        "sha256": "d31a99a1d6bae8d519259d07fc188cc4c740ea1ea5a3738cb4d0a31a42f1c93a"
+      }
+    },
+    {
+      "input": {
+        "path": "reproduction/assets/imagegen/gas_water_environment_v1.png",
+        "sha256": "d31a99a1d6bae8d519259d07fc188cc4c740ea1ea5a3738cb4d0a31a42f1c93a"
+      },
+      "prompt": {
+        "path": "reproduction/assets/imagegen/environment_color_prompt.txt",
+        "sha256": "ba9a94161290d719523cc021f5a5f2aedaa23b4f1394dcf255bbe567cf688f10"
+      },
+      "output": {
+        "path": "reproduction/assets/imagegen/gas_water_environment_v2.png",
+        "sha256": "71dd282a20cc4b1c7b980a5db8b4f5d49eaa2d73f0c9ec0b8c0541158e64276a"
+      }
+    },
+    {
+      "input": {
+        "path": "reproduction/assets/imagegen/gas_water_environment_v2.png",
+        "sha256": "71dd282a20cc4b1c7b980a5db8b4f5d49eaa2d73f0c9ec0b8c0541158e64276a"
+      },
+      "prompt": {
+        "path": "reproduction/assets/imagegen/environment_blank_prompt.txt",
+        "sha256": "5c21972476d35770685f2f19136752620854ffbd6c1013de58f6846f36c209e2"
+      },
+      "output": {
+        "path": "reproduction/assets/imagegen/gas_water_environment_blank.png",
+        "sha256": "49fdfa9afa83e908d3eb1503431b77aefb0a389978dbbdb3e95b8a5c95421d87"
+      }
+    }
+  ]
+}

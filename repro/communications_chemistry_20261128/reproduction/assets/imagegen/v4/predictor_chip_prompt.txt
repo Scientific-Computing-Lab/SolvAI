@@ -1,0 +1,5 @@
+Use case: sketch-to-render
+Asset type: small illustrative pictogram for a tabular machine-learning stage in a scientific workflow.
+Input image 1: author-created edit target. Preserve the single chip, the number and placement of the pins, the 3-by-3 blank table-grid motif, and the clear white surround.
+Primary request: restyle the supplied chip into a refined, restrained three-dimensional scientific pictogram, viewed almost straight on with only very slight depth. A soft matte silver body, pale blue-grey blank table cells inset on its face, precise metallic pins and gentle contact shading. Keep the whole object centered and isolated. This is a generic illustration of tabular machine learning, not a circuit design or model architecture.
+Constraints: preserve the reference geometry and nine blank cells; no text, symbols, numbers, letters, logos, neural network, brain, trees, additional objects or arrows. No glow or dramatic lighting. Do not add data values. The caption will be composed locally as editable vector text. White background, subtle scientific editorial style, crisp enough to read as a small icon.

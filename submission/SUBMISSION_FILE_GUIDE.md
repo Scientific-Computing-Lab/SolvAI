@@ -1,5 +1,7 @@
 # Nature Communications submission file guide
 
+> Historical submission documentation. The current Communications Chemistry files, verification status and author decisions are in [the current release guide](../release/communications_chemistry_20261128/README.md).
+
 The repository separates the submission components required by the current
 Nature Communications guidance.
 

@@ -1,0 +1,152 @@
+{
+  "created_date": "2026-11-28",
+  "claims": [
+    {
+      "selector": "ARROW-85",
+      "input_sha256": "777021b7a33f1489aea122488b144ab883154bf3d02fca431b86a231f6066461",
+      "status": "original confirmatory; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "A_structure_only",
+        "full": "F_full_solvai"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 85,
+      "mae_structure": 0.30334846559549733,
+      "mae_full": 0.20223406721910994,
+      "median_ae_structure": 0.15915984347442524,
+      "median_ae_full": 0.1168803902116462,
+      "paired_difference": -0.10111439837638736,
+      "paired_bootstrap_95": [
+        -0.2145214598882145,
+        -0.019827507971262294
+      ],
+      "improved_count": 53
+    },
+    {
+      "selector": "External-220",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "original prospective Tier-A cohort; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 220,
+      "mae_structure": 1.531647178872018,
+      "mae_full": 1.152554228782572,
+      "median_ae_structure": 0.9618237741272395,
+      "median_ae_full": 0.8450757326262157,
+      "paired_difference": -0.37909295008944593,
+      "paired_bootstrap_95": [
+        -0.5182185647483465,
+        -0.24835328407503623
+      ],
+      "improved_count": 134
+    },
+    {
+      "selector": "Strict-97",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "original prospective Tier-A cohort; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 97,
+      "mae_structure": 2.1383039557875114,
+      "mae_full": 1.5355951977058884,
+      "median_ae_structure": 1.1023677121042232,
+      "median_ae_full": 1.243918559909646,
+      "paired_difference": -0.6027087580816224,
+      "paired_bootstrap_95": [
+        -0.8628279572404074,
+        -0.3595359574290415
+      ],
+      "improved_count": 57
+    },
+    {
+      "selector": "External-220/similarity<0.30",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "retrospective subgroup of previous external evaluation; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 35,
+      "mae_structure": 4.026956147934178,
+      "mae_full": 2.5007714802995977,
+      "median_ae_structure": 3.0666377872260826,
+      "median_ae_full": 2.122022378544874,
+      "paired_difference": -1.5261846676345803,
+      "paired_bootstrap_95": [
+        -2.1155924093179386,
+        -0.9399104516304444
+      ],
+      "improved_count": 28
+    },
+    {
+      "selector": "Strict-97 AND similarity<0.30",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "original prospective Tier-A cohort; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 24,
+      "mae_structure": 4.950813479227352,
+      "mae_full": 2.8980637098269972,
+      "median_ae_structure": 4.233527658640554,
+      "median_ae_full": 2.472191463626574,
+      "paired_difference": -2.052749769400354,
+      "paired_bootstrap_95": [
+        -2.65577475422362,
+        -1.4444958485068529
+      ],
+      "improved_count": 22
+    },
+    {
+      "selector": "External-220/similarity<0.30/SMILES-F",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "retrospective subgroup of previous external evaluation; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 26,
+      "mae_structure": 4.920805163904906,
+      "mae_full": 2.96715024198115,
+      "median_ae_structure": 4.7717541199550295,
+      "median_ae_full": 2.914024845935015,
+      "paired_difference": -1.9536549219237562,
+      "paired_bootstrap_95": [
+        -2.6261171266252483,
+        -1.2574366404814923
+      ],
+      "improved_count": 22
+    },
+    {
+      "selector": "External-220/similarity<0.30/SMILES-non-F",
+      "input_sha256": "d91fc02bac1b8c7a6bde9eda42244132dbcec7da94c87952416ae8855ab46064",
+      "status": "retrospective subgroup of previous external evaluation; arithmetic reproduced from frozen predictions",
+      "models": {
+        "structure": "structure_only_prediction",
+        "full": "solvai_prediction"
+      },
+      "metric": "mean(abs(full-y)-abs(structure-y)); negative favors full; kcal/mol",
+      "n": 9,
+      "mae_structure": 1.4447256573520741,
+      "mae_full": 1.1534550576640032,
+      "median_ae_structure": 0.8835338689062091,
+      "median_ae_full": 0.9908583115137404,
+      "paired_difference": -0.29127059968807084,
+      "paired_bootstrap_95": [
+        -0.9332397134446846,
+        0.3227537833137374
+      ],
+      "improved_count": 6
+    }
+  ]
+}

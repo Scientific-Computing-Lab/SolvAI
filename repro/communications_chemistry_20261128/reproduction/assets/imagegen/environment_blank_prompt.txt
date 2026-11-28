@@ -1,0 +1,3 @@
+Use case: precise-object-edit
+Input image 1 is the edit target, our original conceptual gas and aqueous backdrop artwork.
+Remove all eight three-sphere water glyphs from the right region. Fill the vacated areas with the same uninterrupted pale aqua translucent material and lighting. Keep the two region outlines, footprints, all whitespace, texture, lighting, and the empty left region exactly as shown. The result must contain only the two conceptual environment icons, with no atoms, molecules, bonds, text, arrows, numbers or labels. We will composite scientifically exact, locally rendered molecules over these backgrounds afterward. This edit changes only removal of the water glyphs and their local shadows.

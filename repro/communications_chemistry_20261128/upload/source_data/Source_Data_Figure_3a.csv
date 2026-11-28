@@ -1,0 +1,4 @@
+cohort,n,structure_mae,full_mae,status
+ARROW-85,85,0.30334846559549733,0.20223406721910994,original confirmatory; arithmetic reproduced from frozen predictions
+External-220,220,1.531647178872018,1.152554228782572,original prospective Tier-A cohort; arithmetic reproduced from frozen predictions
+Strict-97,97,2.1383039557875114,1.5355951977058884,original prospective Tier-A cohort; arithmetic reproduced from frozen predictions

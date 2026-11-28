@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use SolvAI, please cite the accompanying manuscript."
-title: "A reusable solvent-response framework for molecular hydration prediction"
+title: "Transferred solvent information for hydration prediction of fluorinated solutes"
 type: software
 version: 1.0.0
 date-released: 2026-08-28

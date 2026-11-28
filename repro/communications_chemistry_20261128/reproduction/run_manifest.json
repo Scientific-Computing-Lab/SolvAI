@@ -1,0 +1,96 @@
+{
+  "created": "2026-11-28",
+  "compute_host": "Stanford Clark",
+  "source_commit": "055a5f104dfe692d1c6194dc4c869f2db70ac0f2",
+  "private_protocol_commits": [
+    "500684e",
+    "3669eb0",
+    "cf3bcda"
+  ],
+  "all_jobs": [
+    {
+      "name": "frozen_verify",
+      "entrypoint": "frozen verification",
+      "pid": 2535885,
+      "finished_at": "2026-11-28T12:18:57Z",
+      "exit_code": 0,
+      "durable_log": "frozen_verify.log"
+    },
+    {
+      "name": "predictions",
+      "entrypoint": "predict_locked_flexisol.py",
+      "pid": 2551511,
+      "finished_at": "2026-11-28T12:29:18Z",
+      "exit_code": 0,
+      "durable_log": "predictions.log"
+    },
+    {
+      "name": "jazzy",
+      "entrypoint": "predict_jazzy.py",
+      "pid": 2551512,
+      "finished_at": "2026-11-28T12:29:03Z",
+      "exit_code": 0,
+      "durable_log": "jazzy.log"
+    },
+    {
+      "name": "controls",
+      "entrypoint": "run_external_controls.py",
+      "pid": 2556986,
+      "finished_at": "2026-11-28T12:35:00Z",
+      "exit_code": 0,
+      "durable_log": "controls.log"
+    },
+    {
+      "name": "size",
+      "entrypoint": "run_size_controls.py initial diagnostic",
+      "pid": 2562322,
+      "finished_at": "2026-11-28T12:36:57Z",
+      "exit_code": 0,
+      "durable_log": "size.log"
+    },
+    {
+      "name": "size2",
+      "entrypoint": "run_size_controls.py corrected log transforms",
+      "pid": 2567611,
+      "finished_at": "2026-11-28T12:41:06Z",
+      "exit_code": 0,
+      "durable_log": "size2.log"
+    },
+    {
+      "name": "learning",
+      "entrypoint": "run_learning_curve.py",
+      "pid": 2569436,
+      "finished_at": "2026-11-28T12:42:47Z",
+      "exit_code": 0,
+      "durable_log": "learning.log"
+    },
+    {
+      "name": "chemistry",
+      "entrypoint": "audit_historical_chemistry.py",
+      "pid": 2564845,
+      "finished_at": "2026-11-28T12:38:28Z",
+      "exit_code": 0,
+      "durable_log": "chemistry.log"
+    }
+  ],
+  "prescore_hashes": {
+    "candidate_structures": "bcaf4d1eefb555eaf800b90e349bfc8e03f31055d62d7f89b57fd7834dc4dca2",
+    "solvai_prediction": "8d1a21e4f79f9be0451345e3b0e458b73df460da123ec8330145597038dc66fa",
+    "jazzy_prediction": "1e6098e3df359ad051ff06e903bfe8704927637a95978a452d1858d8448f6143",
+    "matched_control_prediction": "bf5563c6e955e2d1a31d87cde96535e784269ee4b50d70045e1c5242c58d6d77",
+    "learning_curve_prediction": "e7ce831b905c3da1e201689b1df8370d2b04c87ff59b4df50de9890ab4ef0ab5",
+    "size_controls_rows": "57f895d3f6a0f335dd028463828b1ddcd7c6645776543d69f26e041934cd17c7"
+  },
+  "seed_record": {
+    "endpoint_ensemble": [
+      11,
+      29,
+      47
+    ],
+    "locked_bootstrap": 20261128,
+    "bootstrap_draws": 100000,
+    "learning_curve": "five nested repeats; see learning_curve_subsets.json"
+  },
+  "note": "Command templates are in runbook.sh. Exact stdout/stderr logs and exit markers remain at the private Clark run root; private paths and credentials are omitted.",
+  "remote_run_root": "set by SOLVAI_RUN_ROOT in the authorized Clark workspace"
+}

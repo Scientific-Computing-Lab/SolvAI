@@ -81,3 +81,7 @@ figures/source/figma/
 /results/journal_20261002/molecules.csv
 /results/journal_20261002/features.npz
 /results/journal_20261002/*.npy
+
+# Rebuilt current-publication previews and derived ledgers.
+/repro/communications_chemistry_20261128/reproduction/figures/
+/repro/communications_chemistry_20261128/reproduction/source_data/

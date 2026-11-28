@@ -1,104 +1,72 @@
 # SolvAI
 
-<p align="center">
-  <img src="assets/readme/solvai-hero.svg" alt="Conceptual SolvAI overview: six existing solvent-data sources become 15 structure-predicted response descriptors that can be reused by different hydration endpoints." width="100%">
-</p>
+SolvAI transfers information from six solvent datasets into 15 predicted descriptors, then combines them with molecular structural features to predict hydration free energy. The released predictor starts from a SMILES string and performs no new solvent simulation for the query.
 
-<p align="center">
-  <a href="paper/main.pdf">Read the manuscript and supplement</a> ·
-  <a href="#the-results">Explore the results</a> ·
-  <a href="#quick-start">Run a prediction</a> ·
-  <a href="repro/QUICK_REPRODUCTION.md">Reproduce the paper</a>
-</p>
+The current manuscript is **Transferred solvent information for hydration prediction of fluorinated solutes**, prepared for Communications Chemistry and independently audited on 28 November 2026.
 
-SolvAI turns **existing physical and empirical solvent data** into 15 molecular response descriptors predicted from structure. The descriptors can be combined with different endpoint models to predict hydration free energy. After training, a query starts with a SMILES string; the released predictor performs **no new solvent simulation**.
+[Read the manuscript](paper/communications_chemistry_revision/main.pdf) · [Supplementary Information](paper/communications_chemistry_revision/supplementary_information.pdf) · [Figures with captions](paper/communications_chemistry_revision/figure_proofs.pdf) · [Submission packages](release/communications_chemistry_20261128/README.md)
 
-The research question is not whether one model can imitate a particular simulation. It is whether solvent-response information can be learned once, reused across molecules, and remain useful when the hydration predictor changes.
+## Findings and scope
 
-## The results
+In a locked evaluation of nine neutral PFAS measured in pure water, adding the predicted solvent descriptors reduces mean absolute error from 3.311 to 1.470 kcal mol⁻¹ relative to the matched structure-only learner; eight of nine predictions improve. All nine measurements come from one study. Matched refits using ten computed descriptors or one CombiSolv-derived descriptor have lower point errors (1.219 and 1.208); their paired contrasts do not establish superiority over the full model. Four independently traced Henry-law measurements form a separate secondary cohort.
 
-The same 15 frozen response predictions were tested across tree ensembles, neural networks, message-passing graphs, pretrained molecular encoders, TabM and TabPFN-3.5. The lowest *absolute* MAE and the strongest *benefit from adding responses* are different questions. Seven of nine fixed endpoint configurations show a response-associated reduction on External-220 and its nested Strict-97 subset.
-
-| Endpoint with responses | ARROW-85 | External-220 | Strict-97 | Size holdout |
-|:--|--:|--:|--:|--:|
-| ExtraTrees | 0.202 | 1.153 | 1.536 | 1.772 |
-| Residual MLP | 0.340 | 1.428 | 2.016 | 1.813 |
-| Dual branch | 0.288 | 1.234 | 1.616 | 1.560 |
-| Ridge + neural residual | 0.336 | 1.172 | **1.429** | 1.391 |
-| Message passing | 0.288 | 1.168 | 1.505 | 1.729 |
-| MoLFormer + neural head | 0.273 | **1.111** | 1.450 | 1.609 |
-| TabM | 0.291 | 1.132 | 1.454 | 1.389 |
-| TabPFN-3.5 | **0.199** | 1.134 | 1.493 | **1.318** |
-| MoLFormer + ExtraTrees | 0.234 | 1.174 | 1.564 | Not evaluated |
-
-All entries include responses and are MAE in kcal mol⁻¹. Bold marks the lowest displayed point estimate per column, **not a statistically established winner**. The size column is a separate exploratory refit on 1,160 training and 205 held-out molecules; fixed source surrogates and model-specific input recipes limit what can be attributed to endpoint architecture alone. Full no-response comparisons and intervals are in [the paper](paper/main.pdf), [Supplementary Data 6](results/endpoint_models_20261006/) and the [endpoint reproduction guide](repro/endpoint_models/README.md).
-
-The experiments also reveal a source-composition trade-off: all 15 descriptors are better on ARROW-85, while a fixed ten-descriptor subset derived from computed sources has lower error externally. There is no universally preferred endpoint or source mixture in these data.
-
-### Matched response controls
-
-In the ExtraTrees implementation, adding the 15 predicted responses changes only the response feature block; labels, folds, structural features, weights and model seeds remain fixed.
-
-| Evaluation | Structure only | + Responses | Molecules |
+| Evaluation | Structure only | Full 15 descriptors | Molecules |
 |:--|--:|--:|--:|
-| ARROW-85, out of fold | 0.303 | **0.202** | 85 |
-| External-220, endpoint-disjoint | 1.532 | **1.153** | 220 |
-| Strict-97, also response-source-disjoint | 2.138 | **1.536** | 97 |
+| Locked pure-water PFAS | 3.311 | 1.470 | 9 |
+| Separate Henry measurements | 0.875 | 0.807 | 4 |
+| Historical ARROW, out of fold | 0.303 | 0.202 | 85 |
+| Historical external, absent from hydration fitting | 1.532 | 1.153 | 220 |
+| Nested subset also absent from six supervised source tables | 2.138 | 1.536 | 97 |
 
-Values are MAE in kcal mol⁻¹. The strict 97 are a subset of the external 220, not a separate fit. The published ARROW/PIMD8 value is 0.205 on the same 85 molecules: an **accuracy reference**, not a SolvAI training target or evidence of physical equivalence. Shuffling molecule-to-response assignments removes the matched ARROW gain. These alignment and chemical-separation controls were run for ExtraTrees; the broader endpoint study uses its own matched response/no-response comparisons.
+Values are MAE in kcal mol⁻¹. Historical cohorts were previously examined and provide descriptive context. The strict 97 are nested within the external 220; their median error increases from 1.102 to 1.244 despite the lower mean error. Historical gains concentrate in a few chemical series. Label-count controls hold source supervision fixed; the size diagnostic reuses an earlier holdout and does not guarantee source-disjoint evaluation for its 192 public molecules. The paper retains these limits and the simpler-source controls.
 
-<details>
-<summary><strong>See the paper's full workflow figure</strong></summary>
-<br>
-<img src="paper/figures/journal/F1_overview.svg" alt="Figure 1: repeated solvent calculation versus learning six source-to-response mappings once and predicting hydration from SMILES." width="100%">
-</details>
+The current evidence supports transferred solvent information for the tested fluorinated solutes. It does not establish that six sources are necessary or that transfer holds across chemical families. Earlier endpoint-architecture comparisons remain in [their reproduction archive](repro/endpoint_models/README.md); they are not the basis for a cross-architecture claim in the current manuscript.
 
 ## Quick start
 
-Requires Python 3.11, [uv](https://docs.astral.sh/uv/) and [Git LFS](https://git-lfs.com/). The released SMILES-only command uses the packaged **ExtraTrees endpoint**; the other endpoint families are research comparisons, not interchangeable public CLI checkpoints. On a fresh clone, pull the LFS model files before predicting.
+Requires Python 3.11, [uv](https://docs.astral.sh/uv/) and [Git LFS](https://git-lfs.com/). The public SMILES-only command uses the packaged ExtraTrees endpoint. Pull its existing LFS model files before predicting.
 
 ```bash
 git lfs install
 git clone https://github.com/Scientific-Computing-Lab/SolvAI.git
 cd SolvAI
+git switch revision/editorial-audit-2026-11-28
 git lfs pull
 make setup
 uv run solvai predict 'CCO'
 ```
 
-The command prints the input SMILES, predicted hydration free energy and seed-ensemble spread, in kcal mol⁻¹. From Python:
-
 ```python
 from solv_ai import predict_smiles
-
 predictions, spread = predict_smiles(["CCO", "c1ccccc1"])
 ```
 
-The spread is **not** a calibrated per-molecule uncertainty estimate. On the release CPU host, the warm single-query median was 15.29 s; a batch of 32 took 15.82 s (0.494 s per molecule). These are measurements of the packaged ExtraTrees stack, not a same-hardware comparison with PIMD or the alternative endpoints. See the [model card](models/final/MODEL_CARD.md) for the inference boundary.
+Predictions and seed-ensemble spread are in kcal mol⁻¹. The spread is not a calibrated prediction interval. The scope remains supported neutral molecules near room temperature; see the [model card](models/final/MODEL_CARD.md).
 
-## Reproduce and inspect
+## Build and verify the current paper
 
-The [combined manuscript](paper/main.pdf) contains the main text, references and Supplementary Information in one continuously numbered PDF. Its figures are editable SVG/PDF assets; the Figure 1 illustrations are explicitly non-evidential. With a LaTeX installation, rebuild the reading copy using:
+With Python 3 and a LaTeX installation providing `latexmk`:
 
 ```bash
-make journal-paper
+make commschem-paper
+make commschem-verify
+python3 scripts/verify_release_manifest.py
 ```
 
-The frozen-artifact route reproduces the original confirmatory metrics and displays without new physical calculations; the extended architecture study has separate scripts, results and licensed dependencies. Start with the [quick reproduction guide](repro/QUICK_REPRODUCTION.md), then the [full protocol](repro/FULL_REPRODUCTION.md), [endpoint-study guide](repro/endpoint_models/README.md) and [data provenance](repro/DATA_PROVENANCE.md). The [confirmatory freeze](release/CONFIRMATORY_FREEZE.md) and [external-cohort freeze](release/TIER_A_EXTERNAL_VALIDATION_FREEZE.md) record their respective evaluation boundaries.
+`commschem-paper` builds the illustrated reading copy, separate SI, five captioned figure proofs, journal-order manuscript and draft letters from committed sources into `build/communications_chemistry/`. The deposited, hash-verified PDFs remain unchanged. `commschem-verify` checks both delivered archives, their manifests, source/data agreement and the main numerical summaries without model training. The [current reproduction guide](repro/communications_chemistry_20261128/README.md) documents figure rebuilding and the deposited experiment scripts.
 
-| Find | Location |
+| Material | Location |
 |:--|:--|
-| Unified manuscript, source and vector figures | [`paper/`](paper/README.md) |
-| Supplementary Data 1–5 | [`paper/supplementary_data/`](paper/supplementary_data/README.md) |
-| Endpoint comparison and size diagnostics | [`results/endpoint_models_20261006/`](results/endpoint_models_20261006/) |
-| Public inference code and model card | [`solv_ai/`](solv_ai/) · [`models/final/`](models/final/MODEL_CARD.md) |
-| Confirmatory predictions and audits | [`results/confirmatory/`](results/confirmatory/) · [`audits/confirmatory/`](audits/confirmatory/) |
-| Reproduction instructions and source manifests | [`repro/`](repro/QUICK_REPRODUCTION.md) |
+| Current manuscript, SI, editable figures and letters | [paper/communications_chemistry_revision/](paper/communications_chemistry_revision/README.md) |
+| Complete hybrid and deterministic submission candidates | [release/communications_chemistry_20261128/](release/communications_chemistry_20261128/README.md) |
+| Current code, figure assets, 15 Source Data and 5 Supplementary Data CSVs | [repro/communications_chemistry_20261128/](repro/communications_chemistry_20261128/README.md) |
+| Editorial measurements and verification record | [reports/communications_chemistry_20261128/](reports/communications_chemistry_20261128/README.md) |
+| Earlier manuscript and analysis history | [paper/README.md](paper/README.md) · [original reproduction guide](repro/QUICK_REPRODUCTION.md) |
 
-## Scope and limits
-
-The validated application is hydration free energy for neutral small molecules near room temperature. The architecture search reused already examined evaluation sets and is retrospective. The size holdout is exploratory and does not exclude its molecules from every upstream source dataset. The peptide series have no experimental reference values: a less saturated curve is **not** proof of physically accurate extrapolation or extensivity. Original pretraining membership of external molecular encoders was not audited, and native TabPFN predictive intervals under-cover the external observations. SolvAI does not yet provide conformer-resolved energies, forces, other solvents, temperatures, ions or biomacromolecular validation.
+The current package is prepared for author review and has not been submitted. Two pre-existing SI rounding discrepancies remain recorded for author approval under the numerical-preservation requirement. The hybrid illustration's journal-policy classification also requires a decision; a complete deterministic alternative is supplied. See the [release notes](release/communications_chemistry_20261128/README.md).
 
 ## Citation and license
 
-Gal Oren, Boris Fain and Michael Levitt. *A reusable solvent-response framework for molecular hydration prediction.* Manuscript and citation metadata are in [`paper/main.pdf`](paper/main.pdf) and [`CITATION.cff`](CITATION.cff). The code is [MIT licensed](LICENSE); third-party data and model weights retain the terms listed in [data provenance](repro/DATA_PROVENANCE.md). TabPFN weights require the provider's license, and fitted contexts containing training labels are not redistributed.
+Gal Oren, Boris Fain and Michael Levitt. *Transferred solvent information for hydration prediction of fluorinated solutes.* Current manuscript and software citation metadata: [paper](paper/communications_chemistry_revision/main.pdf), [CITATION.cff](CITATION.cff).
+
+The code is [MIT licensed](LICENSE). Third-party data, fonts and model weights retain their original terms; see [data provenance](repro/DATA_PROVENANCE.md) and the current reproduction guide. Bulk third-party source tables and licensed fitted contexts are not redistributed.
