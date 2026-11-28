@@ -1,6 +1,6 @@
 # Current Communications Chemistry manuscript
 
-**Learning hydration free energies of fluorinated solutes from limited experimental data** — Gal Oren, Boris Fain and Michael Levitt. Based on editorial source revision `22df6e869632beb0338270977f283525711c33b6`, with author-approved SI rounding corrections and consistent hydration-model terminology.
+**Learning hydration free energies of fluorinated solutes from limited experimental data** — Gal Oren, Boris Fain and Michael Levitt. Based on editorial source revision `f4de96ea2fe405790e5393efdb73b9dab1786fa2`, with author-approved SI rounding corrections and consistent hydration-model terminology.
 
 | Build root | Output | Purpose |
 |---|---|---|

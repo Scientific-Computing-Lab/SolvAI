@@ -155,6 +155,6 @@
       "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
     }
   ],
-  "source_base_commit": "22df6e869632beb0338270977f283525711c33b6",
+  "source_base_commit": "f4de96ea2fe405790e5393efdb73b9dab1786fa2",
   "source_patch": "SI S2 Kc 76.9 to 76.8; SI S7 MAE 1.004 to 1.005; author approved 28 November 2026. Standardized remaining hydration-model terminology."
 }
