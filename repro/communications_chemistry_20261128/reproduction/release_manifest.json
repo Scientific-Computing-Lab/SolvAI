@@ -1,34 +1,23 @@
 {
   "date": "2026-11-28",
-  "source_commit": "22df6e869632beb0338270977f283525711c33b6",
   "original_commit": "ae0d5182640e4145fa509a11aaee2652dffe81d4",
-  "status": "author review; two original rounding decisions pending; not submitted",
+  "status": "Scientific release; author-approved rounding corrections; private correspondence excluded; not submitted",
   "artwork_variant": "hybrid",
   "files": [
     {
       "path": "upload/01_manuscript.pdf",
-      "bytes": 228556,
-      "sha256": "e6b027cb92f6af3af0306f7300c4d9833f444123f276e15a1e6ca3562e7d73ed"
+      "bytes": 228569,
+      "sha256": "c4e1d6d08b4313dd902694ea9ed38ef05a65c6ec08fbb624501223797cee0b3f"
     },
     {
       "path": "upload/01_manuscript_source.zip",
-      "bytes": 1152392,
-      "sha256": "d1813bfce878f2634ebb0bb76a9d8a093bc36b042eef98e4bc0b195ca48b9084"
+      "bytes": 1152398,
+      "sha256": "42646ec26825aceb4a9538c06450b7356ff3c311e110c5c9554ec5fdec049eb0"
     },
     {
       "path": "upload/02_supplementary_information.pdf",
-      "bytes": 290166,
-      "sha256": "a6ae1b54c29d620e7d3cb3101e49afc4767dfa437a0538dc545b29c0ee5c4bca"
-    },
-    {
-      "path": "upload/03_transfer_cover_letter.pdf",
-      "bytes": 51893,
-      "sha256": "357a642cf0162e8caf1d0875fbab3f390adbc30b7fc0cacd353889fa7ca1e783"
-    },
-    {
-      "path": "upload/04_point_by_point_response.pdf",
-      "bytes": 141583,
-      "sha256": "d4dd139264066e20ef2547d07bbb812073d03c689aec0066780e2c3c44b6a638"
+      "bytes": 290265,
+      "sha256": "f3295a56e521e6e06ed538a4dde5d128862bbb438dceeba514323fcef1bdc795"
     },
     {
       "path": "upload/figures/Figure_1_overview.pdf",
@@ -165,5 +154,7 @@
       "bytes": 1488,
       "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
     }
-  ]
+  ],
+  "source_base_commit": "22df6e869632beb0338270977f283525711c33b6",
+  "source_patch": "SI S2 Kc 76.9 to 76.8; SI S7 MAE 1.004 to 1.005; author approved 28 November 2026. Standardized remaining hydration-model terminology."
 }

@@ -37,7 +37,8 @@ def main() -> None:
         with ZipFile(path) as package:
             check(package.testzip() is None, f'{mode}: bad archive CRC')
             manifest = json.loads(package.read('release_manifest.json'))
-            check(len(manifest['upload_files']) == 33, f'{mode}: unexpected upload count')
+            check(len(manifest['upload_files']) == 31, f'{mode}: unexpected scientific-file count')
+            check(not any(re.search(r'cover_letter|reviewer_response|point_by_point|referee_report', n, re.I) for n in package.namelist()), f'{mode}: private correspondence in public archive')
             for record in manifest['upload_files']:
                 data = package.read(record['path'])
                 check(len(data) == record['bytes'] and sha(data) == record['sha256'], f'{mode}: manifest mismatch: {record["path"]}')
@@ -68,10 +69,11 @@ def main() -> None:
                         check(software.read(name) == (REPRO / name).read_bytes(), f'{mode}: unpacked software mismatch: {name}')
                 else:
                     check(not any('/imagegen/' in name for name in software.namelist()), 'deterministic: unexpected generated-asset directory')
-            for name, upload in [('cover_letter.pdf', '03_transfer_cover_letter.pdf'), ('reviewer_response.pdf', '04_point_by_point_response.pdf')]:
-                check(package.read('upload/' + upload) == (PAPER / 'letters' / name).read_bytes(), f'{mode}: letter mismatch: {name}')
-        print(f'{mode}: 33 upload files, 20 CSVs, source/legend agreement and archive hashes PASS')
-    print('Current Communications Chemistry release PASS; author-review decisions remain in release notes.')
+        print(f'{mode}: 31 scientific files, 20 CSVs, source/legend agreement, privacy boundary and archive hashes PASS')
+    check(not (PAPER / 'letters').exists(), 'Private correspondence must remain outside the public paper directory')
+    si = (PAPER / 'supplementary_information.tex').read_text()
+    check('1.106/1.005' in si and r'K_c\simeq76.8' in si, 'Approved SI rounding corrections are missing')
+    print('Current Communications Chemistry scientific release PASS; private submission correspondence is stored locally.')
 
 
 if __name__ == '__main__':

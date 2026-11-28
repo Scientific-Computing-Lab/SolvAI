@@ -77,6 +77,10 @@ figures/source/figma/
 /scripts/security_scan.py
 /submission/
 
+# Editorial correspondence and private author working notes stay local.
+/paper/communications_chemistry_revision/letters/
+/private_correspondence/
+
 # Reconstructable local training inputs; do not redistribute third-party label tables.
 /results/journal_20261002/molecules.csv
 /results/journal_20261002/features.npz

@@ -38,8 +38,6 @@ commschem-paper:
 	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=$(CURDIR)/build/communications_chemistry -cd paper/communications_chemistry_revision/supplementary_information.tex
 	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=$(CURDIR)/build/communications_chemistry -cd paper/communications_chemistry_revision/figure_proofs.tex
 	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=$(CURDIR)/build/communications_chemistry -cd paper/communications_chemistry_revision/manuscript_submission.tex
-	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=$(CURDIR)/build/communications_chemistry -cd paper/communications_chemistry_revision/letters/cover_letter.tex
-	latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=$(CURDIR)/build/communications_chemistry -cd paper/communications_chemistry_revision/letters/reviewer_response.tex
 
 commschem-verify:
 	python3 scripts/verify_commschem_release.py

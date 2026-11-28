@@ -53,17 +53,17 @@ make commschem-verify
 python3 scripts/verify_release_manifest.py
 ```
 
-`commschem-paper` builds the illustrated reading copy, separate SI, five captioned figure proofs, journal-order manuscript and draft letters from committed sources into `build/communications_chemistry/`. The deposited, hash-verified PDFs remain unchanged. `commschem-verify` checks both delivered archives, their manifests, source/data agreement and the main numerical summaries without model training. The [current reproduction guide](repro/communications_chemistry_20261128/README.md) documents figure rebuilding and the deposited experiment scripts.
+`commschem-paper` builds the illustrated reading copy, separate SI, five captioned figure proofs, journal-order manuscript from committed sources into `build/communications_chemistry/`. The deposited, hash-verified PDFs remain unchanged. `commschem-verify` checks both delivered archives, their manifests, source/data agreement and the main numerical summaries without model training. The [current reproduction guide](repro/communications_chemistry_20261128/README.md) documents figure rebuilding and the deposited experiment scripts.
 
 | Material | Location |
 |:--|:--|
-| Current manuscript, SI, editable figures and letters | [paper/communications_chemistry_revision/](paper/communications_chemistry_revision/README.md) |
-| Complete hybrid and deterministic submission candidates | [release/communications_chemistry_20261128/](release/communications_chemistry_20261128/README.md) |
+| Current manuscript, SI and editable figures | [paper/communications_chemistry_revision/](paper/communications_chemistry_revision/README.md) |
+| Public scientific archives for both artwork variants | [release/communications_chemistry_20261128/](release/communications_chemistry_20261128/README.md) |
 | Current code, figure assets, 15 Source Data and 5 Supplementary Data CSVs | [repro/communications_chemistry_20261128/](repro/communications_chemistry_20261128/README.md) |
-| Editorial measurements and verification record | [reports/communications_chemistry_20261128/](reports/communications_chemistry_20261128/README.md) |
+| Scientific package verification record | [reports/communications_chemistry_20261128/](reports/communications_chemistry_20261128/README.md) |
 | Earlier manuscript and analysis history | [paper/README.md](paper/README.md) · [original reproduction guide](repro/QUICK_REPRODUCTION.md) |
 
-The current package is prepared for author review and has not been submitted. Two pre-existing SI rounding discrepancies remain recorded for author approval under the numerical-preservation requirement. The hybrid illustration's journal-policy classification also requires a decision; a complete deterministic alternative is supplied. See the [release notes](release/communications_chemistry_20261128/README.md).
+The Communications Chemistry package has not been submitted. The author approved two SI rounding corrections, now applied. The deterministic artwork version is selected for submission; the hybrid version remains a development alternative. Private cover letters, referee reports, responses and editorial working notes are excluded from the current public release. See the [release notes](release/communications_chemistry_20261128/README.md).
 
 ## Citation and license
 
