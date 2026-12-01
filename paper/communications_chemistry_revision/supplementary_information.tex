@@ -6,7 +6,7 @@
 \renewcommand{\figurename}{Supplementary Figure}
 \renewcommand{\tablename}{Supplementary Table}
 \captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=7pt}
-\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\makeatletter\setlength{\@fptop}{0pt}\let\tableinput\@@input\makeatother
 \setlength{\tabcolsep}{4pt}
 \setlength{\emergencystretch}{3em}
 \renewcommand{\arraystretch}{1.16}
@@ -117,7 +117,8 @@ Canonical isomeric SMILES (simplified molecular-input line-entry system) strings
 \setlength{\tabcolsep}{3.2pt}
 \begin{tabular}{@{}rlcrrrrrr@{}}\toprule
 ID & Molecule & Source & $y$ & Struct. & Full 15 & Comp. 10 & Combi & Jazzy\\\midrule
-\input{tables/new13.tex}\bottomrule
+\tableinput tables/new13.tex
+\bottomrule
 \end{tabular}\end{table}
 
 The labels come from partition measurements and the state conversion in S2, not from new experiments in this work. Source E contributes all nine primary molecules; C contributes three sesquiterpenes and J one organochlorine. This provenance limits independent study replication even though each row is a distinct molecule.\cite{endo2023,copo2015,jantunen2006}
