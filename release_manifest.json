@@ -1046,8 +1046,8 @@
       "sha256": "0a6f060797c608f873c6a47b91d442b5d14a079835855ed64b2cfdb19735f6dc"
     },
     "reports/communications_chemistry_20261128/archive_verification.json": {
-      "bytes": 500,
-      "sha256": "0eaaf04f00ac976a6d2c04dea9da2f4c6f4158bc01400d21f3b66514f9484cba"
+      "bytes": 670,
+      "sha256": "e0357eeb4bb6d7a71a37e0bfb03e3f8747c9477470809c8f8082591e4cd2935a"
     },
     "reports/communications_chemistry_20261128/scientific_revision_validation_20261201.json": {
       "bytes": 8083,
