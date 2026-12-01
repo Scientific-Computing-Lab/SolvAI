@@ -8,11 +8,11 @@ The current manuscript is **Learning hydration free energies of fluorinated solu
 
 ## Findings and scope
 
-In a locked evaluation of nine neutral PFAS measured in pure water, adding the predicted solvent descriptors reduces mean absolute error from 3.311 to 1.470 kcal mol⁻¹ relative to the matched structure-only learner; eight of nine predictions improve. All nine measurements come from one study. Matched refits using ten computed descriptors or one CombiSolv-derived descriptor have lower point errors (1.219 and 1.208); their paired contrasts do not establish superiority over the full model. Four independently traced Henry-law measurements form a separate secondary cohort.
+In a locked-cohort evaluation with two postreview molecular-input corrections of nine neutral PFAS measured in pure water, adding the predicted solvent descriptors reduces mean absolute error from 3.300 to 1.436 kcal mol⁻¹ relative to the matched structure-only learner; eight of nine predictions improve. All nine measurements come from one study. Matched refits using ten computed descriptors or one CombiSolv-derived descriptor have lower point errors (1.163 and 1.185); their paired contrasts do not establish superiority over the full model. Published direct COSMOtherm predictions have lower MAE (0.584) on the identical nine molecules. Four independently traced Henry-law measurements form a separate secondary cohort. The 1 December source audit and fixed-recipe reruns are documented in the current SI and reproduction package.
 
 | Evaluation | Structure only | Full 15 descriptors | Molecules |
 |:--|--:|--:|--:|
-| Locked pure-water PFAS | 3.311 | 1.470 | 9 |
+| Corrected pure-water PFAS | 3.300 | 1.436 | 9 |
 | Separate Henry measurements | 0.875 | 0.807 | 4 |
 | Historical ARROW, out of fold | 0.303 | 0.202 | 85 |
 | Historical external, absent from hydration fitting | 1.532 | 1.153 | 220 |

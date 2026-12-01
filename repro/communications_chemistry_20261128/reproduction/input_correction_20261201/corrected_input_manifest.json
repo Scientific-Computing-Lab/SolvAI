@@ -1,0 +1,53 @@
+{
+  "corrections": [
+    {
+      "row": 139,
+      "old": {
+        "flexisol_row": "139",
+        "name": "4-2ftma",
+        "smiles": "CCC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
+        "source_ref": "10.1021/acs.est.3c02545",
+        "full_inchi_key": "ICQXGQLGFJJBOM-UHFFFAOYSA-N",
+        "canonical_tautomer_key": "ICQXGQLGFJJBOM",
+        "has_sulfonamide_NH": "False",
+        "has_carboxylic_acid": "False"
+      },
+      "corrected": {
+        "flexisol_row": "139",
+        "name": "4-2ftma",
+        "smiles": "CC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
+        "source_ref": "10.1021/acs.est.3c02545",
+        "full_inchi_key": "TYNRPOFACABVSI-UHFFFAOYSA-N",
+        "canonical_tautomer_key": "TYNRPOFACABVSI",
+        "has_sulfonamide_NH": "False",
+        "has_carboxylic_acid": "False"
+      }
+    },
+    {
+      "row": 145,
+      "old": {
+        "flexisol_row": "145",
+        "name": "6-2fta",
+        "smiles": "CC=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F",
+        "source_ref": "10.1021/acs.est.3c02545",
+        "full_inchi_key": "LXIWGRHMVXVHHT-UHFFFAOYSA-N",
+        "canonical_tautomer_key": "LXIWGRHMVXVHHT",
+        "has_sulfonamide_NH": "False",
+        "has_carboxylic_acid": "False"
+      },
+      "corrected": {
+        "flexisol_row": "145",
+        "name": "6-2fta",
+        "smiles": "C=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F",
+        "source_ref": "10.1021/acs.est.3c02545",
+        "full_inchi_key": "VPKQPPJQTZJZDB-UHFFFAOYSA-N",
+        "canonical_tautomer_key": "VPKQPPJQTZJZDB",
+        "has_sulfonamide_NH": "False",
+        "has_carboxylic_acid": "False"
+      }
+    }
+  ],
+  "sha256": "b73498443389ba870f7b8ffabb20b2956f8faa4cda6cc03dbfda6adaf867c8c2",
+  "n": 134,
+  "label_blind_prediction_inputs": true
+}

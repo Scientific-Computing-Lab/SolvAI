@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Check split integrity, epoch selection and label-free inference inputs."""
 from __future__ import annotations
+
 import argparse
 import hashlib
 import json
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 

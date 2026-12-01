@@ -23,7 +23,7 @@ def main():
     p=argparse.ArgumentParser()
     for arg in ["predictions","manifest","historical","direct","out"]:p.add_argument("--"+arg,type=Path,required=True)
     a=p.parse_args();manifest=json.loads(a.manifest.read_text());assert manifest["output_sha256"]==sha(a.predictions)
-    history={"EXTERNAL:"+r["candidate_id"]:float(r["experimental_dg_kcal_mol"]) for r in read(a.historical) if r["endpoint_disjoint_eligible"]=="True"}
+    history={"EXTERNAL:"+r["candidate_id"]:float(r.get("experimental_dg_kcal_mol",r.get("y_true"))) for r in read(a.historical) if r.get("endpoint_disjoint_eligible","True")=="True"}
     assert len(history)==220
     direct={"FLEXISOL:"+r["flexisol_row"]:float(r["experimental_kcal_mol"]) for r in read(a.direct)}
     cohorts={"historical_external_220":set(history),"new_direct_pfas_9":{"FLEXISOL:"+str(i) for i in PFAS},"new_direct_henry_4":{"FLEXISOL:"+str(i) for i in HENRY}}

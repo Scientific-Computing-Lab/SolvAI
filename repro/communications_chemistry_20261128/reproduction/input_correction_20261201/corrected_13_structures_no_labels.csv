@@ -1,0 +1,14 @@
+flexisol_row,name,smiles
+137,3-3ftoh,C(CC(C(C(F)(F)F)(F)F)(F)F)CO
+139,4-2ftma,CC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F
+141,4-4ftoh,C(CCO)CC(C(C(C(F)(F)F)(F)F)(F)F)(F)F
+142,5-2sftoh,CC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)O
+143,6-1fti,C(C(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)I
+144,6-1fti-7h,C(C(C(C(C(C(C(F)F)(F)F)(F)F)(F)F)(F)F)(F)F)I
+145,6-2fta,C=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F
+150,etfhxse,FC(F)(C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)S(=O)(=O)N(CCO)CC
+152,mefbse,CN(CCO)S(=O)(=O)C(C(C(C(F)(F)F)(F)F)(F)F)(F)F
+288,alpha-neoclovene,CC1=CCCC2(C13CCC2C(C3)(C)C)C
+374,gamma-neoclovene,CC1C=CCC2(C13CCC2C(C3)(C)C)C
+393,isosativene,CC(C)C1CCC2(C3C1CC(C3)C2=C)C
+462,trans-nonachlor,[C@@H]12[C@@H]([C@H](C([C@H]1Cl)Cl)Cl)[C@]3(C(=C([C@@]2(C3(Cl)Cl)Cl)Cl)Cl)Cl

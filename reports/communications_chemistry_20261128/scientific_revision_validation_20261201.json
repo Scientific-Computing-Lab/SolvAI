@@ -1,0 +1,223 @@
+{
+  "audit_date": "2026-12-01",
+  "scientific_verdict": "pass",
+  "critical_scientific_findings": 0,
+  "model_fitting_performed": false,
+  "private_correspondence_included": false,
+  "checks": {
+    "Endo_source_structures_checked": 21,
+    "Endo_source_numeric_columns_checked": 7,
+    "all_source_values_and_SMILES_exact": true,
+    "primary_molecules": 9,
+    "common_support_exact": true,
+    "missing_comparator_values_preserved": true,
+    "corrected_identities_source_and_earlier_test_disjoint": true,
+    "molecule_and_family_intervals_reproduced": true,
+    "all_learning_summaries_reproduced": true,
+    "correction_chronology_explicit": true,
+    "retrospective_comparator_addition_explicit": true,
+    "scientific_scope_appropriately_limited": true,
+    "merged_table_hash_terminology_resolved": true,
+    "fold_numbering_resolved": true
+  },
+  "primary_metrics": {
+    "cosmotherm_prediction": {
+      "n": 9,
+      "mae": 0.5843589665280073,
+      "rmse": 0.6677764726185875,
+      "median_absolute_error": 0.42794366455274113
+    },
+    "henrywin_bond_prediction": {
+      "n": 9,
+      "mae": 1.3971245810910062,
+      "rmse": 1.844424403032082,
+      "median_absolute_error": 1.2546912325408373
+    },
+    "henrywin_group_prediction": {
+      "n": 7,
+      "mae": 2.3934595142314095,
+      "rmse": 2.522053645718813,
+      "median_absolute_error": 2.2808862210639504
+    },
+    "opera_direct_prediction": {
+      "n": 9,
+      "mae": 2.5500967793211355,
+      "rmse": 2.964420139251723,
+      "median_absolute_error": 2.079180950472456
+    },
+    "opera_kow_koa_prediction": {
+      "n": 9,
+      "mae": 1.2775001846735887,
+      "rmse": 1.6758538802751934,
+      "median_absolute_error": 0.9822318678751412
+    },
+    "lser_ifsqsar_prediction": {
+      "n": 9,
+      "mae": 1.369587325128644,
+      "rmse": 1.6293299422708791,
+      "median_absolute_error": 1.7594626277087495
+    },
+    "structure_only_prediction": {
+      "n": 9,
+      "mae": 3.3004551031168887,
+      "rmse": 3.852844837854804,
+      "median_absolute_error": 3.07705200617
+    },
+    "solvai_prediction": {
+      "n": 9,
+      "mae": 1.435942788752222,
+      "rmse": 1.6836452817743042,
+      "median_absolute_error": 1.15946036861
+    },
+    "computed_ten_prediction": {
+      "n": 9,
+      "mae": 1.1625101411182224,
+      "rmse": 1.4210666374526353,
+      "median_absolute_error": 1.44148171296
+    },
+    "combisolv_only_prediction": {
+      "n": 9,
+      "mae": 1.1848717517644443,
+      "rmse": 1.5655899164430018,
+      "median_absolute_error": 0.92680327381
+    },
+    "jazzy_prediction": {
+      "n": 9,
+      "mae": 6.495023900573613,
+      "rmse": 7.097689195242754,
+      "median_absolute_error": 5.754789674952198
+    }
+  },
+  "primary_full_minus_structure": {
+    "difference_mean": -1.8645123143646662,
+    "bootstrap_95_ci": [
+      -2.9829897246211114,
+      -0.7706000049662224
+    ],
+    "family_bootstrap_95_ci": [
+      -3.546869875974444,
+      -0.615357971535111
+    ],
+    "improved_count": 8,
+    "worsened_count": 1
+  },
+  "conversion_factor_rt_ln10": 1.3642470139673302,
+  "maximum_target_vs_rounded_source_log_conversion_difference": 0.005525489242114823,
+  "unchanged_run_checks": {
+    "predictions/locked_predictions_no_labels.csv": {
+      "original_sha256": "8d1a21e4f79f9be0451345e3b0e458b73df460da123ec8330145597038dc66fa",
+      "corrected_sha256": "d7139f0f6b1dc7206797c6ea113f8f38bd5ab0c8ec6e437d92c97ac2ea8353e2",
+      "original_rows": 134,
+      "corrected_run_rows": 134,
+      "unaffected_rows": 132,
+      "max_abs_difference": 3.814700001214533e-06,
+      "hydration_prediction_max_abs_difference": 0.0,
+      "changed_SMILES_rows": [
+        139,
+        145
+      ]
+    },
+    "control_predictions/matched_controls_no_labels.csv": {
+      "original_sha256": "bf5563c6e955e2d1a31d87cde96535e784269ee4b50d70045e1c5242c58d6d77",
+      "corrected_sha256": "46a69d513b912318cc8a4c07a1cd01bb1eb29eb47481e0a6635dc0ef546b544d",
+      "original_rows": 134,
+      "corrected_run_rows": 134,
+      "unaffected_rows": 132,
+      "max_abs_difference": 0.0,
+      "hydration_prediction_max_abs_difference": 0.0,
+      "changed_SMILES_rows": [
+        139,
+        145
+      ]
+    },
+    "jazzy_predictions/jazzy_predictions_no_labels.csv": {
+      "original_sha256": "1e6098e3df359ad051ff06e903bfe8704927637a95978a452d1858d8448f6143",
+      "corrected_sha256": "bcbbbdef199700e879cf8f5cc5fca129d183312e4508751e414c982291667392",
+      "original_rows": 134,
+      "corrected_run_rows": 13,
+      "unaffected_rows": 11,
+      "max_abs_difference": 0.0,
+      "hydration_prediction_max_abs_difference": 0.0,
+      "changed_SMILES_rows": [
+        139,
+        145
+      ]
+    },
+    "learning_curve/learning_curve_predictions_no_labels.csv": {
+      "original_sha256": "e7ce831b905c3da1e201689b1df8370d2b04c87ff59b4df50de9890ab4ef0ab5",
+      "corrected_sha256": "08d5056a2f7096b5967d181f618a8dd1322451ec97137500379d5430bb89dd6e",
+      "total_prediction_rows": 14868,
+      "corrected_query_ids": [
+        "FLEXISOL:139",
+        "FLEXISOL:145"
+      ],
+      "unaffected_rows": 14784,
+      "max_abs_difference_unaffected": 0.0,
+      "training_subsets_byte_identical": true
+    }
+  },
+  "learning_curve_checks": {
+    "repeat_metric_rows": 126,
+    "summary_rows": 30,
+    "all_deposited_means_and_sample_SDs_match_at_1e_minus_12": true,
+    "all_primary_subset_full_minus_structure_negative": true
+  },
+  "published_ARROW_checks": {
+    "molecules": 85,
+    "source_excel_sha256": "97ded2547a15e8321311cabe2ff863ed22958ce211e35f6b16092cd78c480b0f",
+    "all_three_numeric_columns_max_abs_difference": {
+      "y_true": 0.0,
+      "delta_g_classical_arrow": 0.0,
+      "delta_g_pimd8": 0.0
+    },
+    "published_PIMD8_MAE": 0.20483647058823526,
+    "published_classical_ARROW_MAE": 0.7846482352941176
+  },
+  "provenance_corrections": {
+    "OpenFF": {
+      "raw": 603,
+      "ARROW_excluded": 80,
+      "before_aggregation": 523,
+      "retained_molecules": 520
+    },
+    "GBn2": {
+      "raw": 633,
+      "ARROW_excluded": 80,
+      "before_aggregation": 553,
+      "retained_molecules": 550
+    },
+    "actual_GBn2_repository": "https://github.com/Popov-Lab-UNC/mlimplicitsolvent-RAW",
+    "downloader_output_matches_ingestion_path": true,
+    "downloader_path_status": "resolved"
+  },
+  "remaining_reproducibility_limitations": [
+    {
+      "item": "cached_legacy_hba_metadata",
+      "rows": 21,
+      "status": "unresolved",
+      "scope": "No identity or experimental-label difference; separate endpoint feature cache identity order verified; cause not established."
+    }
+  ],
+  "reviewed_repository_file_sha256": {
+    "paper/communications_chemistry_revision/main.tex": "0f656d9adafc6f8f8d037472177cac367cf7b8866bdde64ebcda488f1824b4c8",
+    "paper/communications_chemistry_revision/supplementary_information.tex": "2b98040cc5174a49524d1372f7fff22379e2c05ea862b8d24667e436df3fe3cc",
+    "repro/communications_chemistry_20261128/reproduction/integrate_corrected_inputs.py": "647c82cbd9ce63c9ce756a9fcdfea37eedadd065ee8cff6e8d539cd8d34b5483",
+    "data/manifests/training_source_manifest.json": "3c1aabad3b7a7e1badfef67ade2d4d0372261e2c165aaec7853069c3514c7af0",
+    "data/manifests/training_source_manifest.csv": "3ae0532e979c571420acaec0eec284867cbde0c8fe0ad9cc5c282d8e3eead2c0",
+    "scripts/download_data.py": "60ed2e99abbc98a6c0c47faa690a8b248f06e3f70b6f96a42b44155a331b0a45"
+  },
+  "primary_source_sha256": {
+    "endo2023_si.pdf": "17f151d97050c025fd4114999d33320f3a531083d1c13e4e051198007b051c75",
+    "arrow2022_data.xlsx": "97ded2547a15e8321311cabe2ff863ed22958ce211e35f6b16092cd78c480b0f",
+    "arrow2022_si.pdf": "7707809fee20617c192756ab512fbecbb5d141e56c86e1ed9d610ab61293c874"
+  },
+  "audit_artifacts": [
+    "audit_corrected_results.py",
+    "source_extraction_21_compound_checks.csv",
+    "matched_nine_source_crosswalk.csv",
+    "independently_recomputed_metrics.json",
+    "independent_unchanged_prediction_verification.json",
+    "independent_learning_curve_repeat_metrics.csv",
+    "independent_learning_curve_summary.csv"
+  ]
+}

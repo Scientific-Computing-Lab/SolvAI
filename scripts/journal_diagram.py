@@ -1,7 +1,12 @@
 """Native diagram grammar with explicitly anchored ports and connected geometry."""
-from dataclasses import dataclass
+import itertools
 import math
-from journal_vector_art import Art, INK, MID, GRID, BLUE, TEAL, AMBER, COLORS, COUNTS
+from dataclasses import dataclass
+
+from journal_vector_art import BLUE, COLORS, COUNTS, INK, MID, TEAL, Art
+
+__all__ = ["Art", "block", "forest", "tree", "vector", "wire"]
+
 
 @dataclass(frozen=True)
 class Box:
@@ -15,7 +20,7 @@ class Box:
 
 def wire(c,start,end,color=TEAL,via=(),arrow=True,dashed=False,width=1.5):
     points=[start,*via,end]
-    for a,b in zip(points,points[1:]):c.line(*a,*b,color,width,'4 3' if dashed else None)
+    for a,b in itertools.pairwise(points):c.line(*a,*b,color,width,'4 3' if dashed else None)
     if arrow:
         a,b=points[-2:];dx,dy=b[0]-a[0],b[1]-a[1];d=math.hypot(dx,dy)
         assert d>0

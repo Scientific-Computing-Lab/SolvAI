@@ -1,0 +1,35 @@
+{
+  "rt_ln10_kcal_mol": 1.3642470139673302,
+  "published_s5_summary_recomputed": {
+    "cosmotherm_log10_kaw": {
+      "n": 21,
+      "rmse_log": 0.424106904761838,
+      "mae_log": 0.34380952380952373
+    },
+    "henrywin_bond_log10_kaw": {
+      "n": 21,
+      "rmse_log": 2.235987051670491,
+      "mae_log": 1.7819047619047619
+    },
+    "henrywin_group_log10_kaw": {
+      "n": 13,
+      "rmse_log": 2.089896942619236,
+      "mae_log": 1.9069230769230772
+    },
+    "opera_direct_log10_kaw": {
+      "n": 21,
+      "rmse_log": 1.8267744146184997,
+      "mae_log": 1.5133333333333334
+    },
+    "opera_kow_koa_log10_kaw": {
+      "n": 21,
+      "rmse_log": 1.6659503222456773,
+      "mae_log": 1.2276190476190476
+    },
+    "lser_ifsqsar_log10_kaw": {
+      "n": 21,
+      "rmse_log": 1.2805225867738903,
+      "mae_log": 1.0985714285714285
+    }
+  }
+}

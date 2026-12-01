@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Rebuild endpoint-study tables and native vector plots from released outputs."""
-from pathlib import Path
 import argparse
+from pathlib import Path
+
+import matplotlib
 import numpy as np
 import pandas as pd
-import matplotlib
+
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
@@ -35,7 +37,9 @@ plt.rcParams.update({'font.family':'Arial','font.size':8,'axes.labelsize':8,
     'figure.facecolor':'white','axes.facecolor':'white','savefig.facecolor':'white',
     'text.color':'#18303C','axes.labelcolor':'#18303C','svg.hashsalt':'solvai-endpoints'})
 
-from journal_style import apply as apply_style, MODEL_COLORS, LINE_STYLES, normalize_svg, polish_figure
+from journal_style import LINE_STYLES, MODEL_COLORS, normalize_svg, polish_figure
+from journal_style import apply as apply_style
+
 COLORS = MODEL_COLORS
 apply_style(plt)
 PLOTS_ONLY = False
@@ -118,15 +122,15 @@ def corrected_original():
         errors={}
         for model,h in g.groupby('model'):
             h=h.sort_values('id');e=h.prediction-h.y;errors[model]=np.abs(e.to_numpy())
-            metrics.append(dict(cohort=cohort,model=model,n=len(h),mae=np.abs(e).mean(),
-                                rmse=np.sqrt(np.mean(e**2)),median_ae=np.median(np.abs(e)),
-                                r2=1-float(np.sum(e**2)/np.sum((h.y-h.y.mean())**2))))
+            metrics.append({'cohort': cohort,'model': model,'n': len(h),'mae': np.abs(e).mean(),
+                                'rmse': np.sqrt(np.mean(e**2)),'median_ae': np.median(np.abs(e)),
+                                'r2': 1-float(np.sum(e**2)/np.sum((h.y-h.y.mean())**2))})
         for _,r in oldpairs.loc[oldpairs.cohort.eq(cohort)].iterrows():
             if 'molformer_' in r.candidate or 'molformer_' in r.reference:
                 delta,lo,hi=paired(errors[r.candidate],errors[r.reference])
             else:delta,lo,hi=r.delta,r.low,r.high
-            contrasts.append(dict(cohort=cohort,candidate=r.candidate,reference=r.reference,
-                                  delta=delta,low=lo,high=hi,n=len(g)//9))
+            contrasts.append({'cohort': cohort,'candidate': r.candidate,'reference': r.reference,
+                                  'delta': delta,'low': lo,'high': hi,'n': len(g)//9})
     m=pd.DataFrame(metrics);p=pd.DataFrame(contrasts)
     m.to_csv(DATA/'corrected_original_metrics.csv',index=False)
     p.to_csv(DATA/'corrected_original_comparisons.csv',index=False)
@@ -142,7 +146,7 @@ def corrected_original():
 
 def tables_and_plots():
     m=read('combined_metrics.csv');p=read('combined_comparisons.csv')
-    size=read('size_diagnostic_metrics.csv');sc=read('size_diagnostic_comparisons.csv')
+    size=read('size_diagnostic_metrics.csv');read('size_diagnostic_comparisons.csv')
     def val(family,cohort,condition='solvai',agg='prediction'):
         return float(m.loc[m.model.eq(family+'_'+condition)&m.cohort.eq(cohort)&m.aggregation.eq(agg),'mae'].item())
     def sz(family,condition='solvai'):

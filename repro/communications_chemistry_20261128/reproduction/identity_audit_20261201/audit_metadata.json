@@ -1,0 +1,361 @@
+{
+  "audit_date": "2026-12-01",
+  "scope": "Read-only molecular identity exclusion and recorded prediction lineage; no fitting",
+  "actual_original_public_tables_hash_verified": true,
+  "runtime": {
+    "python": "3.11.15",
+    "rdkit": "2026.03.5",
+    "pandas": "3.0.5",
+    "numpy": "2.4.6"
+  },
+  "FreeSolv_overlap": {
+    "source_rows_matching_any_benchmark": 80,
+    "benchmark_molecules_matched": 80,
+    "unique_matched_connectivities": 80,
+    "same_experimental_value_at_1e_minus_10": 43,
+    "different_experimental_value_at_1e_minus_10": 37,
+    "maximum_absolute_value_difference": 0.18000000000000016,
+    "all_identity_overlap": {
+      "canonical_isomeric_smiles": 78,
+      "full_inchi_key": 78,
+      "connectivity_key": 80,
+      "fragment_parent_key": 80,
+      "uncharged_parent_key": 80,
+      "canonical_tautomer_key": 80
+    },
+    "unmatched_molecules": [
+      "Cycloheptane",
+      "2-Butanone",
+      "tetracene",
+      "Water",
+      "DiMethylAcetamide"
+    ],
+    "excluded_globally_before_endpoint_aggregation": 80
+  },
+  "original_public_table_comparison": {
+    "source": "Original workspace data/processed tables, matched to deposited manifest hashes",
+    "comparisons": {
+      "legacy": {
+        "actual_sha256": "f79d8826e7a94ff4b817f3200e1799cd0fbe0d2f6e94b3a3e1c57c130a8ab2d5",
+        "manifest_sha256_matches": true,
+        "rows": 1147,
+        "row_ordered_molecule_ids_identical_to_reconstruction": true,
+        "identical_columns": [
+          "public_id",
+          "molecule_id",
+          "canonical_smiles",
+          "inchi_key",
+          "inchi_connectivity_key",
+          "molecule_name",
+          "delta_g_exp",
+          "delta_g_exp_uncertainty",
+          "formal_charge",
+          "fragment_count",
+          "stereochemistry_specified",
+          "source_publication",
+          "source_file",
+          "heavy_atom_count",
+          "molecular_weight",
+          "hbd",
+          "tpsa",
+          "logp",
+          "rotatable_bonds",
+          "public_label_count",
+          "public_label_range",
+          "public_sources",
+          "public_ids"
+        ],
+        "different_columns": {
+          "hba": {
+            "rows_different": 21,
+            "max_abs_difference": 3.0
+          }
+        }
+      },
+      "expanded": {
+        "actual_sha256": "603ed02b6be25d9a3057e321f2c6ea135b012666cfdb8a1b160e37f347951ec4",
+        "manifest_sha256_matches": true,
+        "rows": 5075,
+        "row_ordered_molecule_ids_identical_to_reconstruction": true,
+        "identical_columns": [
+          "canonical_smiles",
+          "connectivity_key",
+          "delta_g_exp",
+          "delta_g_exp_uncertainty",
+          "formal_charge",
+          "fragment_count",
+          "has_stereo",
+          "hbd",
+          "heavy_atom_count",
+          "inchi_connectivity_key",
+          "inchi_key",
+          "logp",
+          "molecular_weight",
+          "molecule_id",
+          "molecule_name",
+          "public_id",
+          "public_ids",
+          "public_label_count",
+          "public_label_range",
+          "public_sources",
+          "rotatable_bonds",
+          "source_dataset",
+          "source_file",
+          "source_measurement_count",
+          "source_publication",
+          "source_references",
+          "stereochemistry_specified",
+          "tpsa"
+        ],
+        "different_columns": {
+          "hba": {
+            "rows_different": 21,
+            "max_abs_difference": 3.0
+          }
+        }
+      }
+    },
+    "selected_rows": 1280,
+    "selected_id_order_and_all_experimental_values_equal_reconstruction": true,
+    "fresh_actual_endpoint_overlap_all85": {
+      "canonical_isomeric_smiles": 0,
+      "full_inchi_key": 0,
+      "connectivity_key": 0,
+      "fragment_parent_key": 0,
+      "uncharged_parent_key": 0,
+      "canonical_tautomer_key": 0
+    }
+  },
+  "source_and_prediction_hashes": {
+    "data/benchmark/arrow_solvation_master.parquet": "2b7928f162d094e7ee10d197e66636ba4ae09b0f76d626136b79c0975d3b0310",
+    "training/arrow_distill/data.py": "60ed5d7d4bf7be5fcc3629e843e979f08f9187f8c7aebcaaaabaf4f42970c86f",
+    "training/scripts/prepare_soluteml_hydration.py": "3958541a24c0a17897fd77f6e6288e352adbf18c8c188dec22fc9321b935ebcb",
+    "repro/communications_chemistry_20261128/upload/supplementary_data/Supplementary_Data_2_ARROW_85.csv": "777021b7a33f1489aea122488b144ab883154bf3d02fca431b86a231f6066461",
+    "results/confirmatory/standardized_exclusion_endpoint_predictions.parquet": "22c100d39dd540a05513fab918da0007dde3232b11aa3a0e8cd5467bd1507ca0",
+    "scripts/confirmatory_common.py": "5650050775628476dc985c1b1f4901d630ef80cb182edf450f56ea96fce545bb",
+    "scripts/run_confirmatory_endpoint.py": "14837e2b9d95baf903ab7c72c8a7d3e7d558831f4fe42cf0ab803f44bf369fab",
+    "scripts/run_standardized_exclusion_endpoints.py": "1b8dadd5822335d9fbeb83e4bfffa5e380ded1b655b01fcdd901961f2f9c59e2",
+    "scripts/package_confirmatory_artifact.py": "c58bc432d65fa262954ea8555dfbe5867d844bc37f9c1d9e9a35002525d8e5ad",
+    "training/scripts/prepare_openff_alchemical_teacher.py": "958d3be28dd5a4f236885e15a7546c36019cf11d6cdd4eccf01f3b5a318746b2",
+    "training/scripts/prepare_implicit_solvent_teacher.py": "445cff95e3f95ecc48b4c1904c9ee003cfc550422e9d66639d29e437d7307ed4",
+    "training/scripts/serialize_tree_teacher_artifacts.py": "64944ace9cc8c3699ca33cc8411d0849c60a3b99fa73e94acab17e150a2fc4a8",
+    "data/manifests/endpoint_label_manifest.json": "f5d72400c96575d604abe35b86f4eba8247bc669f5d12a236964f1f065a365b9"
+  },
+  "later_graph_baseline_log_crosscheck": {
+    "artifact_class": "Later matched graph-baseline logs, not the SolvAI fit itself",
+    "files": 30,
+    "all_train_sets_equal_reconstruction": true,
+    "all_test_sets_equal_primary_folds": true
+  },
+  "public_source_retrievals": [
+    {
+      "repository": "openforcefield/alchemical-benchmark-resources",
+      "commit": "8f500d41704b68c58160a7f942ed0f2f155ac846",
+      "source_path": "submissions/2026_03_17_openff-2.3.0_freesolv/get_results/output/computational_results.json.bz2",
+      "local_name": "openff_computational_results.json.bz2",
+      "url": "https://raw.githubusercontent.com/openforcefield/alchemical-benchmark-resources/8f500d41704b68c58160a7f942ed0f2f155ac846/submissions/2026_03_17_openff-2.3.0_freesolv/get_results/output/computational_results.json.bz2",
+      "bytes": 152123,
+      "sha256": "7494c637ebbbda341bb8606758582fe2b98d63b5203b7247a3b042a5304b3f68"
+    },
+    {
+      "repository": "Popov-Lab-UNC/mlimplicitsolvent-RAW",
+      "commit": "52b03ada9ece3ab1a586371db0fe1d201b260f54",
+      "source_path": "explicit.csv",
+      "local_name": "explicit.csv",
+      "url": "https://raw.githubusercontent.com/Popov-Lab-UNC/mlimplicitsolvent-RAW/52b03ada9ece3ab1a586371db0fe1d201b260f54/explicit.csv",
+      "bytes": 47984,
+      "sha256": "2aa87923be86288ace338cecc04f41346c18c630b1e54f4b3e6eeea35c98aadd"
+    },
+    {
+      "repository": "Popov-Lab-UNC/mlimplicitsolvent-RAW",
+      "commit": "52b03ada9ece3ab1a586371db0fe1d201b260f54",
+      "source_path": "yank.csv",
+      "local_name": "yank.csv",
+      "url": "https://raw.githubusercontent.com/Popov-Lab-UNC/mlimplicitsolvent-RAW/52b03ada9ece3ab1a586371db0fe1d201b260f54/yank.csv",
+      "bytes": 16485,
+      "sha256": "660fb424f794f5f8336232de3f685270c6095994c6e342d43a72225856ab87fc"
+    }
+  ],
+  "raw_and_merged_source_tables_included": false,
+  "private_correspondence_included": false,
+  "original_cached_feature_alignment": {
+    "expanded_public_hydration_rdkit_morgan_features.parquet": {
+      "rows": 5075,
+      "row_ordered_ids_equal_original_table": true
+    },
+    "rdkit_morgan_features.parquet": {
+      "rows": 85,
+      "row_ordered_ids_equal_original_table": true
+    },
+    "openff_alchemical_teacher_predictions.parquet": {
+      "rows": 5160,
+      "benchmark_id_count": 85,
+      "public_id_count": 5075,
+      "benchmark_prediction_scopes": {
+        "benchmark_external_teacher": 85
+      },
+      "missing_benchmark_ids": 0,
+      "missing_public_ids": 0
+    },
+    "implicit_solvent_teacher_predictions.parquet": {
+      "rows": 5160,
+      "benchmark_id_count": 85,
+      "public_id_count": 5075,
+      "benchmark_prediction_scopes": {
+        "benchmark_external_teacher": 85
+      },
+      "missing_benchmark_ids": 0,
+      "missing_public_ids": 0
+    },
+    "soluteml_abraham_teacher_predictions.parquet": {
+      "rows": 5160,
+      "benchmark_id_count": 85,
+      "public_id_count": 5075,
+      "benchmark_prediction_scopes": {
+        "external_teacher_full": 85
+      },
+      "missing_benchmark_ids": 0,
+      "missing_public_ids": 0
+    }
+  },
+  "serialized_artifact_sample_counts": {
+    "head.joblib": {
+      "sha256": "fdc88cbae31696f254d85eb427b3c53a4811f29b3290d605b4f1ea66ebb95790",
+      "artifact_keys": [
+        "models",
+        "descriptor_columns",
+        "teacher_columns",
+        "feature_block",
+        "seeds",
+        "trees"
+      ],
+      "models": {
+        "ensemble_0": {
+          "tree_count": 360,
+          "unique_root_sample_counts": [
+            1365
+          ],
+          "bootstrap": false
+        },
+        "ensemble_1": {
+          "tree_count": 360,
+          "unique_root_sample_counts": [
+            1365
+          ],
+          "bootstrap": false
+        },
+        "ensemble_2": {
+          "tree_count": 360,
+          "unique_root_sample_counts": [
+            1365
+          ],
+          "bootstrap": false
+        }
+      }
+    },
+    "openff_teacher.joblib": {
+      "sha256": "55b7d31a293dd61fe57f5505e015775d7d86f53dca69980d398843706d58bb9b",
+      "artifact_keys": [
+        "models",
+        "descriptor_columns",
+        "target_columns"
+      ],
+      "models": {
+        "openff23_dg": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            520
+          ],
+          "bootstrap": false
+        },
+        "openff23_solvent_decoupling": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            520
+          ],
+          "bootstrap": false
+        },
+        "openff23_vacuum_decoupling": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            520
+          ],
+          "bootstrap": false
+        },
+        "openff23_exp_residual": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            520
+          ],
+          "bootstrap": false
+        },
+        "openff23_minus_legacy_gaff": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            520
+          ],
+          "bootstrap": false
+        },
+        "ash_consensus_dg": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            47
+          ],
+          "bootstrap": false
+        },
+        "ash_method_spread": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            47
+          ],
+          "bootstrap": false
+        }
+      }
+    },
+    "implicit_teacher.joblib": {
+      "sha256": "484d5e0c1efa759c8e7acbfcbbd87e218b93ae239e7f35303fe4cd7e310910f8",
+      "artifact_keys": [
+        "models",
+        "descriptor_columns",
+        "target_columns"
+      ],
+      "models": {
+        "gbn2_alchemical_dg": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            550
+          ],
+          "bootstrap": false
+        },
+        "neural_implicit_dg": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            534
+          ],
+          "bootstrap": false
+        },
+        "gbn2_exp_residual": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            550
+          ],
+          "bootstrap": false
+        },
+        "neural_implicit_exp_residual": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            534
+          ],
+          "bootstrap": false
+        },
+        "neural_minus_gbn2": {
+          "tree_count": 500,
+          "unique_root_sample_counts": [
+            534
+          ],
+          "bootstrap": false
+        }
+      }
+    }
+  }
+}

@@ -1,8 +1,9 @@
 """Native, port-anchored mechanism plates: what each endpoint changes."""
-from pathlib import Path
 import argparse
-from journal_vector_art import Art, ROOT, INK, MID, GRID, BLUE, TEAL, AMBER
-from journal_diagram import wire, block, concat, add, vector, tree, forest
+from pathlib import Path
+
+from journal_diagram import add, block, concat, forest, wire
+from journal_vector_art import AMBER, BLUE, GRID, INK, MID, ROOT, TEAL, Art
 
 OUT=ROOT/'paper/supplementary/figures'
 ASSET=OUT/'endpoint_components'

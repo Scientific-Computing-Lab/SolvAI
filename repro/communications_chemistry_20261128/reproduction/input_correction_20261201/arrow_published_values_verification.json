@@ -1,0 +1,7 @@
+{
+  "n": 85,
+  "all_experiment_classical_pimd8_triples_match": true,
+  "pimd8_mae": 0.20483647058823518,
+  "classical_mae": 0.7846482352941176,
+  "source": "Supplementary Data 1a, Pereyaslavets et al., Nature Communications 13, 414 (2022)"
+}

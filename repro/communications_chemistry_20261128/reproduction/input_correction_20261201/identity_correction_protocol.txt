@@ -1,0 +1,11 @@
+Input-identity correction and published-comparator extension — 1 December 2026
+
+Trigger: verification of published per-compound comparisons in Endo 2023. Primary-source SI Table S2 revealed two discrepancies between the frozen FlexiSol inputs and the structures of the measured compounds: 4:2 FTMAC and 6:2 FTAC.
+
+Before examining corrected prediction errors, fix their SMILES to Endo Table S2 and re-audit those identities against experimental hydration training, all six supervised source tables, and previous evaluation identities. Keep the original protocol cohorts and all earlier outputs as a historical record. Corrections do not authorize test-based retraining or hyperparameter selection.
+
+If eligible, evaluate the corrected structures with the identical frozen full model, the original structure-only/source-control recipes, and Jazzy. Reproduce the unchanged rows as an implementation check before using new results. Also retain the seven originally correct input rows as an identity-verified sensitivity analysis. If a corrected structure fails overlap screening, exclude it from the primary eligible cohort and report its result separately; do not silently restore it to a locked evaluation.
+
+Extract all six available published prediction columns from Endo SI Table S5. Use the same eligible primary molecules, convert log10(Kaw) using R*T*ln(10) at298.15K and the manuscript gas-to-water convention. Compare MAE with MAE and RMSE with RMSE. Preserve reported NA entries and common-support counts. Report published rounded prediction precision. This is a retrospective comparator extension, not a preregistered new experiment.
+
+Do not claim that the corrected-input run was performed before the earlier manuscript outcomes were known. The existing learning-curve PFAS plots and any panels involving affected inputs must be recomputed or explicitly retired; historical ARROW/external/size analyses do not change merely because the new PFAS inputs are corrected.

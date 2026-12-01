@@ -1,5 +1,5 @@
 {
-  "rdkit_version": "2022.09.5",
+  "rdkit_version": "2026.03.5",
   "coordinate_method": "RDKit Compute2DCoords",
   "records": [
     {
@@ -15,22 +15,22 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "137",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "6a8b54ab9cf7b5f40512a38fbe727af8b061176111ea54ebaf0cf2ff49446332"
+      "sha256": "c212072d4fd872b3881a04a25ec2e8ec3600de95c8936e19d592a91f67bf346a"
     },
     {
       "asset": "primary_02.svg",
       "name": "4-2ftma",
-      "input_smiles": "CCC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
-      "canonical_smiles": "C=C(CC)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
-      "formula": "C11H11F9O2",
-      "heavy_atoms": 22,
-      "bonds": 21,
+      "input_smiles": "CC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F",
+      "canonical_smiles": "C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "formula": "C10H9F9O2",
+      "heavy_atoms": 21,
+      "bonds": 20,
       "formal_charge": 0,
       "chemical_series": "fluorotelomer_ester",
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "139",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "5ad77c1781f9b59cb182dace37b3eb0e0a1136db3088ba00219180afd22cd04e"
+      "sha256": "6be54c87f803a07a6ec9ae091cb1ea94710df9b7c4b209e706f03afc1362057b"
     },
     {
       "asset": "primary_03.svg",
@@ -45,7 +45,7 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "141",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "6c31ec8950ddd7d96216a660c6b4e3f0e3fedab6bdf0b04a086bdec7bf7a6498"
+      "sha256": "ad750150a645772272ad876872cce821bdb921663d4af6af1ce4b6068dd56c14"
     },
     {
       "asset": "primary_04.svg",
@@ -60,7 +60,7 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "142",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "e9f600e1dc478bc9041b48f9a53759b39f0a49f6df7dd731b86734638e1c8b7a"
+      "sha256": "d6e92fb05b6182f14b3aefd95962b28f09b54eba8e98dbd808721d5a8eea8e6d"
     },
     {
       "asset": "primary_05.svg",
@@ -75,7 +75,7 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "143",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "9c52caf64d5c4b3e4dae262f99103b5894b1b3fe17005095389e64898ffb32bc"
+      "sha256": "e18d07417b0fa3d5194a5934531edd05d3dfb9e709f43b5157716a61d7c7b94c"
     },
     {
       "asset": "primary_06.svg",
@@ -90,22 +90,22 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "144",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "c1867d380d64acba79a5106dd32e8a4866b8f9a4131c0199d5f2e74cb0cd2d56"
+      "sha256": "443469dccc4c06a5d39a2d04f4cea0983c144b7adfd7669932fc9fcba582b049"
     },
     {
       "asset": "primary_07.svg",
       "name": "6-2fta",
-      "input_smiles": "CC=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F",
-      "canonical_smiles": "CC=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
-      "formula": "C12H9F13O2",
-      "heavy_atoms": 27,
-      "bonds": 26,
+      "input_smiles": "C=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F",
+      "canonical_smiles": "C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "formula": "C11H7F13O2",
+      "heavy_atoms": 26,
+      "bonds": 25,
       "formal_charge": 0,
       "chemical_series": "fluorotelomer_ester",
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "145",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "c284f171b73959e23a4458a23abdc5036232ce6888b71d211979117819abaf74"
+      "sha256": "ea62caa88ef330509f581dbf38fc00d93c81655f3e898ec2980533928e3aaf3a"
     },
     {
       "asset": "primary_08.svg",
@@ -120,7 +120,7 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "150",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "0e1d8a277d69df24d82b294767d5fa5ca986677395c6992ff1077d0b3653979f"
+      "sha256": "4353aff43d1107db0d3f8bc2bd45e4fa637db70693d47289e38d3b013436e24a"
     },
     {
       "asset": "primary_09.svg",
@@ -135,7 +135,7 @@
       "source_doi": "10.1021/acs.est.3c02545",
       "candidate_id": "152",
       "selection": "all nine primary molecules in deposited row order",
-      "sha256": "731833726ba4d70b0f8aa9a7497f5844a019ecd6a4efe863881554a0f28899af"
+      "sha256": "6e6bf4f9296fba7648c88b36f3dde137553927ec62addaf99c5170299860adb1"
     },
     {
       "asset": "historical_01.svg",
@@ -150,7 +150,7 @@
       "source_doi": "10.1016/J.HAZL.2022.100070",
       "candidate_id": "FYQFWFHDPNXORA",
       "selection": "alphabetically first name in source group; illustrative example, not selected by error",
-      "sha256": "b65ee269c0a5f70a40f966520906ea2bbb89a764905352508fa3d3f2c9f490be"
+      "sha256": "e50d177658dec3adfaf0184040f6711c790e6d5b3fe02df38cd7b706266400f9"
     },
     {
       "asset": "historical_02.svg",
@@ -165,7 +165,7 @@
       "source_doi": "10.1021/JE025545I",
       "candidate_id": "BCTASVPUYLXFBW",
       "selection": "alphabetically first name in source group; illustrative example, not selected by error",
-      "sha256": "dc852a3202626a5098c271735c08c7628b8f041b6e30beb148e5e95f3970277e"
+      "sha256": "57d4f4362780201fd474a7a854a6dd4b0b7c5a82873495297c17047874101e3e"
     },
     {
       "asset": "historical_03.svg",
@@ -180,7 +180,7 @@
       "source_doi": "10.1016/J.IJMS.2015.07.015",
       "candidate_id": "POIARNZEYGURDG",
       "selection": "alphabetically first name in source group; illustrative example, not selected by error",
-      "sha256": "2193ab4115548c0762bbfad2257931550528992c3f9fdc7901865fd3817075b8"
+      "sha256": "9eb389a6cac605b44e6c424bd7887d579cafd55ed60298b98cb0d43ad54b6084"
     }
   ]
 }

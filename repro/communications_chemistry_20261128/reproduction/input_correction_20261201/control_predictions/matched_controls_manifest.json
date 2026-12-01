@@ -1,0 +1,27 @@
+{
+  "protocol_commits": [
+    "500684e",
+    "3669eb0",
+    "cf3bcda"
+  ],
+  "candidate_sha256": "b73498443389ba870f7b8ffabb20b2956f8faa4cda6cc03dbfda6adaf867c8c2",
+  "locked_prediction_sha256": "d7139f0f6b1dc7206797c6ea113f8f38bd5ab0c8ec6e437d92c97ac2ea8353e2",
+  "output_sha256": "46a69d513b912318cc8a4c07a1cd01bb1eb29eb47481e0a6635dc0ef546b544d",
+  "n": 134,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "conditions": [
+    "computed_ten",
+    "combisolv_only",
+    "abraham_only",
+    "openff_corrected_only",
+    "gbn2_corrected_only",
+    "smd_only",
+    "confsolv_only",
+    "shuffled_full_block",
+    "openff_delta"
+  ]
+}

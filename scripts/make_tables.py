@@ -540,7 +540,7 @@ def main() -> None:
     for key, value in expected.items():
         if abs(methods[key]["mae_kcal_mol"] - value) > 1e-12:
             raise AssertionError(f"Refusing to render stale metric {key}")
-    for folder in (TABLES, SI_TABLES, SUPP_DATA, ED):
+    for folder in (TABLES, SI_TABLES, SUPP_DATA):
         folder.mkdir(parents=True, exist_ok=True)
 
     repeats = metrics["repeated_splits"]

@@ -14,7 +14,6 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-
 ROOT = Path(__file__).resolve().parents[1]
 ASSET = ROOT / "paper/figures/journal/teaser_components"
 NAMES = ("solvent_halo", "endpoint_lens")

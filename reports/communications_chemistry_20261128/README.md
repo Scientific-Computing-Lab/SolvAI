@@ -1,5 +1,7 @@
-# Scientific release verification
+# Communications Chemistry scientific release
 
-`archive_verification.json` records SHA-256 digests and the 31 scientific files in each public archive. The current revision applies two author-approved SI rounding corrections and standardizes hydration-model terminology. The manuscript and SI were rebuilt locally after those edits. All 20 deposited CSVs remain byte-identical to the prior experimental release.
+Updated 1 December 2026. The current release incorporates primary-source correction of two PFAS input structures, identical-model reruns on Stanford Clark, matched published Endo comparators, and an independent ARROW training-identity audit. No experimental labels or frozen model choices changed. The earlier release remains recoverable in Git history.
 
-Run `make commschem-verify` for package, caption, source and numerical checks. Run `python3 scripts/verify_release_manifest.py` for the repository-wide artifact manifest. Manuscript and SI figures include complete captions. Private correspondence and editorial working notes are maintained locally outside this public directory.
+`archive_verification.json` records hashes of both public artwork variants, each containing 34 scientific upload files and 22 data CSVs. Five main and three supplementary figures have complete captions. Private cover letters, referee reports and coauthor correspondence are excluded from the public repository and archives. The manuscript has not been submitted.
+
+The retained historical numerical results are unchanged. Current headline values are checked by `make commschem-verify`; the identity audit and correction provenance are included in Supplementary Software.

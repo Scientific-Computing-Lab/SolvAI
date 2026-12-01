@@ -99,10 +99,12 @@ def direct_data():
  for cohort in ['primary_direct_pfas_pure_water','secondary_direct_henry']:
   m=metrics['cohorts'][cohort]['absolute'];c=controls['cohorts'][cohort]
   for label,value in [('Structure only',m['structure_only']['mae']),('Full 15',m['solvai']['mae']),('Computed ten',c['computed_ten_prediction']['mae']),('CombiSolv only',c['combisolv_only_prediction']['mae']),('Jazzy',m['jazzy']['mae'])]:allm.append({'cohort':cohort,'model':label,'n':m['structure_only']['n'],'mae_kcal_mol':value})
+ published=json.loads((L/'locked_external_results/endo_matched_metrics.json').read_text())['primary_9']
+ for label,col in [('COSMOtherm','cosmotherm_prediction'),('LSER-IFSQSAR','lser_ifsqsar_prediction'),('OPERA direct','opera_direct_prediction'),('HenryWin bond','henrywin_bond_prediction')]:allm.append({'cohort':'primary_direct_pfas_pure_water','model':label,'n':9,'mae_kcal_mol':published[col]['mae']})
  return rows,allm
 
 def fig1():
- _,allm=direct_data();scores=[r for r in allm if r['cohort']=='primary_direct_pfas_pure_water' and r['model']!='Jazzy'];write('Source_Data_Figure_1c.csv',scores)
+ _,allm=direct_data();scores=[r for r in allm if r['cohort']=='primary_direct_pfas_pure_water' and r['model'] in ['Structure only','Full 15','Computed ten','CombiSolv only']];write('Source_Data_Figure_1c.csv',scores)
  f=plate(109);panel(f,1.5,1.5,'a')
  txt(f,20,3,'Gas',7,ha='center');txt(f,71,3,'Pure water',7,ha='center')
  for x in [4,53]:
@@ -148,7 +150,7 @@ def fig2():
  direct,modelrows=direct_data();primary=[r for r in direct if r['cohort']=='primary_direct_pfas_pure_water']
  write('Source_Data_Figure_2b.csv',direct);write('Source_Data_Figure_2cd.csv',modelrows)
  screen=[{'stage':s,'count':n,'branch':b} for s,n,b in [('Water rows',297,'PFAS screen'),('Neutral graphs',290,'PFAS screen'),('No audited overlap',134,'PFAS screen'),('Traced PFAS',15,'PFAS screen'),('Pure-water primary',9,'PFAS screen'),('Independent Henry',4,'separate secondary cohort')]];write('Source_Data_Figure_2a.csv',screen)
- f=plate(167);panel(f,1.5,1.5,'a');a=axat(f,0,0,180,167,True)
+ f=plate(198);panel(f,1.5,1.5,'a');a=axat(f,0,0,180,198,True)
  for i,r in enumerate(screen[:5]):
   x=17+i*36;txt(f,x,4,str(r['count']),10,ha='center');txt(f,x,9,r['stage'].replace('No audited overlap','No audited\noverlap').replace('Pure-water primary','Pure-water\nprimary'),6.5,ha='center')
   if i<4:arr(a,(x+10,7),(x+23,7),lw=.5)
@@ -158,7 +160,7 @@ def fig2():
  assert [r['name'] for r in primary]==[r['name'] for r in molmanifest]
  for i,r in enumerate(primary):
   row,col=divmod(i,3);x=4+col*59.5;y=34+row*26
-  txt(f,x,y,r['name'].upper(),6.7,weight='bold')
+  txt(f,x,y,r.get('published_name',r['name'].upper()),6.7,weight='bold')
   txt(f,x+53,y,'ΔG = '+f"{float(r['experimental_kcal_mol']):+.2f}",6.2,ha='right',color=GREY)
   mol(f,f'primary_{i+1:02d}.svg',x,y+3,54,14)
   ax=axat(f,x+5,y+19,46,3.5)
@@ -169,11 +171,21 @@ def fig2():
   ax.set(xlim=(-.18,7.2),ylim=(0,1),yticks=[],xticks=[0,2,4,6]);ax.tick_params(axis='x',labelbottom=row==2,labelsize=6,length=1.6,pad=1);ax.spines[['left','right','top']].set_visible(False)
  txt(f,90,112,'Absolute error (kcal mol$^{-1}$); identical scales for all nine molecules',6.5,ha='center')
  for j,(cohort,title) in enumerate([('primary_direct_pfas_pure_water','Primary PFAS (n = 9)'),('secondary_direct_henry','Secondary Henry (n = 4)')]):
-  x=12+j*91;panel(f,x-10,120,'cd'[j]);txt(f,x+35,120,title,7,ha='center')
-  ax=axat(f,x,128,71,28);rr=[r for r in modelrows if r['cohort']==cohort];vals=[r['mae_kcal_mol'] for r in rr]
-  ax.bar(range(5),vals,color=COLORS,width=.62,edgecolor=BLACK,linewidth=.35)
-  for i,v in enumerate(vals):ax.text(i,v+.15,f'{v:.2f}',ha='center',va='bottom',fontsize=6.5)
-  ax.set(ylim=(0,7.6),yticks=[0,2,4,6],xticks=range(5),xticklabels=['Structure','Full 15','Computed\n10','CombiSolv','Jazzy']);ax.tick_params(axis='x',labelsize=6.3,pad=3);ax.set_ylabel('MAE (kcal mol$^{-1}$)',labelpad=3);clean(ax,False)
+  x=31+j*92;panel(f,x-29,120,'cd'[j]);txt(f,x+25,120,title,7,ha='center')
+  rr=[r for r in modelrows if r['cohort']==cohort];vals=[r['mae_kcal_mol'] for r in rr]
+  height=56 if j==0 else 31
+  ax=axat(f,x,130,53,height)
+  colors=COLORS+['#326B61','#718480','#94A29E','#B3BEBA']
+  ax.barh(range(len(rr)),vals,color=colors[:len(rr)],height=.63,edgecolor=BLACK,linewidth=.3)
+  for i,v in enumerate(vals):ax.text(v+.10,i,f'{v:.2f}',ha='left',va='center',fontsize=6.2)
+  labels=[r['model'].replace('Structure only','Structure').replace('CombiSolv only','CombiSolv').replace('Computed ten','Computed 10') for r in rr]
+  ax.set(xlim=(0,7.6),xticks=[0,2,4,6],ylim=(len(rr)-.6,-.6),yticks=range(len(rr)),yticklabels=labels)
+  ax.tick_params(axis='y',length=0,labelsize=6.1,pad=3);ax.set_xlabel('MAE (kcal mol$^{-1}$)',labelpad=3);clean(ax,False)
+  if j==0:ax.axhline(4.5,color=LIGHT,lw=.6)
+ txt(f,148,171,'Published PFAS comparators',6.3,ha='center',color='#326B61')
+ txt(f,148,177,'Endo et al., Table S5',6.3,ha='center')
+ txt(f,148,184,'Same nine molecules; converted',6.1,ha='center')
+ txt(f,148,189,r'from $\log_{10}K_{aw}$ to kcal mol$^{-1}$',6.1,ha='center')
  save(f,'Figure_2_independent_transfer')
 
 def fig3():

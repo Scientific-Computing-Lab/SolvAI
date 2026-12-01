@@ -1,0 +1,10 @@
+{
+  "jazzy_source_commit": "f088fc0d7a96e101632965ba16245ab304d863e4",
+  "protocol_commit": "3669eb0",
+  "author_example_check": "PASS",
+  "input_sha256": "b2fbfbc8f5666be95e1aee8e7a5bd62cd4fd6ca84980104229d4c0419852fa2f",
+  "output_sha256": "bcbbbdef199700e879cf8f5cc5fca129d183312e4508751e414c982291667392",
+  "n": 13,
+  "success": 13,
+  "unit_conversion": "kJ/mol divided by 4.184 = kcal/mol"
+}

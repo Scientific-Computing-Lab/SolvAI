@@ -1,20 +1,16 @@
 [
   {
     "variant": "hybrid",
-    "archive_sha256": "5aab17557d78619d5b6b575620b338e74de64c0efb03e8db628ce087ea2cb13c",
-    "upload_files_verified": 31,
-    "numerical_csvs_unchanged": 20,
-    "private_correspondence_included": false,
-    "source_revision": "SI S2 Kc 76.9 to 76.8; SI S7 MAE 1.004 to 1.005; author approved 28 November 2026. Standardized remaining hydration-model terminology.",
-    "verification": "Full original source builds verified previously; modified SI source freshly compiled; complete package verified by verify_commschem_release.py."
+    "archive_sha256": "7564ac39b6a5c32d038a32d131bb03c033aa23902f5cf1f0a1a6837f8ac1e1c3",
+    "upload_files": 34,
+    "csv_files": 22,
+    "status": "built; source and archive checks pending independent review"
   },
   {
     "variant": "deterministic",
-    "archive_sha256": "e2b610da35e8e696d0593adb6a69ac9d61a2deb6afae430a1f79392b815307ca",
-    "upload_files_verified": 31,
-    "numerical_csvs_unchanged": 20,
-    "private_correspondence_included": false,
-    "source_revision": "SI S2 Kc 76.9 to 76.8; SI S7 MAE 1.004 to 1.005; author approved 28 November 2026. Standardized remaining hydration-model terminology.",
-    "verification": "Full original source builds verified previously; modified SI source freshly compiled; complete package verified by verify_commschem_release.py."
+    "archive_sha256": "450f7483d434c094bd161e5dce9182ec60e4c62cc7198f5faed5b517cb580e42",
+    "upload_files": 34,
+    "csv_files": 22,
+    "status": "built; source and archive checks pending independent review"
   }
 ]

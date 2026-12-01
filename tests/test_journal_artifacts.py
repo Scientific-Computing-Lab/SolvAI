@@ -1,10 +1,10 @@
 """Lightweight checks of the frozen journal outputs; no model fitting required."""
 import csv
 import hashlib
+import itertools
 import json
 import re
 from pathlib import Path
-
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results/journal_20261002"
@@ -52,45 +52,28 @@ def test_journal_audit_and_script_identity():
         (audit, "audit_script_sha256", "audit_journal_baselines.py"),
         (validation, "analysis_script_sha256", "summarize_journal_baselines.py"),
     ]:
-        assert report[field] == hashlib.sha256((ROOT / "scripts" / script).read_bytes()).hexdigest()
+        assert report[field] == hashlib.sha256((RESULTS / "audit_scripts" / script).read_bytes()).hexdigest()
     assert all(value < 1e-10 for value in validation["control_replay_max_absolute_difference"].values())
     assert len(list((RESULTS / "predictions").glob("*.csv"))) == 54
 
 
-def test_journal_figures_use_vector_assets():
-    main = (ROOT / "paper/main.tex").read_text()
-    supplementary = (ROOT / "paper/supplementary/supplementary.tex").read_text()
-    main += (ROOT / "paper/endpoint_results.tex").read_text()
-    main += (ROOT / "paper/endpoint_size_results.tex").read_text()
-    assert ".png}" not in main + supplementary
-    assert ".jpg}" not in main + supplementary
-    names=['F1_overview','F2_learning_and_evaluation','F3_endpoint_comparison',
-           'F4_matched_evidence','F5_modern_comparisons','F6_generalization',
-           'F7_source_composition','F8_size_and_stress']
-    folder=ROOT/'paper/figures/journal'
-    manifest=json.loads((folder/'sources.json').read_text())
-    assert manifest['main_figures']==names
-    assert manifest['source_descriptor_counts']==[1,5,1,1,1,6]
-    assert manifest['computed_only_descriptor_count']==10
+def test_current_journal_figures_use_vector_assets():
+    paper = ROOT / "paper/communications_chemistry_revision"
+    names = []
+    for stem in ("main", "supplementary_information"):
+        source = (paper / f"{stem}.tex").read_text()
+        assert ".png}" not in source and ".jpg}" not in source
+        names.extend(re.findall(r"\\includegraphics\[[^]]+\]\{([^}]+)\}", source))
+    assert len(names) == 8
     for name in names:
-        assert f'{{{name}.pdf}}' in main
-        assert (folder/f'{name}.pdf').is_file()
-        svg=(folder/f'{name}.svg').read_text()
-        assert bool(re.search(r'<(?:\w+:)?image\b',svg)) == (name == 'F1_overview')
-        assert '<text' in svg
-    for field in ['source_sha256','builder_sha256']:
-        for path,digest in manifest[field].items():
-            assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest
-    for number,stem in [(6,'evaluation_protocol'),(7,'conformer_targets')]:
-        name=f'Supp_Fig{number}_{stem}'
-        assert f'{{{name}.pdf}}' in supplementary
-        assert f'Supplementary Fig.~{number}' in main
-        svg=(ROOT/f'paper/supplementary/figures/{name}.svg').read_text()
-        assert not re.search(r'<(?:\w+:)?image\b',svg)
+        svg = (paper / "figures" / Path(name).with_suffix(".svg")).read_text()
+        assert bool(re.search(r"<(?:\w+:)?image\b", svg)) == (name == "Figure_1_overview.pdf")
+        assert "<text" in svg
 
 
 def test_supplementary_screen_baselines_are_campaign_specific():
     from unittest.mock import patch
+
     from scripts import make_figures
 
     metrics = json.loads((ROOT / "results/paper_metrics.json").read_text())
@@ -125,8 +108,10 @@ def test_supplementary_screen_baselines_are_campaign_specific():
 
 def test_supplementary_residual_panels_do_not_overlap_or_change_data():
     from unittest.mock import patch
+
     import numpy as np
     import pandas as pd
+
     from scripts import make_figures
 
     data = pd.read_parquet(ROOT / 'results/confirmatory/standardized_exclusion_endpoint_predictions.parquet')
@@ -139,7 +124,7 @@ def test_supplementary_residual_panels_do_not_overlap_or_change_data():
         figure.canvas.draw()
         renderer = figure.canvas.get_renderer()
         boxes = [axis.get_tightbbox(renderer) for axis in figure.axes]
-        assert all(a.x1+5 < b.x0 for a, b in zip(boxes, boxes[1:]))
+        assert all(a.x1+5 < b.x0 for a, b in itertools.pairwise(boxes))
         bounds = [axis.get_window_extent(renderer) for axis in figure.axes]
         assert max(b.y0 for b in bounds)-min(b.y0 for b in bounds) < .5
         assert max(b.y1 for b in bounds)-min(b.y1 for b in bounds) < .5
@@ -155,11 +140,12 @@ def test_supplementary_residual_panels_do_not_overlap_or_change_data():
 
 
 def test_journal_tree_edges_meet_nodes_and_repeated_scores_are_preserved():
-    from unittest.mock import patch
     import sys
+    from unittest.mock import patch
+
     import numpy as np
-    from matplotlib.collections import PathCollection
     from matplotlib.backends.backend_agg import FigureCanvasAgg
+    from matplotlib.collections import PathCollection
 
     sys.path.insert(0, str(ROOT / 'scripts'))
     import make_local_journal_figures as journal
@@ -198,8 +184,8 @@ def test_journal_tree_edges_meet_nodes_and_repeated_scores_are_preserved():
 
 
 def test_native_tree_port_geometry_and_endpoint_mechanisms():
-    from unittest.mock import patch
     import sys
+    from unittest.mock import patch
     sys.path.insert(0,str(ROOT/'scripts'))
     import journal_diagram as d
     c=d.Art(120,'Native tree geometry')

@@ -1,0 +1,3 @@
+source,raw_records,ARROW_records_removed,unique_ARROW_molecules_removed,retained_records_before_aggregation,retained_molecules,connectivity_aggregation_reduction,remaining_ARROW_exact_or_standardized_matches
+OpenFF,603,80,80,523,520,3,0
+GBn2,633,80,80,553,550,3,0

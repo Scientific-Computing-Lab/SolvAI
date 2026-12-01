@@ -49,7 +49,7 @@ def controls():
                     'measured_kcal_mol': r['experimental_kcal_mol'],
                     'prediction_kcal_mol': r[col], 'absolute_error_kcal_mol': value})
         ax.set(xlim=(-.5, 11.5), ylim=(len(rr)-.5, -.5), yticks=range(len(rr)),
-               yticklabels=[molecule_label(r['name']) for r in rr], xticks=range(12))
+               yticklabels=[r.get('published_name',molecule_label(r['name'])) for r in rr], xticks=range(12))
         ax.tick_params(length=0, pad=3, labelsize=6.3)
         if k:
             ax.set_xticklabels([m[0] for m in MODELS], rotation=48, ha='right', rotation_mode='anchor')
@@ -129,6 +129,28 @@ def historical():
     save(f,'Supplementary_Figure_2_historical_domain')
 
 
+def published_comparators():
+    rows=read(U/'Supplementary_Data_6_Endo_matched_comparators.csv')
+    models=[('Full 15','solvai_prediction'),('COSMOtherm','cosmotherm_prediction'),
+            ('LSER-IFSQSAR','lser_ifsqsar_prediction'),('OPERA direct','opera_direct_prediction'),
+            ('OPERA ratio','opera_kow_koa_prediction'),('HenryWin bond','henrywin_bond_prediction'),
+            ('HenryWin group','henrywin_group_prediction')]
+    f=plate(115);txt(f,35,3,'Published comparators on the corrected primary PFAS structures',7)
+    ax=axat(f,35,13,140,63);norm=Normalize(0,7);cmap=plt.get_cmap('YlGnBu').copy();cmap.set_bad('#EEEEEE')
+    data=np.array([[abs(float(r[c])-float(r['experimental_kcal_mol'])) if r[c] else np.nan for _,c in models] for r in rows])
+    ax.pcolormesh(np.arange(8)-.5,np.arange(10)-.5,np.ma.masked_invalid(data),norm=norm,cmap=cmap,edgecolors='white',linewidth=.4)
+    exported=[]
+    for i,r in enumerate(rows):
+        for j,(label,col) in enumerate(models):
+            v=data[i,j];ax.text(j,i,'NA' if np.isnan(v) else f'{v:.2f}',ha='center',va='center',fontsize=6.5,color='white' if v>4 else BLACK)
+            exported.append({'flexisol_row':r['flexisol_row'],'published_name':r['published_name'],'smiles':r['smiles'],'model':label,'prediction_kcal_mol':r[col],'experimental_kcal_mol':r['experimental_kcal_mol'],'absolute_error_kcal_mol':'' if np.isnan(v) else v,'source':'This work' if col=='solvai_prediction' else 'Endo 2023 SI Table S5'})
+    ax.set(xlim=(-.5,6.5),ylim=(8.5,-.5),yticks=range(9),yticklabels=[r['published_name'] for r in rows],xticks=range(7),xticklabels=[x[0].replace(' ','\n',1) for x in models])
+    ax.tick_params(length=0,labelsize=6.5,pad=4);ax.spines[:].set_visible(False)
+    ca=axat(f,48,97,112,3);cb=f.colorbar(plt.cm.ScalarMappable(norm=norm,cmap=cmap),cax=ca,orientation='horizontal',ticks=[0,1,2,3,4,5,6,7]);cb.solids.set_rasterized(False);cb.solids.set_edgecolor('face');cb.outline.set_linewidth(.4);cb.ax.tick_params(labelsize=6.5,length=2)
+    txt(f,104,107,'Absolute error (kcal mol$^{-1}$)',7,ha='center')
+    write('Source_Data_Supplementary_Figure_3.csv',exported);save(f,'Supplementary_Figure_3_published_comparators')
+
+
 if __name__ == '__main__':
-    controls();historical()
-    print('Built two supplementary vector plates and four Source Data files.')
+    controls();historical();published_comparators()
+    print('Built three supplementary vector plates and five Source Data files.')

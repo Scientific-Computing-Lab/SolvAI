@@ -1,0 +1,27 @@
+{
+  "status": "postreview_diagnostic_not_new_confirmatory_test",
+  "training_sizes": [
+    64,
+    256,
+    512,
+    1024,
+    1365
+  ],
+  "repeats": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 11,
+  "test_rows": {
+    "historical_external": 220,
+    "locked_flexisol_candidates": 134
+  },
+  "source_surrogates": "frozen OOF and external predictions",
+  "candidate_sha256": "b73498443389ba870f7b8ffabb20b2956f8faa4cda6cc03dbfda6adaf867c8c2",
+  "locked_sha256": "d7139f0f6b1dc7206797c6ea113f8f38bd5ab0c8ec6e437d92c97ac2ea8353e2",
+  "output_sha256": "08d5056a2f7096b5967d181f618a8dd1322451ec97137500379d5430bb89dd6e",
+  "subsets_sha256": "774b6c0ff57e3018a5460f1ba1d8788ac8f440e0865a27103835d96757d9a3a6"
+}

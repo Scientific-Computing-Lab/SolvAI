@@ -1,63 +1,12 @@
 {
-  "date": "2026-11-28",
-  "original_commit": "ae0d5182640e4145fa509a11aaee2652dffe81d4",
-  "status": "Scientific release; author-approved rounding corrections; private correspondence excluded; not submitted",
+  "date": "2026-12-01",
+  "status": "Postreview primary-source input correction; not submitted",
   "artwork_variant": "hybrid",
   "files": [
     {
-      "path": "upload/01_manuscript.pdf",
-      "bytes": 228569,
-      "sha256": "c4e1d6d08b4313dd902694ea9ed38ef05a65c6ec08fbb624501223797cee0b3f"
-    },
-    {
-      "path": "upload/01_manuscript_source.zip",
-      "bytes": 1152398,
-      "sha256": "42646ec26825aceb4a9538c06450b7356ff3c311e110c5c9554ec5fdec049eb0"
-    },
-    {
-      "path": "upload/02_supplementary_information.pdf",
-      "bytes": 290265,
-      "sha256": "f3295a56e521e6e06ed538a4dde5d128862bbb438dceeba514323fcef1bdc795"
-    },
-    {
-      "path": "upload/figures/Figure_1_overview.pdf",
-      "bytes": 436574,
-      "sha256": "70de030b6727239dd7288965e9f0d4f13c577552fef1dff4e113ea5cbfc617de"
-    },
-    {
-      "path": "upload/figures/Figure_2_independent_transfer.pdf",
-      "bytes": 44966,
-      "sha256": "d5b5385a9e58077e05809206950843903f4893b3cbc6b0058b1e99ff8a140f72"
-    },
-    {
-      "path": "upload/figures/Figure_3_chemical_domain.pdf",
-      "bytes": 30354,
-      "sha256": "2feb439374f9effe991c3b6464c05e01992b3918458bb2e26a263b3967b6019c"
-    },
-    {
-      "path": "upload/figures/Figure_4_label_efficiency.pdf",
-      "bytes": 26498,
-      "sha256": "05c9acbecba16977bcf8d6e1ab087299214273d6bc96a9d1324f6e79f2d61925"
-    },
-    {
-      "path": "upload/figures/Figure_5_size_boundary.pdf",
-      "bytes": 24455,
-      "sha256": "1bac78c2f05453d63a8c5552f4b88d890d2e8e4973a9aeb50bdbe41ba192382f"
-    },
-    {
-      "path": "upload/figures/Supplementary_Figure_1_control_errors.pdf",
-      "bytes": 37802,
-      "sha256": "d42a4f74976ac7700bde2d271c96442c72a2db212e89810ba9e5f443355722fc"
-    },
-    {
-      "path": "upload/figures/Supplementary_Figure_2_historical_domain.pdf",
-      "bytes": 28110,
-      "sha256": "d5e841e9e9457876ca0ba7ab5387e28d357be5f8b0526f3afd26caf01584a039"
-    },
-    {
       "path": "upload/source_data/Source_Data_Figure_1c.csv",
-      "bytes": 290,
-      "sha256": "64a3db2397071e2c6b4d81a53fce71c59df8464a2b13e5246cbdc2728f4d9095"
+      "bytes": 291,
+      "sha256": "2ce0a9d75538dba49054a3b56167e4666afa4a1dafa7c21cb04e6a3b47368695"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_2a.csv",
@@ -66,13 +15,13 @@
     },
     {
       "path": "upload/source_data/Source_Data_Figure_2b.csv",
-      "bytes": 3600,
-      "sha256": "e4a0ce52f03bf92f24461b3a544f07717e18205f4a337f500904f281d8ce1385"
+      "bytes": 7138,
+      "sha256": "12eb890b908dfd1c78ed99c555a19d78a8a20aafa803bfd2597d44fdf86b833c"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_2cd.csv",
-      "bytes": 626,
-      "sha256": "1b2f5d770e5ebcb061066a884080d1104b6c11b938e3f596d4ea3583ba20f1a0"
+      "bytes": 889,
+      "sha256": "f7e755a646c00bfdc4e7206ddbdc5543a27ca80ff39ce1949a35454251fe69ee"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_3a.csv",
@@ -87,17 +36,17 @@
     {
       "path": "upload/source_data/Source_Data_Figure_3c.csv",
       "bytes": 1165,
-      "sha256": "7e4f99bda0f847e534893f0c8e3460c0910178970f0b887febd2d2139cdfcc93"
+      "sha256": "dd0f6ac46b17983123a5cff82e856edae0ee6df8f27cbde7bd112a5710f5cabd"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_4ab.csv",
-      "bytes": 1488,
-      "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
+      "bytes": 1487,
+      "sha256": "5952a9d03ce2de5ba63fc8dfa90ebe2a0e18ea2e3a63d7490cc8bd7e4b2ced15"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_4cd.csv",
-      "bytes": 2833,
-      "sha256": "3181153222234bef0651d6728a3b131b3063502ea1df4d009ffc1e233723557a"
+      "bytes": 2832,
+      "sha256": "8f4b8edc215bb8f7e095d060c9f6c612ae16cb4fc6424a11cb390fb5a0eade33"
     },
     {
       "path": "upload/source_data/Source_Data_Figure_5ac.csv",
@@ -111,8 +60,8 @@
     },
     {
       "path": "upload/source_data/Source_Data_Supplementary_Figure_1.csv",
-      "bytes": 22331,
-      "sha256": "f9b6cb2c707e184eac7d87fdc7ae96e0a9da2c88c6fcc0d7d731c60a927d2cf5"
+      "bytes": 22308,
+      "sha256": "a2ce9711c506ad0ef90c5d7b79c51f6fbe19a2c9b5f4673b92ca894710bb28da"
     },
     {
       "path": "upload/source_data/Source_Data_Supplementary_Figure_2a.csv",
@@ -130,9 +79,14 @@
       "sha256": "db8684a579519d0586f382b916583fdaa5f51c58c2155be0c2626f7de1ae6bab"
     },
     {
+      "path": "upload/source_data/Source_Data_Supplementary_Figure_3.csv",
+      "bytes": 8511,
+      "sha256": "185e0cecb0bd7809369d12966e82ca2d7ec34ed0ba754112e7a12696d1affec8"
+    },
+    {
       "path": "upload/supplementary_data/Supplementary_Data_1_new_water_measurements.csv",
-      "bytes": 4902,
-      "sha256": "9e0cbedee5583522719037617b1506758aa1827ba655f573f31b258583efec02"
+      "bytes": 6112,
+      "sha256": "95e26ab499ae3f6551da6ab4b80c96edaddfd6e723c9dfd4249e125f60db6f41"
     },
     {
       "path": "upload/supplementary_data/Supplementary_Data_2_ARROW_85.csv",
@@ -151,10 +105,14 @@
     },
     {
       "path": "upload/supplementary_data/Supplementary_Data_5_learning_curve_summary.csv",
-      "bytes": 1488,
-      "sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68"
+      "bytes": 2162,
+      "sha256": "de6228fb3f308cc55f0b7a933a98918e38257a61379c1762c3168c0d16365797"
+    },
+    {
+      "path": "upload/supplementary_data/Supplementary_Data_6_Endo_matched_comparators.csv",
+      "bytes": 4804,
+      "sha256": "e7a2defb8f24dc283baff445848eba26bf645c265459201d311ec2c4cb67ce2e"
     }
   ],
-  "source_base_commit": "f4de96ea2fe405790e5393efdb73b9dab1786fa2",
-  "source_patch": "SI S2 Kc 76.9 to 76.8; SI S7 MAE 1.004 to 1.005; author approved 28 November 2026. Standardized remaining hydration-model terminology."
+  "manifest_scope": "deposited numeric CSVs; outer archive manifest covers all upload files"
 }

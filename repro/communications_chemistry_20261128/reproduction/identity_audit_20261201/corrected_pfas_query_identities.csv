@@ -1,0 +1,3 @@
+name,canonical_smiles,canonical_isomeric_smiles,full_inchi_key,connectivity_key,fragment_parent_key,uncharged_parent_key,canonical_tautomer_key
+4:2 FTMAC (Endo corrected),CC(=C)C(=O)OCCC(C(C(C(F)(F)F)(F)F)(F)F)(F)F,C=C(C)C(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)F,TYNRPOFACABVSI-UHFFFAOYSA-N,TYNRPOFACABVSI,TYNRPOFACABVSI,TYNRPOFACABVSI,TYNRPOFACABVSI
+6:2 FTAC (Endo corrected),C=CC(=O)OCCC(C(C(C(C(C(F)(F)F)(F)F)(F)F)(F)F)(F)F)(F)F,C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,VPKQPPJQTZJZDB-UHFFFAOYSA-N,VPKQPPJQTZJZDB,VPKQPPJQTZJZDB,VPKQPPJQTZJZDB,VPKQPPJQTZJZDB

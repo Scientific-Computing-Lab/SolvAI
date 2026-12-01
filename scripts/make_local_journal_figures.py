@@ -1,21 +1,35 @@
 #!/usr/bin/env python3
 """Build the journal figure suite locally from frozen data and editable vectors."""
 from __future__ import annotations
+
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import math
 import platform
+from pathlib import Path
 
 import matplotlib
+
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-
-from journal_vector_art import Art, ROOT, ASSETS, INK, MID, GRID, BLUE, TEAL, AMBER, PURPLE, ROSE, COLORS, COUNTS
-from journal_diagram import wire, block, forest, vector
+from journal_diagram import block, forest, vector, wire
+from journal_vector_art import (
+    AMBER,
+    BLUE,
+    COLORS,
+    COUNTS,
+    GRID,
+    INK,
+    MID,
+    PURPLE,
+    ROOT,
+    ROSE,
+    TEAL,
+    Art,
+)
 
 OUT = ROOT / 'paper/figures/journal'
 SI = ROOT / 'paper/supplementary/figures'
@@ -30,19 +44,20 @@ plt.rcParams.update({'font.family':'Arial','font.size':8.5,'axes.labelsize':8.5,
     'svg.fonttype':'none','pdf.fonttype':42,'svg.hashsalt':'solvai-local-journal'})
 
 from journal_style import apply as apply_style
+
 apply_style(plt)
 
 
 def load_data():
     endpoint=pd.read_parquet(ROOT/'results/confirmatory/standardized_exclusion_endpoint_predictions.parquet')
-    return dict(metrics=json.loads((ROOT/'results/paper_metrics.json').read_text()),
-        primary=endpoint.loc[endpoint.partition.eq('standardized_exclusion_primary')],
-        repeats=endpoint.loc[endpoint.partition.eq('standardized_exclusion_repeat')],
-        zero=endpoint.loc[endpoint.partition.eq('standardized_exclusion_zero_arrow')],
-        oldpairs=pd.read_csv(ROOT/'results/confirmatory/confirmatory_paired_comparisons.csv'),
-        separation=pd.read_csv(ROOT/'results/confirmatory/standardized_exclusion_global_separation_metrics.csv'),
-        modern=pd.read_csv(ER/'corrected_original_metrics.csv'), pairs=pd.read_csv(ER/'corrected_original_comparisons.csv'),
-        strata=pd.read_csv(JR/'similarity_strata.csv'))
+    return {'metrics': json.loads((ROOT/'results/paper_metrics.json').read_text()),
+        'primary': endpoint.loc[endpoint.partition.eq('standardized_exclusion_primary')],
+        'repeats': endpoint.loc[endpoint.partition.eq('standardized_exclusion_repeat')],
+        'zero': endpoint.loc[endpoint.partition.eq('standardized_exclusion_zero_arrow')],
+        'oldpairs': pd.read_csv(ROOT/'results/confirmatory/confirmatory_paired_comparisons.csv'),
+        'separation': pd.read_csv(ROOT/'results/confirmatory/standardized_exclusion_global_separation_metrics.csv'),
+        'modern': pd.read_csv(ER/'corrected_original_metrics.csv'), 'pairs': pd.read_csv(ER/'corrected_original_comparisons.csv'),
+        'strata': pd.read_csv(JR/'similarity_strata.csv')}
 
 
 def mae(data,model,cohort):
@@ -166,7 +181,7 @@ def modern(data,preview):
     c.line(357,45,357,120,GRID,.8)
     c.text(380,52,'Frozen encoder + matched ExtraTrees',12,TEAL,600)
     encoder=block(c,380,73,123,39,'MoLFormer',subtitle='or Uni-Mol',color=BLUE,frozen=True)
-    roots,ends=forest(c,548,76,98,40)
+    roots,_ends=forest(c,548,76,98,40)
     wire(c,encoder.port('r'),(529,65),TEAL,via=[(519,92.5),(519,65)],arrow=False)
     c.line(529,65,roots[-1][0],65,TEAL,1.2)
     for root in roots:wire(c,(root[0],65),(root[0],root[1]-3.5),TEAL,width=1.1)
@@ -407,14 +422,14 @@ def main():
     scripts=['scripts/make_local_journal_figures.py','scripts/journal_vector_art.py',
              'scripts/journal_teaser.py','scripts/journal_diagram.py',
              'scripts/journal_style.py','scripts/prepare_teaser_components.py']
-    manifest=dict(source_sha256={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs},
-        builder_sha256={p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in scripts},
-        build_platform=f'{platform.system()} {platform.machine()}',
-        source_descriptor_counts=COUNTS,computed_only_descriptor_count=10,
-        embedded_raster_images=True,mixed_figures=['F1_overview'],molecular_connectivity_checked=True,
-        molecular_illustrations='N-methylacetamide; 1,2-dimethoxyethane conformers',
-        solvent_shells_and_energy_levels='Schematic, not simulation results',
-        main_figures=[p.stem for p in sorted(OUT.glob('F*.pdf'))])
+    manifest={'source_sha256': {p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs},
+        'builder_sha256': {p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in scripts},
+        'build_platform': f'{platform.system()} {platform.machine()}',
+        'source_descriptor_counts': COUNTS,'computed_only_descriptor_count': 10,
+        'embedded_raster_images': True,'mixed_figures': ['F1_overview'],'molecular_connectivity_checked': True,
+        'molecular_illustrations': 'N-methylacetamide; 1,2-dimethoxyethane conformers',
+        'solvent_shells_and_energy_levels': 'Schematic, not simulation results',
+        'main_figures': [p.stem for p in sorted(OUT.glob('F*.pdf'))]}
     (OUT/'sources.json').write_text(json.dumps(manifest,indent=2)+'\n')
 
 

@@ -1,5 +1,5 @@
 cohort,model,n,mae_kcal_mol
-primary_direct_pfas_pure_water,Structure only,9,3.311442818676889
-primary_direct_pfas_pure_water,Full 15,9,1.469653057222222
-primary_direct_pfas_pure_water,Computed ten,9,1.2188031099599999
-primary_direct_pfas_pure_water,CombiSolv only,9,1.2079559358233334
+primary_direct_pfas_pure_water,Structure only,9,3.3004551031168887
+primary_direct_pfas_pure_water,Full 15,9,1.435942788752222
+primary_direct_pfas_pure_water,Computed ten,9,1.1625101411182224
+primary_direct_pfas_pure_water,CombiSolv only,9,1.1848717517644443

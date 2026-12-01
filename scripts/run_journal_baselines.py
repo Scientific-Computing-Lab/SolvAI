@@ -9,10 +9,8 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import os
-from pathlib import Path
 import sys
-import time
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -213,8 +211,8 @@ def trees(args):
 
 def graphs(args):
     import torch
-    from lightning import pytorch as pl
     from chemprop import data, models, nn
+    from lightning import pytorch as pl
     torch.set_num_threads(6)
     torch.set_float32_matmul_precision("high")
     frame = pd.read_csv(args.output / "molecules.csv", float_precision="round_trip")

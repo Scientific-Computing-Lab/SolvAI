@@ -56,9 +56,11 @@ mpl.rcParams.update(
 )
 
 try:
-    from .journal_style import apply as apply_style, polish_figure, INK, MID, GRID, BLUE, TEAL, AMBER, ROSE
+    from .journal_style import AMBER, BLUE, GRID, INK, MID, ROSE, TEAL, polish_figure
+    from .journal_style import apply as apply_style
 except ImportError:
-    from journal_style import apply as apply_style, polish_figure, INK, MID, GRID, BLUE, TEAL, AMBER, ROSE
+    from journal_style import AMBER, BLUE, GRID, INK, MID, ROSE, TEAL, polish_figure
+    from journal_style import apply as apply_style
 apply_style(plt)
 LEARNED, DEPLOY, PHYSICS, PIMD = BLUE, TEAL, AMBER, ROSE
 
@@ -719,9 +721,9 @@ def main() -> None:
         ROOT / "results/confirmatory/standardized_exclusion_endpoint_predictions.parquet"
     )
     primary = endpoint.loc[endpoint.partition.eq("standardized_exclusion_primary")]
-    repeats = endpoint.loc[endpoint.partition.eq("standardized_exclusion_repeat")]
-    zero = endpoint.loc[endpoint.partition.eq("standardized_exclusion_zero_arrow")]
-    paired = pd.read_csv(ROOT / "results/confirmatory/confirmatory_paired_comparisons.csv")
+    endpoint.loc[endpoint.partition.eq("standardized_exclusion_repeat")]
+    endpoint.loc[endpoint.partition.eq("standardized_exclusion_zero_arrow")]
+    pd.read_csv(ROOT / "results/confirmatory/confirmatory_paired_comparisons.csv")
     # Existing supplementary experiments remain distinct from journal comparisons.
     supp_fig1_residuals(primary)
     if not args.quantitative_supplement_only:

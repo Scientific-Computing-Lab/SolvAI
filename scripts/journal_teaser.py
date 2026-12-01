@@ -6,8 +6,8 @@ components, not chemical structures, calculated fields or experimental data.
 """
 import base64
 
-from journal_vector_art import Art, ROOT, INK, MID, GRID, BLUE, TEAL, AMBER, COLORS, COUNTS
-from journal_diagram import wire, heading
+from journal_diagram import heading, wire
+from journal_vector_art import AMBER, BLUE, COLORS, COUNTS, GRID, INK, MID, ROOT, TEAL, Art
 
 OUT = ROOT / 'paper/figures/journal'
 ASSET = OUT / 'teaser_components'

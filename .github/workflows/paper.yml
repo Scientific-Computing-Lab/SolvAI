@@ -37,10 +37,11 @@ jobs:
       - name: Install LaTeX
         run: sudo apt-get update && sudo apt-get install -y latexmk poppler-utils qpdf texlive-latex-extra texlive-fonts-recommended
       - name: Compile the canonical source with supplied publication assets
-        run: make journal-paper
+        run: make commschem-paper
       - name: Validate the complete journal PDF
         run: |
-          qpdf --check paper/main.pdf
+          for pdf in build/communications_chemistry/*.pdf; do qpdf --check "$pdf"; done
+          make commschem-verify
           uv run pytest -q tests/test_publication_structure.py tests/test_journal_artifacts.py tests/test_publication_presentation.py tests/test_endpoint_publication.py
       # Reconstruct numerical claims from frozen rows in the tests above. Exact PDF
       # bytes are not portable across font/TeX installations; editable assets remain

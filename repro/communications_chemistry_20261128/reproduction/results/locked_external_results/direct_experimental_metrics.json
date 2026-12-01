@@ -1,48 +1,35 @@
 {
-  "protocol_commits": [
-    "500684e",
-    "3669eb0",
-    "cf3bcda"
-  ],
-  "source_sha256": "73a6f25ea9a9fae31bcb7e7c0fb04e452b0df2d24308e25419b98f01daa6ed5f",
-  "solvai_prediction_sha256": "8d1a21e4f79f9be0451345e3b0e458b73df460da123ec8330145597038dc66fa",
-  "jazzy_prediction_sha256": "1e6098e3df359ad051ff06e903bfe8704927637a95978a452d1858d8448f6143",
-  "rows_sha256": "e4a0ce52f03bf92f24461b3a544f07717e18205f4a337f500904f281d8ce1385",
+  "status": "postreview_input_correction_unchanged_models",
   "bootstrap_seed": 20261128,
   "bootstrap_draws": 100000,
   "cohorts": {
     "primary_direct_pfas_pure_water": {
-      "coverage": {
-        "structure_only": 9,
-        "solvai": 9,
-        "jazzy": 9
-      },
       "absolute": {
         "structure_only": {
           "n": 9,
-          "mae": 3.311442818676889,
-          "median_absolute_error": 3.12580740741,
-          "rmse": 3.864592404784611
+          "mae": 3.3004551031168887,
+          "median_absolute_error": 3.07705200617,
+          "rmse": 3.852844837854804
         },
         "solvai": {
           "n": 9,
-          "mae": 1.469653057222222,
+          "mae": 1.435942788752222,
           "median_absolute_error": 1.15946036861,
-          "rmse": 1.7479124095639877
+          "rmse": 1.6836452817743042
         },
         "jazzy": {
           "n": 9,
-          "mae": 6.549881028255788,
+          "mae": 6.495023900573613,
           "median_absolute_error": 5.754789674952198,
-          "rmse": 7.1891375233144625
+          "rmse": 7.097689195242754
         }
       },
       "solvai_vs_structure": {
         "n": 9,
-        "difference_mean": -1.8417897614546663,
+        "difference_mean": -1.8645123143646662,
         "bootstrap_95_ci": [
-          -2.96719049675,
-          -0.7538376711504445
+          -2.9829897246211114,
+          -0.7706000049662224
         ],
         "family_bootstrap_95_ci": [
           -3.546869875974444,
@@ -55,49 +42,17 @@
           "tertiary_sulfonamide"
         ],
         "leave_one_family_out": {
-          "fluorotelomer_alcohol": -1.902750237125333,
+          "fluorotelomer_alcohol": -1.9368340664903334,
           "fluorotelomer_ester": -2.029507478948857,
-          "fluorotelomer_iodide": -2.3499861069428576,
-          "tertiary_sulfonamide": -1.093623862183143
+          "fluorotelomer_iodide": -2.3792008178271433,
+          "tertiary_sulfonamide": -1.1228385730674286
         },
         "improved_count": 8,
         "worsened_count": 1,
         "tied_count": 0
-      },
-      "jazzy_vs_structure": {
-        "n": 9,
-        "difference_mean": 3.2384382095789004,
-        "bootstrap_95_ci": [
-          1.3285967935707355,
-          5.15501150852076
-        ],
-        "family_bootstrap_95_ci": [
-          0.37194105352778795,
-          6.104479387909031
-        ],
-        "families": [
-          "fluorotelomer_alcohol",
-          "fluorotelomer_ester",
-          "fluorotelomer_iodide",
-          "tertiary_sulfonamide"
-        ],
-        "leave_one_family_out": {
-          "fluorotelomer_alcohol": 3.2568933971118494,
-          "fluorotelomer_ester": 2.0048619367137155,
-          "fluorotelomer_iodide": 3.2329698798319226,
-          "tertiary_sulfonamide": 4.461664080019963
-        },
-        "improved_count": 2,
-        "worsened_count": 7,
-        "tied_count": 0
       }
     },
     "secondary_direct_henry": {
-      "coverage": {
-        "structure_only": 4,
-        "solvai": 4,
-        "jazzy": 4
-      },
       "absolute": {
         "structure_only": {
           "n": 4,
@@ -140,117 +95,52 @@
         "improved_count": 4,
         "worsened_count": 0,
         "tied_count": 0
-      },
-      "jazzy_vs_structure": {
-        "n": 4,
-        "difference_mean": -0.2935226480277127,
-        "bootstrap_95_ci": [
-          -0.5726016321416859,
-          0.19448357159080015
-        ],
-        "family_bootstrap_95_ci": [
-          -0.5341975044627437,
-          0.4285019212773804
-        ],
-        "families": [
-          "organochlorine",
-          "sesquiterpene"
-        ],
-        "leave_one_family_out": {
-          "organochlorine": -0.5341975044627437,
-          "sesquiterpene": 0.4285019212773804
-        },
-        "improved_count": 3,
-        "worsened_count": 1,
-        "tied_count": 0
       }
     },
-    "exploratory_pooled": {
-      "coverage": {
-        "structure_only": 13,
-        "solvai": 13,
-        "jazzy": 13
-      },
+    "unchanged_primary_7": {
       "absolute": {
         "structure_only": {
-          "n": 13,
-          "mae": 2.5616860166474615,
-          "median_absolute_error": 1.90058316358,
-          "rmse": 3.263351304023829
+          "n": 7,
+          "mae": 3.0757956704974285,
+          "median_absolute_error": 2.0535329365100004,
+          "rmse": 3.7446613711453938
         },
         "solvai": {
-          "n": 13,
-          "mae": 1.2658205053253075,
+          "n": 7,
+          "mae": 1.0462881915485713,
           "median_absolute_error": 0.8216973170199999,
-          "rmse": 1.537889129544436
+          "rmse": 1.1577604687692593
         },
         "jazzy": {
-          "n": 13,
-          "mae": 4.71336703927048,
-          "median_absolute_error": 4.2494359464627145,
-          "rmse": 6.0112664530557405
+          "n": 7,
+          "mae": 5.080657607211144,
+          "median_absolute_error": 4.840095602294454,
+          "rmse": 5.219776973933367
         }
       },
       "solvai_vs_structure": {
-        "n": 13,
-        "difference_mean": -1.2958655113221538,
+        "n": 7,
+        "difference_mean": -2.029507478948857,
         "bootstrap_95_ci": [
-          -2.230834203495831,
-          -0.4554480294749796
+          -3.391223445454286,
+          -0.6474885033065715
         ],
         "family_bootstrap_95_ci": [
-          -2.689803703166833,
-          -0.22558791137584613
+          -4.460370408905,
+          -0.06310255224600003
         ],
         "families": [
           "fluorotelomer_alcohol",
-          "fluorotelomer_ester",
           "fluorotelomer_iodide",
-          "organochlorine",
-          "sesquiterpene",
           "tertiary_sulfonamide"
         ],
         "leave_one_family_out": {
-          "fluorotelomer_alcohol": -1.1686645216848,
-          "fluorotelomer_ester": -1.3160632860670909,
-          "fluorotelomer_iodide": -1.5200042311541815,
-          "organochlorine": -1.384720099787333,
-          "sesquiterpene": -1.6805718302831998,
-          "tertiary_sulfonamide": -0.720500984488909
+          "fluorotelomer_alcohol": -2.2617364805755,
+          "fluorotelomer_iodide": -2.81606944963,
+          "tertiary_sulfonamide": -1.0571623069664
         },
-        "improved_count": 12,
+        "improved_count": 6,
         "worsened_count": 1,
-        "tied_count": 0
-      },
-      "jazzy_vs_structure": {
-        "n": 13,
-        "difference_mean": 2.1516810226230194,
-        "bootstrap_95_ci": [
-          0.6272262905815299,
-          3.804566422833795
-        ],
-        "family_bootstrap_95_ci": [
-          -0.03330290199782419,
-          4.563435160169591
-        ],
-        "families": [
-          "fluorotelomer_alcohol",
-          "fluorotelomer_ester",
-          "fluorotelomer_iodide",
-          "organochlorine",
-          "sesquiterpene",
-          "tertiary_sulfonamide"
-        ],
-        "leave_one_family_out": {
-          "fluorotelomer_alcohol": 1.8367269790560248,
-          "fluorotelomer_ester": 1.1690857240804688,
-          "fluorotelomer_iodide": 1.950608960610237,
-          "organochlorine": 2.295279281068489,
-          "sesquiterpene": 2.9574445807487484,
-          "tertiary_sulfonamide": 2.732505269820808
-        },
-        "improved_count": 5,
-        "worsened_count": 8,
         "tied_count": 0
       }
     }

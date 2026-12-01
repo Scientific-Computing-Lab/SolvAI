@@ -2,10 +2,9 @@
 
 from __future__ import annotations
 
+import re
 from collections import defaultdict
 from pathlib import Path
-import re
-
 
 ROOT = Path(__file__).resolve().parents[1]
 TABLES = ROOT / "paper"

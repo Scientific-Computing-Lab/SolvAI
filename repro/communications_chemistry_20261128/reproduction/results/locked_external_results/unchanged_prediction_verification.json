@@ -1,0 +1,30 @@
+{
+  "locked_predictions_no_labels.csv": {
+    "unchanged_candidates": 132,
+    "max_abs_difference": 3.814700001214533e-06,
+    "numeric_columns": 17,
+    "endpoint_max_abs_difference": 0.0,
+    "response_tolerance": 1e-05,
+    "endpoint_tolerance": 1e-07
+  },
+  "matched_controls_no_labels.csv": {
+    "unchanged_candidates": 132,
+    "max_abs_difference": 0.0,
+    "numeric_columns": 9,
+    "endpoint_max_abs_difference": 0.0,
+    "response_tolerance": 1e-05,
+    "endpoint_tolerance": 1e-07
+  },
+  "unchanged_deposited_rows": {
+    "n": 11,
+    "tolerance": 1e-07
+  },
+  "input_hashes": {
+    "original_data": "9e0cbedee5583522719037617b1506758aa1827ba655f573f31b258583efec02",
+    "endo_table": "09d98054eb79bcaf30b65a0991c92c4a646fec0662e8473fbb0301f36992ed2b",
+    "identity_audit": "411e9567606ac1eec680199041920ce2bb4ff28ac0d0b17b9602ccdebaf0e69d",
+    "predictions": "d7139f0f6b1dc7206797c6ea113f8f38bd5ab0c8ec6e437d92c97ac2ea8353e2",
+    "controls": "46a69d513b912318cc8a4c07a1cd01bb1eb29eb47481e0a6635dc0ef546b544d",
+    "jazzy": "bcbbbdef199700e879cf8f5cc5fca129d183312e4508751e414c982291667392"
+  }
+}

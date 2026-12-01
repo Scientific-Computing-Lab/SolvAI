@@ -1,8 +1,8 @@
 """Check published endpoint results without private contexts or model fitting."""
-from pathlib import Path
 import hashlib
 import json
-import re
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 

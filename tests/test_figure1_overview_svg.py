@@ -1,7 +1,6 @@
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-
 ROOT = Path(__file__).resolve().parents[1]
 SVG = ROOT / "paper/figures/main/fig1_concept.svg"
 GENERATOR = ROOT / "scripts/make_figure1_overview.py"
@@ -101,4 +100,6 @@ def test_penpot_variants_cannot_overwrite_the_reviewed_hybrid_figure():
     installer = PENPOT_INSTALLER.read_text(encoding="utf-8")
     driver = FIGURE_DRIVER.read_text(encoding="utf-8")
     assert "fig1_concept" not in installer
-    assert "make_figure1_overview.py" in driver
+    assert "make_local_journal_figures.py" in driver
+    current = (ROOT / "repro/communications_chemistry_20261128/reproduction/make_publication_figures.py").read_text()
+    assert "Tabular ML" in current and "def fig1():" in current

@@ -1,5 +1,5 @@
 {
-  "created": "2026-11-28",
+  "created": "2026-12-01",
   "sign": "full minus control in absolute error, negative favors full",
   "panel_claims": [
     {
@@ -7,9 +7,9 @@
       "panel": "a",
       "selector": "FlexiSol row 137, 3:3 fluorotelomer alcohol",
       "source_data": "supplementary_data/Supplementary_Data_1_new_water_measurements.csv",
-      "source_sha256": "9e0cbedee5583522719037617b1506758aa1827ba655f573f31b258583efec02",
+      "source_sha256": "95e26ab499ae3f6551da6ab4b80c96edaddfd6e723c9dfd4249e125f60db6f41",
       "rows": 13,
-      "status": "new direct measurement; validated molecular graph",
+      "status": "new evaluation of published measurement; validated molecular graph",
       "claim": "experimental gas-to-water free energy -2.96 kcal/mol at 298.15 K",
       "metric": "measured value; equal 1 M standard concentrations",
       "recompute": "reproduction/assets/3-3-ftoh_rdkit_2d.json"
@@ -29,10 +29,10 @@
       "panel": "c",
       "selector": "primary pure-water PFAS n=9",
       "source_data": "source_data/Source_Data_Figure_1c.csv",
-      "source_sha256": "64a3db2397071e2c6b4d81a53fce71c59df8464a2b13e5246cbdc2728f4d9095",
+      "source_sha256": "2ce0a9d75538dba49054a3b56167e4666afa4a1dafa7c21cb04e6a3b47368695",
       "rows": 4,
-      "status": "new locked experimental evaluation; source refits secondary controls",
-      "claim": "structure 3.311; full 1.470; computed ten 1.219; CombiSolv only 1.208 kcal/mol",
+      "status": "locked cohort with postreview input correction; source refits secondary controls",
+      "claim": "structure 3.300; full 1.436; computed ten 1.163; CombiSolv only 1.185 kcal/mol",
       "metric": "MAE kcal/mol on full common support",
       "recompute": "reproduction/score_locked_flexisol.py; reproduction/score_controls.py"
     },
@@ -65,7 +65,7 @@
       "panel": "c",
       "selector": "alphabetically first name in each of three source groups",
       "source_data": "source_data/Source_Data_Figure_3c.csv",
-      "source_sha256": "7e4f99bda0f847e534893f0c8e3460c0910178970f0b887febd2d2139cdfcc93",
+      "source_sha256": "dd0f6ac46b17983123a5cff82e856edae0ee6df8f27cbde7bd112a5710f5cabd",
       "rows": 3,
       "status": "illustrative molecular examples from deposited experimental records",
       "claim": "actual structures; selection is independent of errors",
@@ -89,9 +89,9 @@
       "panel": "b",
       "selector": "primary pure-water PFAS n=9",
       "source_data": "source_data/Source_Data_Figure_2b.csv",
-      "source_sha256": "e4a0ce52f03bf92f24461b3a544f07717e18205f4a337f500904f281d8ce1385",
+      "source_sha256": "12eb890b908dfd1c78ed99c555a19d78a8a20aafa803bfd2597d44fdf86b833c",
       "rows": 13,
-      "status": "new locked experimental evaluation",
+      "status": "locked cohort with postreview input correction",
       "claim": "8 of 9 full-model absolute errors lower than structure",
       "metric": "individual absolute error kcal/mol",
       "recompute": "reproduction/score_locked_flexisol.py"
@@ -101,10 +101,10 @@
       "panel": "c,d",
       "selector": "PFAS9; Henry4",
       "source_data": "source_data/Source_Data_Figure_2cd.csv",
-      "source_sha256": "1b2f5d770e5ebcb061066a884080d1104b6c11b938e3f596d4ea3583ba20f1a0",
-      "rows": 10,
-      "status": "new locked evaluation; source refits secondary controls",
-      "claim": "PFAS full1.470, structure3.311, computed1.219, Combi-only1.208, Jazzy6.550; Henry full0.807, structure0.875, Jazzy0.581",
+      "source_sha256": "f7e755a646c00bfdc4e7206ddbdc5543a27ca80ff39ce1949a35454251fe69ee",
+      "rows": 14,
+      "status": "locked cohort with postreview input correction; source refits secondary controls",
+      "claim": "PFAS full1.436, structure3.300, computed1.163, Combi-only1.185, Jazzy6.495, COSMOtherm0.584; Henry full0.807, structure0.875, Jazzy0.581",
       "metric": "MAE kcal/mol on full common support",
       "recompute": "reproduction/score_locked_flexisol.py; reproduction/score_controls.py"
     },
@@ -125,7 +125,7 @@
       "panel": "a,b",
       "selector": "external220 and PFAS9, five nested subsets",
       "source_data": "source_data/Source_Data_Figure_4ab.csv",
-      "source_sha256": "b6c83384f4a2723fb59c3a7d066828cb3e13d4556b53e5b158b754a4b5578e68",
+      "source_sha256": "5952a9d03ce2de5ba63fc8dfa90ebe2a0e18ea2e3a63d7490cc8bd7e4b2ced15",
       "rows": 20,
       "status": "postreview diagnostic; PFAS fixed locked labels",
       "claim": "full descriptor contrast persists at 64 and 1024 labels",
@@ -137,7 +137,7 @@
       "panel": "c,d",
       "selector": "five nested subsets at four sizes; one all-label fit",
       "source_data": "source_data/Source_Data_Figure_4cd.csv",
-      "source_sha256": "3181153222234bef0651d6728a3b131b3063502ea1df4d009ffc1e233723557a",
+      "source_sha256": "8f4b8edc215bb8f7e095d060c9f6c612ae16cb4fc6424a11cb390fb5a0eade33",
       "rows": 42,
       "status": "paired repeated-training diagnostic",
       "claim": "all paired repeat contrasts favor full",
@@ -161,7 +161,7 @@
       "panel": "a,b",
       "selector": "13 molecules, 12 fixed-order models",
       "source_data": "source_data/Source_Data_Supplementary_Figure_1.csv",
-      "source_sha256": "f9b6cb2c707e184eac7d87fdc7ae96e0a9da2c88c6fcc0d7d731c60a927d2cf5",
+      "source_sha256": "a2ce9711c506ad0ef90c5d7b79c51f6fbe19a2c9b5f4673b92ca894710bb28da",
       "rows": 156,
       "status": "descriptive decomposition of the locked new-cohort comparisons",
       "claim": "all 156 individual errors retain the same measured labels and full-precision predictions",
@@ -203,6 +203,18 @@
       "claim": "paired average remains negative after each specified exclusion",
       "metric": "mean paired absolute-error difference kcal/mol; no interval drawn",
       "recompute": "reproduction/make_supplementary_figures.py"
+    },
+    {
+      "figure": "S3",
+      "panel": "all",
+      "selector": "same primary PFAS9; HenryWin group coverage7",
+      "source_data": "source_data/Source_Data_Supplementary_Figure_3.csv",
+      "source_sha256": "185e0cecb0bd7809369d12966e82ca2d7ec34ed0ba754112e7a12696d1affec8",
+      "rows": 63,
+      "status": "retrospective published-comparator extension",
+      "claim": "COSMOtherm is more accurate on the same molecules; retain NA and matched coverage",
+      "metric": "absolute error kcal/mol",
+      "recompute": "reproduction/integrate_corrected_inputs.py"
     }
   ],
   "metric_sources": {
@@ -212,11 +224,11 @@
     },
     "direct": {
       "path": "reproduction/results/locked_external_results/direct_experimental_metrics.json",
-      "sha256": "1dbecf66be0ba9917a96218e6f15310caf5396bd7ae2e8c292d587a0a9715472"
+      "sha256": "487ba83efcfc1f48475c79a9d2d0986882f85d33cb55bcb420beeb1c33a57eaf"
     },
     "controls": {
       "path": "reproduction/results/locked_external_results/matched_control_metrics.json",
-      "sha256": "e190d73e5283c3a28b28eab7f4d503ce4babb321f72e34804935daf648249ab1"
+      "sha256": "00894aba183b24781c45c54c6e6d8f3bd13d720feb2af4afcf48d84aee090518"
     },
     "size": {
       "path": "reproduction/results/size_controls_metrics.json",
@@ -224,7 +236,7 @@
     },
     "learning": {
       "path": "reproduction/results/learning_curve/learning_curve_summary.json",
-      "sha256": "e76ba2a8e9249f45a16c7cc3674f625513ad16ebddf6966abc0cdc636736e8c2"
+      "sha256": "6dfcc998ff27f09055fda3b2313369fa539701c4368ce8f529e496c07bac0f38"
     }
   }
 }

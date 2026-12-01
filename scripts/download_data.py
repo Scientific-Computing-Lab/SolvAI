@@ -96,10 +96,20 @@ def main() -> None:
     elif args.source == "freesolv":
         retrieve(FREESOLV_URL, ROOT / "data/raw/public/freesolv_database.json")
     else:
-        raise SystemExit(
-            "Clone https://github.com/rinikerlab/GNNImplicitSolvent at the "
-            "version recorded in data/manifests/global_data_catalog.parquet."
-        )
+        # This is the source actually consumed by prepare_implicit_solvent_teacher.py.
+        # The audit pin is a verified snapshot, not the unrecorded historical checkout.
+        base = "https://raw.githubusercontent.com/Popov-Lab-UNC/mlimplicitsolvent-RAW/"
+        base += "52b03ada9ece3ab1a586371db0fe1d201b260f54/"
+        expected = {
+            "explicit.csv": "2aa87923be86288ace338cecc04f41346c18c630b1e54f4b3e6eeea35c98aadd",
+            "yank.csv": "660fb424f794f5f8336232de3f685270c6095994c6e342d43a72225856ab87fc",
+        }
+        for name, checksum in expected.items():
+            target = EXTERNAL / "repos" / "mlimplicitsolvent-RAW" / name
+            retrieve(base + name, target)
+            if digest(target, "sha256") != checksum:
+                raise AssertionError(f"Checksum mismatch for {target}")
+        retrieve(FREESOLV_URL, ROOT / "data/raw/public/freesolv_database.json")
 
 
 if __name__ == "__main__":

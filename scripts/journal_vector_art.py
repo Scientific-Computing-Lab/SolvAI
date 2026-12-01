@@ -4,15 +4,16 @@ Molecular connectivity and conformers come from retained structure files. Solven
 shells and cavity outlines are explanatory schematics, not simulation results.
 """
 from __future__ import annotations
-from html import escape
-from pathlib import Path
+
 import io
 import math
 import re
 import xml.etree.ElementTree as ET
+from html import escape
+from pathlib import Path
 
-import cairosvg
 import cairocffi as cairo
+import cairosvg
 import numpy as np
 from rdkit import Chem
 
@@ -145,8 +146,8 @@ class Art:
             sym=m.GetAtomWithIdx(i).GetSymbol();r=scale*(.30 if sym=='H' else .39)
             if sym=='O':r*=1.07
             p=xy[i]
-            items.append((xyz[i,2],f'<circle cx="{p[0]}" cy="{p[1]}" r="{r}" '
-                f'fill="url(#atom{sym})" stroke="white" stroke-width=".35"/>'))
+            items.append((xyz[i,2],(f'<circle cx="{p[0]}" cy="{p[1]}" r="{r}" '
+                f'fill="url(#atom{sym})" stroke="white" stroke-width=".35"/>')))
         for _,svg in sorted(items,key=lambda v:v[0]):self.add(svg)
 
     def water(self,x,y,scale=1,angle=0,opacity=1):
@@ -209,8 +210,8 @@ class Art:
             for xx,yy in nodes:self.circle(xx,yy,1.5,color)
 
     def embed_plot(self,fig,x,y,w,h,prefix):
-        from matplotlib.text import Text
         from journal_style import polish_figure
+        from matplotlib.text import Text
         polish_figure(fig)
         for item in fig.findobj(match=Text):
             text = item.get_text().replace('mol⁻¹', 'mol$^{-1}$')

@@ -1,0 +1,83 @@
+{
+  "full_minus_computed_ten_prediction": {
+    "n": 9,
+    "difference_mean": 0.27343264763399994,
+    "bootstrap_95_ci": [
+      -0.1320398354415556,
+      0.6178163487663332
+    ],
+    "family_bootstrap_95_ci": [
+      0.07367860656999992,
+      0.523125198964
+    ],
+    "families": [
+      "fluorotelomer_alcohol",
+      "fluorotelomer_ester",
+      "fluorotelomer_iodide",
+      "tertiary_sulfonamide"
+    ],
+    "leave_one_family_out": {
+      "fluorotelomer_alcohol": 0.3591442958193333,
+      "fluorotelomer_ester": 0.18940939773999996,
+      "fluorotelomer_iodide": 0.34264697852085707,
+      "tertiary_sulfonamide": 0.21477443962514278
+    },
+    "improved_count": 2,
+    "worsened_count": 7,
+    "tied_count": 0
+  },
+  "full_minus_combisolv_only_prediction": {
+    "n": 9,
+    "difference_mean": 0.25107103698777766,
+    "bootstrap_95_ci": [
+      -0.14744914121352787,
+      0.6289498078077778
+    ],
+    "family_bootstrap_95_ci": [
+      0.018626386422727122,
+      0.7218753552425
+    ],
+    "families": [
+      "fluorotelomer_alcohol",
+      "fluorotelomer_ester",
+      "fluorotelomer_iodide",
+      "tertiary_sulfonamide"
+    ],
+    "leave_one_family_out": {
+      "fluorotelomer_alcohol": 0.3771885007716666,
+      "fluorotelomer_ester": 0.2920391524314285,
+      "fluorotelomer_iodide": 0.2964988779599999,
+      "tertiary_sulfonamide": 0.05657439732857128
+    },
+    "improved_count": 2,
+    "worsened_count": 7,
+    "tied_count": 0
+  },
+  "full_minus_shuffled_full_block_prediction": {
+    "n": 9,
+    "difference_mean": -1.9879076074443331,
+    "bootstrap_95_ci": [
+      -3.103525688601111,
+      -0.878537078581889
+    ],
+    "family_bootstrap_95_ci": [
+      -3.6521413964522225,
+      -0.757199689201889
+    ],
+    "families": [
+      "fluorotelomer_alcohol",
+      "fluorotelomer_ester",
+      "fluorotelomer_iodide",
+      "tertiary_sulfonamide"
+    ],
+    "leave_one_family_out": {
+      "fluorotelomer_alcohol": -2.0387308916931666,
+      "fluorotelomer_ester": -2.159183470844143,
+      "fluorotelomer_iodide": -2.500832919762857,
+      "tertiary_sulfonamide": -1.2601436166555715
+    },
+    "improved_count": 8,
+    "worsened_count": 1,
+    "tied_count": 0
+  }
+}

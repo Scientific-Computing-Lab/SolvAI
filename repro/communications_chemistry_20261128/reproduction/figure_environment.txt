@@ -4,7 +4,7 @@ Matplotlib 3.9.4
 NumPy 1.26.4
 Pillow 9.5.0
 PyMuPDF 1.22.3
-RDKit 2022.09.5 for optional initial molecular preparation; deposited SVGs/coordinates used by rebuild
+RDKit 2026.03.5 for updated 2D molecular depictions; retained original 3D depiction coordinates; deposited SVGs used by rebuild
 Font: bundled Liberation Sans 2.1.5, SIL OFL 1.1
 SVG labels retained as editable text; PDF TrueType font embedding
 Vector plots and molecular bonds; 600-dpi embedded Fig. 1 raster components; 300-dpi PNG previews

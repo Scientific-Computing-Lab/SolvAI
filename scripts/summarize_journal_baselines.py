@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Verify complete post-review comparisons and build vector figures and tables."""
 from __future__ import annotations
+
 import argparse
 import hashlib
+import itertools
 import json
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
@@ -32,7 +35,7 @@ def paired(a, b):
     rng = np.random.default_rng(20260828)
     boot = np.concatenate([d[rng.integers(0, len(d), size=(1000, len(d)))].mean(1) for _ in range(100)])
     low, high = np.quantile(boot, [.025, .975])
-    return dict(delta=float(d.mean()), low=float(low), high=float(high), n=len(d))
+    return {"delta": float(d.mean()), "low": float(low), "high": float(high), "n": len(d)}
 
 
 def canonical_graph_exports(output):
@@ -152,7 +155,7 @@ def main():
 
     strata = []
     bins = [0., .3, .5, .7, 1.00001]
-    for left, right in zip(bins[:-1], bins[1:]):
+    for left, right in itertools.pairwise(bins):
         a, b = data["External-220"]["solvai"], data["External-220"]["structure"]
         mask = a.similarity.ge(left) & a.similarity.lt(right)
         if not mask.any():
@@ -192,7 +195,7 @@ def main():
     import matplotlib.pyplot as plt
     plt.rcParams.update({"pdf.fonttype": 42, "svg.fonttype": "none", "font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
     fig, axes = plt.subplots(1, 2, figsize=(7.5, 3.9), layout="constrained")
-    colors = {m: ("#008f80" if "solvai" in m else "#667783") for m in LABELS}
+    {m: ("#008f80" if "solvai" in m else "#667783") for m in LABELS}
     ax = axes[0]
     records = []
     for cohort in data:

@@ -1,0 +1,43 @@
+[
+  {
+    "file": "data/manifests/training_source_manifest.json",
+    "matching_csv": "data/manifests/training_source_manifest.csv",
+    "source": "OpenFE/OpenFF 2.3.0 FreeSolv ASFE",
+    "fields": {
+      "original_records": 603,
+      "benchmark_overlaps_removed": 80,
+      "filtered_records": 520,
+      "connectivity_aggregation_reduction": 3
+    },
+    "actual_input_repository": "https://github.com/openforcefield/alchemical-benchmark-resources",
+    "actual_input_path": "submissions/2026_03_17_openff-2.3.0_freesolv/get_results/output/computational_results.json.bz2",
+    "verification_retrieval_commit": "8f500d41704b68c58160a7f942ed0f2f155ac846",
+    "historical_checkout_commit": "not established"
+  },
+  {
+    "file": "data/manifests/training_source_manifest.json",
+    "matching_csv": "data/manifests/training_source_manifest.csv",
+    "source": "GBn2 / GNNImplicitSolvent",
+    "suggested_source_name": "GBn2 and neural implicit-solvent results from Popov-Lab-UNC/mlimplicitsolvent-RAW",
+    "fields": {
+      "original_records": 633,
+      "benchmark_overlaps_removed": 80,
+      "filtered_records": 550,
+      "connectivity_aggregation_reduction": 3
+    },
+    "url": "https://github.com/Popov-Lab-UNC/mlimplicitsolvent-RAW",
+    "actual_input_paths": [
+      "explicit.csv",
+      "yank.csv"
+    ],
+    "verification_retrieval_commit": "52b03ada9ece3ab1a586371db0fe1d201b260f54",
+    "historical_checkout_commit": "not established",
+    "doi_status": "Existing DOI does not establish provenance of the ingested repository; verify before replacement.",
+    "license_status": "Current CC-BY-SA data attribution unverified for actual ingested source; repository has no root licence file at verification commit."
+  },
+  {
+    "file": "scripts/download_data.py",
+    "branch": "implicit",
+    "correction": "Retrieve actual Popov-Lab explicit.csv and yank.csv plus pinned FreeSolv mapping instead of directing users to rinikerlab/GNNImplicitSolvent."
+  }
+]

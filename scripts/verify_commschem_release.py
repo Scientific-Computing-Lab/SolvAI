@@ -5,8 +5,8 @@ from __future__ import annotations
 import hashlib
 import io
 import json
-from pathlib import Path
 import re
+from pathlib import Path
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,13 +37,13 @@ def main() -> None:
         with ZipFile(path) as package:
             check(package.testzip() is None, f'{mode}: bad archive CRC')
             manifest = json.loads(package.read('release_manifest.json'))
-            check(len(manifest['upload_files']) == 31, f'{mode}: unexpected scientific-file count')
-            check(not any(re.search(r'cover_letter|reviewer_response|point_by_point|referee_report', n, re.I) for n in package.namelist()), f'{mode}: private correspondence in public archive')
+            check(len(manifest['upload_files']) == 34, f'{mode}: unexpected scientific-file count')
+            check(not any(re.search(r'cover_letter|reviewer_response|point_by_point|referee_report', n, re.IGNORECASE) for n in package.namelist()), f'{mode}: private correspondence in public archive')
             for record in manifest['upload_files']:
                 data = package.read(record['path'])
                 check(len(data) == record['bytes'] and sha(data) == record['sha256'], f'{mode}: manifest mismatch: {record["path"]}')
             csv_names = [n for n in package.namelist() if n.startswith(('upload/source_data/', 'upload/supplementary_data/')) and n.endswith('.csv')]
-            check(len(csv_names) == 20, f'{mode}: expected 20 data CSVs')
+            check(len(csv_names) == 22, f'{mode}: expected 22 data CSVs')
             for name in csv_names:
                 check(package.read(name) == (REPRO / name).read_bytes(), f'{mode}: data mismatch: {name}')
             with ZipFile(io.BytesIO(package.read('upload/01_manuscript_source.zip'))) as source:
@@ -69,7 +69,7 @@ def main() -> None:
                         check(software.read(name) == (REPRO / name).read_bytes(), f'{mode}: unpacked software mismatch: {name}')
                 else:
                     check(not any('/imagegen/' in name for name in software.namelist()), 'deterministic: unexpected generated-asset directory')
-        print(f'{mode}: 31 scientific files, 20 CSVs, source/legend agreement, privacy boundary and archive hashes PASS')
+        print(f'{mode}: 34 scientific files, 22 CSVs, source/legend agreement, privacy boundary and archive hashes PASS')
     check(not (PAPER / 'letters').exists(), 'Private correspondence must remain outside the public paper directory')
     si = (PAPER / 'supplementary_information.tex').read_text()
     check('1.106/1.005' in si and r'K_c\simeq76.8' in si, 'Approved SI rounding corrections are missing')
