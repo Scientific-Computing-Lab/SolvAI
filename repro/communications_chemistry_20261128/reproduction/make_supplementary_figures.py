@@ -123,10 +123,10 @@ def historical():
     cx.tick_params(axis='y',labelsize=6.2,length=0);clean(cx,False)
     assert [r['n'] for r in binsout]==[35,103,74,8]
     assert [r['n'] for r in sensitivity]==[35,28,22,23]
-    write('Source_Data_Supplementary_Figure_2a.csv',src)
-    write('Source_Data_Supplementary_Figure_2b.csv',binsout)
-    write('Source_Data_Supplementary_Figure_2c.csv',sensitivity)
-    save(f,'Supplementary_Figure_2_historical_domain')
+    write('Source_Data_Supplementary_Figure_3a.csv',src)
+    write('Source_Data_Supplementary_Figure_3b.csv',binsout)
+    write('Source_Data_Supplementary_Figure_3c.csv',sensitivity)
+    save(f,'Supplementary_Figure_3_historical_domain')
 
 
 def published_comparators():
@@ -148,7 +148,7 @@ def published_comparators():
     ax.tick_params(length=0,labelsize=6.5,pad=4);ax.spines[:].set_visible(False)
     ca=axat(f,48,97,112,3);cb=f.colorbar(plt.cm.ScalarMappable(norm=norm,cmap=cmap),cax=ca,orientation='horizontal',ticks=[0,1,2,3,4,5,6,7]);cb.solids.set_rasterized(False);cb.solids.set_edgecolor('face');cb.outline.set_linewidth(.4);cb.ax.tick_params(labelsize=6.5,length=2)
     txt(f,104,107,'Absolute error (kcal mol$^{-1}$)',7,ha='center')
-    write('Source_Data_Supplementary_Figure_3.csv',exported);save(f,'Supplementary_Figure_3_published_comparators')
+    write('Source_Data_Supplementary_Figure_2.csv',exported);save(f,'Supplementary_Figure_2_published_comparators')
 
 
 if __name__ == '__main__':

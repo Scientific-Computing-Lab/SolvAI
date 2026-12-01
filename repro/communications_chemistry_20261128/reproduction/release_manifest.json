@@ -64,24 +64,24 @@
       "sha256": "a2ce9711c506ad0ef90c5d7b79c51f6fbe19a2c9b5f4673b92ca894710bb28da"
     },
     {
-      "path": "upload/source_data/Source_Data_Supplementary_Figure_2a.csv",
+      "path": "upload/source_data/Source_Data_Supplementary_Figure_2.csv",
+      "bytes": 8511,
+      "sha256": "185e0cecb0bd7809369d12966e82ca2d7ec34ed0ba754112e7a12696d1affec8"
+    },
+    {
+      "path": "upload/source_data/Source_Data_Supplementary_Figure_3a.csv",
       "bytes": 37545,
       "sha256": "430658390f7fe7e7c08c8dd66aa65cdf5385a970763338214f52208a88776e21"
     },
     {
-      "path": "upload/source_data/Source_Data_Supplementary_Figure_2b.csv",
+      "path": "upload/source_data/Source_Data_Supplementary_Figure_3b.csv",
       "bytes": 342,
       "sha256": "84d492b2f583c9990bfdf95f16dd4d9627817636fee75f7657c9922b2255f1bd"
     },
     {
-      "path": "upload/source_data/Source_Data_Supplementary_Figure_2c.csv",
+      "path": "upload/source_data/Source_Data_Supplementary_Figure_3c.csv",
       "bytes": 217,
       "sha256": "db8684a579519d0586f382b916583fdaa5f51c58c2155be0c2626f7de1ae6bab"
-    },
-    {
-      "path": "upload/source_data/Source_Data_Supplementary_Figure_3.csv",
-      "bytes": 8511,
-      "sha256": "185e0cecb0bd7809369d12966e82ca2d7ec34ed0ba754112e7a12696d1affec8"
     },
     {
       "path": "upload/supplementary_data/Supplementary_Data_1_new_water_measurements.csv",

@@ -169,10 +169,10 @@
       "recompute": "reproduction/make_supplementary_figures.py"
     },
     {
-      "figure": "S2",
+      "figure": "S3",
       "panel": "a",
       "selector": "all 220 historical molecules",
-      "source_data": "source_data/Source_Data_Supplementary_Figure_2a.csv",
+      "source_data": "source_data/Source_Data_Supplementary_Figure_3a.csv",
       "source_sha256": "430658390f7fe7e7c08c8dd66aa65cdf5385a970763338214f52208a88776e21",
       "rows": 220,
       "status": "retrospective historical cohort",
@@ -181,10 +181,10 @@
       "recompute": "reproduction/make_supplementary_figures.py"
     },
     {
-      "figure": "S2",
+      "figure": "S3",
       "panel": "b",
       "selector": "fixed bins with n=35,103,74,8",
-      "source_data": "source_data/Source_Data_Supplementary_Figure_2b.csv",
+      "source_data": "source_data/Source_Data_Supplementary_Figure_3b.csv",
       "source_sha256": "84d492b2f583c9990bfdf95f16dd4d9627817636fee75f7657c9922b2255f1bd",
       "rows": 4,
       "status": "descriptive non-independent similarity strata",
@@ -193,10 +193,10 @@
       "recompute": "reproduction/make_supplementary_figures.py"
     },
     {
-      "figure": "S2",
+      "figure": "S3",
       "panel": "c",
       "selector": "n=35,28,22,23",
-      "source_data": "source_data/Source_Data_Supplementary_Figure_2c.csv",
+      "source_data": "source_data/Source_Data_Supplementary_Figure_3c.csv",
       "source_sha256": "db8684a579519d0586f382b916583fdaa5f51c58c2155be0c2626f7de1ae6bab",
       "rows": 4,
       "status": "overlapping retrospective sensitivity subsets",
@@ -205,10 +205,10 @@
       "recompute": "reproduction/make_supplementary_figures.py"
     },
     {
-      "figure": "S3",
+      "figure": "S2",
       "panel": "all",
       "selector": "same primary PFAS9; HenryWin group coverage7",
-      "source_data": "source_data/Source_Data_Supplementary_Figure_3.csv",
+      "source_data": "source_data/Source_Data_Supplementary_Figure_2.csv",
       "source_sha256": "185e0cecb0bd7809369d12966e82ca2d7ec34ed0ba754112e7a12696d1affec8",
       "rows": 63,
       "status": "retrospective published-comparator extension",

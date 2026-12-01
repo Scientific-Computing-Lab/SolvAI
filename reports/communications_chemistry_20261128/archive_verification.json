@@ -1,14 +1,14 @@
 [
   {
     "variant": "hybrid",
-    "archive_sha256": "7564ac39b6a5c32d038a32d131bb03c033aa23902f5cf1f0a1a6837f8ac1e1c3",
+    "archive_sha256": "ce88d80022cd0ef6fa270006218f8f1a6e28f94576eec20cd9e007f72f4d4307",
     "upload_files": 34,
     "csv_files": 22,
     "status": "built; source and archive checks pending independent review"
   },
   {
     "variant": "deterministic",
-    "archive_sha256": "450f7483d434c094bd161e5dce9182ec60e4c62cc7198f5faed5b517cb580e42",
+    "archive_sha256": "61d32056f23e3f576c14dd5de53c8d1119746f646b03858c68b33f9e2b2c7c0b",
     "upload_files": 34,
     "csv_files": 22,
     "status": "built; source and archive checks pending independent review"
